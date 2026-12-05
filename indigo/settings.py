@@ -211,6 +211,7 @@ LANGUAGE_CODE = 'en-us'
 LANGUAGES = [
     ('en', 'English'),
     ('fr', 'Français'),
+    ('ru', 'Русский'),
 ]
 TIME_ZONE = 'UTC'
 
@@ -342,6 +343,8 @@ PIPELINE = {
                 'bower_components/handlebars/handlebars.min.js',
                 'bower_components/moment/min/moment.min.js',
                 'bower_components/moment/locale/en-gb.js',
+                'bower_components/moment/locale/fr.js',
+                'bower_components/moment/locale/ru.js',
                 'javascript/select2-4.0.0.min.js',
                 'javascript/indigo/models.js',
                 'javascript/indigo/traditions.js',

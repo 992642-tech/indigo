@@ -5,7 +5,9 @@
     expand-all-btn-classes="btn btn-sm btn-secondary"
     title-filter-clear-btn-classes="btn btn-sm btn-secondary"
     title-filter-input-classes="form-field"
-    title-filter-placeholder="Filter..."
+    :title-filter-placeholder="$t('Filter...')"
+    :expand-all-btn-text="$t('Expand all')"
+    :collapse-all-btn-text="$t('Collapse all')"
     class="taxonomy-sidebar"
   ></la-table-of-contents-controller>
 </template>

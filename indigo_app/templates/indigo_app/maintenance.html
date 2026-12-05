@@ -3,7 +3,7 @@
 
 {% block standalone-content %}
   <div class="text-center">
-    <h1 class="mb-5">Take a break</h1>
+    <h1 class="mb-5">{% trans 'Take a break' %}</h1>
 
     <p class="lead">{% blocktrans trimmed with org=INDIGO_ORGANISATION %}{{ org }} is undergoing maintenance. We'll be back soon.{% endblocktrans %}</p>
   </div>

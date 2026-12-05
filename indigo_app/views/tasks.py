@@ -12,7 +12,7 @@ from django.http import Http404
 from django.shortcuts import redirect
 from django.urls import reverse
 from django.utils.timezone import now
-from django.utils.translation import gettext as _
+from django.utils.translation import gettext as _, gettext_noop, ngettext
 from django.views.generic import ListView, CreateView, DetailView, UpdateView
 from django.views.generic.base import View, TemplateView
 from django.views.generic.detail import SingleObjectMixin
@@ -29,6 +29,15 @@ from indigo_api.views.attachments import download_attachment
 from indigo_app.forms import TaskForm, TaskFilterForm, BulkTaskUpdateForm, TaskEditLabelsForm, BulkTaskStateChangeForm
 from indigo_app.views.base import AbstractAuthedIndigoView, PlaceViewBase
 from indigo_app.views.places import WorkChooserView
+
+# Activity verbs are stored in English; extract their display translations.
+ACTIVITY_VERBS = (
+    gettext_noop('created'), gettext_noop('updated'), gettext_noop('assigned'),
+    gettext_noop('unassigned'), gettext_noop('picked up'), gettext_noop('submitted'),
+    gettext_noop('requested changes to'), gettext_noop('unapproved'),
+    gettext_noop('published'), gettext_noop('unpublished'), gettext_noop('deleted'),
+    gettext_noop('partially unblocked'), gettext_noop('resolved a task previously blocking'),
+)
 
 
 def task_file_response(task_file):
@@ -423,10 +432,17 @@ class TaskChangeStateView(AtomicPostMixin, SingleTaskViewBase, View, SingleObjec
                         return redirect(self.get_redirect_url())
                     raise
 
-                if change == 'submit':
-                    verb = _('submitted for review')
-                if change == 'unsubmit':
-                    verb = _('returned with changes requested')
+                # Translate display labels without changing persisted activity verbs.
+                verb = {
+                    'submit': _('submitted for review'),
+                    'unsubmit': _('returned with changes requested'),
+                    'cancel': _('cancelled'),
+                    'reopen': _('reopened'),
+                    'close': _('approved'),
+                    'finish': _('finished'),
+                    'block': _('blocked'),
+                    'unblock': _('unblocked'),
+                }[change]
                 messages.success(request, _("Task '%(title)s' has been %(verb)s") % {"title": task.title, "verb": verb})
 
         task.save()
@@ -556,11 +572,14 @@ class TaskBulkUpdateView(AtomicPostMixin, TaskViewBase, BaseFormView):
                         count += 1
 
         if count > 0:
-            plural = 's' if count > 1 else ''
             if form.unassign:
-                messages.success(self.request, _("Unassigned %(count)d task%(plural)s") % {"count": count, "plural": plural})
+                messages.success(self.request, ngettext(
+                    "Unassigned %(count)d task", "Unassigned %(count)d tasks", count
+                ) % {"count": count})
             elif assignee:
-                messages.success(self.request, _("Assigned %(count)d task%(plural)s to %(user)s") % {"count": count, "plural": plural, "user": user_display(assignee)})
+                messages.success(self.request, ngettext(
+                    "Assigned %(count)d task to %(user)s", "Assigned %(count)d tasks to %(user)s", count
+                ) % {"count": count, "user": user_display(assignee)})
 
         return redirect(self.request.headers["Referer"])
 
@@ -586,13 +605,15 @@ class TaskBulkChangeStateView(AtomicPostMixin, TaskViewBase, BaseFormView):
             else:
                 unsuccess_count += 1
         if success_count > 0:
-            plural = 's' if success_count > 1 else ''
-            messages.success(self.request, _("%(verb)s %(count)d task%(plural)s") %
-                             {"verb": Task.VERBS[self.change].capitalize(), "count": success_count, "plural": plural})
+            if self.change == 'block':
+                message = ngettext("Blocked %(count)d task", "Blocked %(count)d tasks", success_count)
+            else:
+                message = ngettext("Unblocked %(count)d task", "Unblocked %(count)d tasks", success_count)
+            messages.success(self.request, message % {"count": success_count})
         if unsuccess_count > 0:
-            plural = 's' if unsuccess_count > 1 else ''
-            messages.error(self.request, _("Couldn't %(verb)s %(count)d task%(plural)s")
-                           % {"verb": self.change, "count": unsuccess_count, "plural": plural})
+            messages.error(self.request, ngettext(
+                "Could not update %(count)d task", "Could not update %(count)d tasks", unsuccess_count
+            ) % {"count": unsuccess_count})
 
         return redirect(self.request.headers["Referer"])
 

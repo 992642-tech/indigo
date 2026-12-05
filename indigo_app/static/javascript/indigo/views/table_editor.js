@@ -49,6 +49,7 @@
       CKEDITOR.dtd.$editable.th = 1;
       CKEDITOR.dtd.$editable.td = 1;
       this.ckeditorConfig = {
+        language: document.documentElement.lang || 'en',
         extraPlugins: 'indigofillin',
         extraAllowedContent: 'span(indigo-fill-in){width}',
         enterMode: CKEDITOR.ENTER_BR,

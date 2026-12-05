@@ -60,6 +60,8 @@ def js_i18n(request):
         'loadPaths': paths,
         'ns': 'indigo_app',
         'lng': get_language(),
+        'supportedLngs': [code for code, name in settings.LANGUAGES],
+        'load': 'languageOnly',
         'fallbackLng': 'en',
         'returnEmptyString': False,
         'keySeparator': False,

@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-06-17 16:30+0200\n"
+"POT-Creation-Date: 2026-12-06 00:14+0300\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -22,7 +22,7 @@ msgstr ""
 msgid "Invalid json data"
 msgstr ""
 
-#: forms/places.py:25 forms/works.py:1639
+#: forms/places.py:25 forms/works.py:1677
 msgid "Please enter a valid Google Sheets URL, such as https://docs.google.com/spreadsheets/d/ABCXXX/"
 msgstr ""
 
@@ -40,7 +40,7 @@ msgstr ""
 
 #: forms/places.py:53 forms/tasks.py:23 forms/tasks.py:37
 #: templates/indigo_api/task/_labels.html:10
-#: templates/indigo_api/work/_publication_document.html:39 views/tasks.py:328
+#: templates/indigo_api/work/_publication_document.html:50 views/tasks.py:337
 msgid "None"
 msgstr ""
 
@@ -60,7 +60,7 @@ msgstr ""
 msgid "Global search"
 msgstr ""
 
-#: forms/tasks.py:23 forms/works.py:887
+#: forms/tasks.py:23 forms/works.py:925
 #: templates/indigo_api/work/batch_create.html:151
 #: templates/indigo_api/work/batch_create.html:285
 msgid "Type"
@@ -114,19 +114,19 @@ msgstr ""
 msgid "(Not assigned)"
 msgstr ""
 
-#: forms/tasks.py:191 forms/works.py:953
+#: forms/tasks.py:191 forms/works.py:991
 msgid "Created at (newest first)"
 msgstr ""
 
-#: forms/tasks.py:191 forms/works.py:953
+#: forms/tasks.py:191 forms/works.py:991
 msgid "Created at (oldest first)"
 msgstr ""
 
-#: forms/tasks.py:192 forms/works.py:954
+#: forms/tasks.py:192 forms/works.py:992
 msgid "Updated at (newest first)"
 msgstr ""
 
-#: forms/tasks.py:192 forms/works.py:954
+#: forms/tasks.py:192 forms/works.py:992
 msgid "Updated at (oldest first)"
 msgstr ""
 
@@ -155,238 +155,250 @@ msgstr ""
 msgid "Creating new accounts is currently not allowed."
 msgstr ""
 
-#: forms/works.py:294
+#: forms/works.py:40
+msgid "Enter an expression FRBR URI."
+msgstr ""
+
+#: forms/works.py:79 views/works.py:1248
+msgid "Start page"
+msgstr ""
+
+#: forms/works.py:82 views/works.py:1251
+msgid "The page in the publication document where this work starts."
+msgstr ""
+
+#: forms/works.py:321
 msgid "Error building FRBR URI"
 msgstr ""
 
-#: forms/works.py:383
+#: forms/works.py:419
 msgid "Alias"
 msgstr ""
 
-#: forms/works.py:471
+#: forms/works.py:507
 msgid "Amending work and date must be unique together."
 msgstr ""
 
-#: forms/works.py:476 templates/indigo_api/work/batch_create.html:152
+#: forms/works.py:512 templates/indigo_api/work/batch_create.html:152
 #: templates/indigo_api/work/batch_create.html:286
 msgid "Number"
 msgstr ""
 
-#: forms/works.py:477
+#: forms/works.py:513
 msgid "Validity start date"
 msgstr ""
 
-#: forms/works.py:478
+#: forms/works.py:514
 msgid "Validity end date"
 msgstr ""
 
-#: forms/works.py:479
+#: forms/works.py:515
 msgid "Revision name"
 msgstr ""
 
-#: forms/works.py:487
+#: forms/works.py:523
 msgid "Name"
 msgstr ""
 
-#: forms/works.py:587
+#: forms/works.py:623
 msgid "Consolidation dates must be unique."
 msgstr ""
 
-#: forms/works.py:621
+#: forms/works.py:659
 msgid "A main commencement already exists."
 msgstr ""
 
-#: forms/works.py:631
+#: forms/works.py:669
 msgid "A commencement for all provisions must be the only commencement."
 msgstr ""
 
-#: forms/works.py:638
+#: forms/works.py:676
 msgid "Cannot specify all provisions, and a list of provisions."
 msgstr ""
 
-#: forms/works.py:645
+#: forms/works.py:683
 msgid "A commencement at this date and with this commencing work already exists."
 msgstr ""
 
-#: forms/works.py:713 forms/works.py:765
+#: forms/works.py:751 forms/works.py:803
 msgid "It seems that commencements have been edited elsewhere. Cancel your edits and make them again."
 msgstr ""
 
-#: forms/works.py:724
+#: forms/works.py:762
 msgid "Commencing work and date must be unique together."
 msgstr ""
 
-#: forms/works.py:775
+#: forms/works.py:813
 msgid "Commenced work, commencing work, and date must be unique together."
 msgstr ""
 
-#: forms/works.py:872 templates/indigo_api/document/_secondary_pane.html:11
+#: forms/works.py:910 templates/indigo_api/document/_secondary_pane.html:11
 #: templates/indigo_app/place/_work_detail.html:35
 msgid "Amendments"
 msgstr ""
 
-#: forms/works.py:876 templates/indigo_api/work/related.html:18
+#: forms/works.py:914 templates/indigo_api/work/related.html:18
 msgid "Commencement"
 msgstr ""
 
-#: forms/works.py:877
+#: forms/works.py:915
 msgid "Not commenced"
 msgstr ""
 
-#: forms/works.py:877
+#: forms/works.py:915
 msgid "Commencement date unknown"
 msgstr ""
 
-#: forms/works.py:877 views/places.py:59
+#: forms/works.py:915 views/places.py:64
 msgid "Commenced"
 msgstr ""
 
-#: forms/works.py:878
+#: forms/works.py:916
 msgid "Partially commenced"
 msgstr ""
 
-#: forms/works.py:878
+#: forms/works.py:916
 msgid "Multiple commencements"
 msgstr ""
 
-#: forms/works.py:883 templates/indigo_app/place/_work_detail.html:43
+#: forms/works.py:921 templates/indigo_app/place/_work_detail.html:43
 msgid "Repeals"
 msgstr ""
 
-#: forms/works.py:883
+#: forms/works.py:921
 msgid "Not repealed"
 msgstr ""
 
-#: forms/works.py:883
+#: forms/works.py:921
 msgid "Repealed"
 msgstr ""
 
-#: forms/works.py:888 templates/place/detail.html:63
+#: forms/works.py:926 templates/place/detail.html:63
 msgid "Stubs"
 msgstr ""
 
-#: forms/works.py:888 templates/indigo_api/work/_form_content.html:253
+#: forms/works.py:926 templates/indigo_api/work/_form_content.html:253
 msgid "Stub"
 msgstr ""
 
-#: forms/works.py:888
+#: forms/works.py:926
 msgid "Not a stub"
 msgstr ""
 
-#: forms/works.py:889 forms/works.py:890
+#: forms/works.py:927 forms/works.py:928
 msgid "Work in progress"
 msgstr ""
 
-#: forms/works.py:890 templates/indigo_api/work/overview.html:101
+#: forms/works.py:928 templates/indigo_api/work/overview.html:101
 msgid "Approved"
 msgstr ""
 
-#: forms/works.py:892
+#: forms/works.py:930
 msgid "Point in time status"
 msgstr ""
 
-#: forms/works.py:893
+#: forms/works.py:931
 msgid "Published"
 msgstr ""
 
-#: forms/works.py:893
+#: forms/works.py:931
 msgid "Draft"
 msgstr ""
 
-#: forms/works.py:897 forms/works.py:898 views/places.py:93
+#: forms/works.py:935 forms/works.py:936 views/places.py:98
 msgid "Principal"
 msgstr ""
 
-#: forms/works.py:898
+#: forms/works.py:936
 msgid "Not Principal"
 msgstr ""
 
-#: forms/works.py:900 templates/indigo_api/document/_secondary_pane.html:8
+#: forms/works.py:938 templates/indigo_api/document/_secondary_pane.html:8
 #: templates/indigo_api/task/list.html:4
 #: templates/indigo_api/work/batch_create.html:160
 #: templates/indigo_api/work/batch_create.html:293
 #: templates/indigo_api/work/layout.html:46
 #: templates/indigo_api/work/tasks.html:4
-#: templates/indigo_app/place/_work_detail.html:60 templates/main.html:38
+#: templates/indigo_app/place/_work_detail.html:60 templates/main.html:39
 #: templates/place/detail.html:102 templates/place/tabbed_layout.html:47
 msgid "Tasks"
 msgstr ""
 
-#: forms/works.py:901
+#: forms/works.py:939
 msgid "Has open tasks"
 msgstr ""
 
-#: forms/works.py:901
+#: forms/works.py:939
 msgid "Has unblocked tasks"
 msgstr ""
 
-#: forms/works.py:902
+#: forms/works.py:940
 msgid "Has only blocked tasks"
 msgstr ""
 
-#: forms/works.py:902
+#: forms/works.py:940
 msgid "Has no open tasks"
 msgstr ""
 
-#: forms/works.py:904
+#: forms/works.py:942
 msgid "Primary and subsidiary"
 msgstr ""
 
-#: forms/works.py:905 templates/place/detail.html:69
+#: forms/works.py:943 templates/place/detail.html:69
 msgid "Primary"
 msgstr ""
 
-#: forms/works.py:905 templates/indigo_api/work/related.html:11
+#: forms/works.py:943 templates/indigo_api/work/related.html:11
 #: templates/indigo_app/place/_work_detail.html:51
 #: templates/place/detail.html:78
 msgid "Subsidiary"
 msgstr ""
 
-#: forms/works.py:907 templates/indigo_api/work/_form_consolidations.html:4
+#: forms/works.py:945 templates/indigo_api/work/_form_consolidations.html:4
 msgid "Consolidations"
 msgstr ""
 
-#: forms/works.py:908
+#: forms/works.py:946
 msgid "Has consolidation"
 msgstr ""
 
-#: forms/works.py:908
+#: forms/works.py:946
 msgid "No consolidation"
 msgstr ""
 
-#: forms/works.py:910 templates/indigo_api/work/_publication_document.html:4
+#: forms/works.py:948 templates/indigo_api/work/_publication_document.html:4
 #: templates/indigo_app/place/_work_detail_overview.html:17
 msgid "Publication document"
 msgstr ""
 
-#: forms/works.py:911
+#: forms/works.py:949
 msgid "Has publication document"
 msgstr ""
 
-#: forms/works.py:912
+#: forms/works.py:950
 msgid "No publication document"
 msgstr ""
 
-#: forms/works.py:914 templates/indigo_api/work/amendments.html:5
+#: forms/works.py:952 templates/indigo_api/work/amendments.html:5
 #: templates/indigo_api/work/amendments.html:8
 #: templates/indigo_api/work/layout.html:40
 #: templates/indigo_app/place/_work_detail.html:17
 msgid "Points in time"
 msgstr ""
 
-#: forms/works.py:915
+#: forms/works.py:953
 msgid "Has one point in time"
 msgstr ""
 
-#: forms/works.py:915
+#: forms/works.py:953
 msgid "Has multiple points in time"
 msgstr ""
 
-#: forms/works.py:916
+#: forms/works.py:954
 msgid "Has no points in time"
 msgstr ""
 
-#: forms/works.py:920 templates/indigo_api/work/_amendment_tables.html:10
+#: forms/works.py:958 templates/indigo_api/work/_amendment_tables.html:10
 #: templates/indigo_api/work/_amendment_tables.html:38
 #: templates/indigo_api/work/_commencement_tables.html:10
 #: templates/indigo_api/work/_commencement_tables.html:46
@@ -395,43 +407,43 @@ msgstr ""
 msgid "Date"
 msgstr ""
 
-#: forms/works.py:955
+#: forms/works.py:993
 msgid "Date (newest first)"
 msgstr ""
 
-#: forms/works.py:955
+#: forms/works.py:993
 msgid "Date (oldest first)"
 msgstr ""
 
-#: forms/works.py:956
+#: forms/works.py:994
 msgid "Title (A-Z)"
 msgstr ""
 
-#: forms/works.py:956
+#: forms/works.py:994
 msgid "Title (Z-A)"
 msgstr ""
 
-#: forms/works.py:957
+#: forms/works.py:995
 msgid "Number (ascending)"
 msgstr ""
 
-#: forms/works.py:957
+#: forms/works.py:995
 msgid "Number (descending)"
 msgstr ""
 
-#: forms/works.py:1590
+#: forms/works.py:1628
 msgid "Create and block tasks"
 msgstr ""
 
-#: forms/works.py:1590
+#: forms/works.py:1628
 msgid "Create and cancel tasks"
 msgstr ""
 
-#: forms/works.py:1652
+#: forms/works.py:1690
 msgid "Import content"
 msgstr ""
 
-#: forms/works.py:1652
+#: forms/works.py:1690
 msgid "Link gazette"
 msgstr ""
 
@@ -492,7 +504,7 @@ msgid "400 Bad Request"
 msgstr ""
 
 #: templates/400.html:11 templates/404.html:13 templates/500.html:13
-#: templates/main.html:37
+#: templates/main.html:38 templates/main.html:119
 msgid "Home"
 msgstr ""
 
@@ -524,6 +536,24 @@ msgstr ""
 msgid "Whoops, something went wrong."
 msgstr ""
 
+#: templates/_messages.html:8 templates/_messages.html:17
+#: templates/indigo_api/document/_attachments.html:8
+#: templates/indigo_api/document/_attachments.html:16
+#: templates/indigo_api/document/_cheatsheet.html:9
+#: templates/indigo_api/document/_cheatsheet.html:887
+#: templates/indigo_api/document/_defined_terms.html:36
+#: templates/indigo_api/document/_insert_image_modal.html:8
+#: templates/indigo_api/document/_italics_terms.html:51
+#: templates/indigo_api/document/_properties.html:8
+#: templates/indigo_api/document/_properties.html:61
+#: templates/indigo_api/document/_references.html:16
+#: templates/indigo_api/document/_revisions.html:18
+#: templates/indigo_api/work/_chooser_modal.html:8
+#: templates/indigo_api/work/_form_offcanvas_body.html:14
+#: templates/indigo_app/place/_work_chooser.html:7
+msgid "Close"
+msgstr ""
+
 #: templates/account/_social_buttons.html:14
 #, python-format
 msgid "Log in with %(provider)s"
@@ -531,6 +561,11 @@ msgstr ""
 
 #: templates/account/_social_buttons.html:20
 msgid "OR"
+msgstr ""
+
+#: templates/account/email.html:12
+#: templates/indigo_app/user_account/_sidebar.html:12
+msgid "Email addresses"
 msgstr ""
 
 #: templates/account/email.html:16
@@ -585,9 +620,10 @@ msgstr ""
 #: templates/indigo_api/work/_form_commencements_form.html:87
 #: templates/indigo_api/work/_form_commencements_made_form.html:55
 #: templates/indigo_api/work/_form_consolidations_form.html:42
-#: templates/indigo_api/work/_form_repeals_made_form.html:35
-#: templates/indigo_api/work/_publication_document.html:18
-#: templates/indigo_api/work/_publication_document.html:35
+#: templates/indigo_api/work/_form_repeals_made_form.html:37
+#: templates/indigo_api/work/_publication_document.html:15
+#: templates/indigo_api/work/_publication_document.html:29
+#: templates/indigo_api/work/_publication_document.html:46
 msgid "Remove"
 msgstr ""
 
@@ -641,8 +677,8 @@ msgstr ""
 #: templates/account/login.html:54
 #: templates/account/password_reset_from_key.html:55
 #: templates/account/password_reset_from_key_done.html:10
-#: templates/account/signup.html:102 templates/main.html:67
-#: templates/main.html:124
+#: templates/account/signup.html:102 templates/main.html:83
+#: templates/main.html:125
 msgid "Log in"
 msgstr ""
 
@@ -748,6 +784,11 @@ msgstr ""
 msgid "You're not logged in, or something went wrong."
 msgstr ""
 
+#: templates/indigo_api/_active_facets.html:16
+#: templates/indigo_app/place/_works_facet_list_group.html:16
+msgid "NOT"
+msgstr ""
+
 #: templates/indigo_api/_copy_to_clipboard.html:6
 msgid "Copy to clipboard"
 msgstr ""
@@ -819,7 +860,7 @@ msgstr ""
 #: templates/indigo_api/commencement_detail.html:16
 #: templates/indigo_api/document/_annotations.html:24
 #: templates/indigo_api/document/_toolbar.html:79
-#: templates/indigo_api/document/_toolbar.html:123
+#: templates/indigo_api/document/_toolbar.html:148
 #: templates/indigo_api/timeline/_amendment_dropdown.html:3
 #: templates/indigo_api/timeline/_edit_consolidation.html:15
 #: templates/indigo_api/work/_form_chapter_numbers_form.html:78
@@ -866,7 +907,7 @@ msgstr ""
 #: templates/indigo_api/work/_form_offcanvas_body.html:11
 #: templates/indigo_api/work/form.html:21
 #: templates/indigo_app/user_account/edit.html:20
-#: templates/place/settings.html:125 templates/place/users.html:15
+#: templates/place/settings.html:138 templates/place/users.html:15
 msgid "Save"
 msgstr ""
 
@@ -985,6 +1026,14 @@ msgstr ""
 msgid "Uncommenced provisions"
 msgstr ""
 
+#: templates/indigo_api/document/_activity.html:7
+msgid "This user also has this document open"
+msgstr ""
+
+#: templates/indigo_api/document/_activity.html:9
+msgid "Saving access"
+msgstr ""
+
 #: templates/indigo_api/document/_amendments_pane.html:9
 #, python-format
 msgid "No amendments to apply at %(expression_date)s."
@@ -1003,8 +1052,16 @@ msgstr ""
 
 #: templates/indigo_api/document/_annotations.html:38
 #: templates/indigo_api/task/_list_table.html:17
+#: templates/place/_place_cards.html:23
+#: templates/templated_email/task_assigned.email:2
+#: templates/templated_email/task_changes_requested.email:2
+#: templates/templated_email/task_closed_submitter.email:2
+#: templates/templated_email/task_new_comment.email:2
+#: templates/templated_email/task_resubmitted.email:2
 msgid "Task"
-msgstr ""
+msgid_plural "Tasks"
+msgstr[0] ""
+msgstr[1] ""
 
 #: templates/indigo_api/document/_annotations.html:45
 #: templates/indigo_api/document/_annotations.html:46
@@ -1017,15 +1074,13 @@ msgstr ""
 msgid "Attachments"
 msgstr ""
 
-#: templates/indigo_api/document/_attachments.html:16
-#: templates/indigo_api/document/_cheatsheet.html:765
-#: templates/indigo_api/document/_defined_terms.html:36
-#: templates/indigo_api/document/_italics_terms.html:51
-#: templates/indigo_api/document/_properties.html:61
-#: templates/indigo_api/document/_references.html:16
-#: templates/indigo_api/document/_revisions.html:18
-#: templates/indigo_api/work/_form_offcanvas_body.html:14
-msgid "Close"
+#: templates/indigo_api/document/_attachments.html:52
+msgid "Drag and drop a file"
+msgstr ""
+
+#: templates/indigo_api/document/_attachments.html:53
+#: templates/indigo_api/work/import_document.html:54
+msgid "or"
 msgstr ""
 
 #: templates/indigo_api/document/_attachments.html:54
@@ -1158,122 +1213,184 @@ msgid "Start an Article with <code>ART</code> and a number, followed by <code> -
 msgstr ""
 
 #: templates/indigo_api/document/_cheatsheet.html:400
-msgid "Insert a special character"
+msgid "Starting a Proviso"
 msgstr ""
 
 #: templates/indigo_api/document/_cheatsheet.html:404
-msgid "See guidance on using special characters in the <a href=\"https://docs.laws.africa/editing-a-document/special-characters\" target=\"_blank\">Editor Guide</a>."
+msgid "Start a Proviso with <code>PROVISO</code> and a number, followed by <code> - </code> and the title. The number and title are both optional."
 msgstr ""
 
-#: templates/indigo_api/document/_cheatsheet.html:415
+#: templates/indigo_api/document/_cheatsheet.html:431
+msgid "Sandwich provisions and full dedent"
+msgstr ""
+
+#: templates/indigo_api/document/_cheatsheet.html:434
+msgid "A sandwich provision starts a sentence, interrupts it with numbered provisions, then continues it afterwards. Add <code>akn--sandwich</code> to the existing owning <code>SEC</code>, <code>SUBSEC</code> or <code>PARA</code>."
+msgstr ""
+
+#: templates/indigo_api/document/_cheatsheet.html:437
+msgid "In PDF exports that support these classes, the owner's separate continuation and closing prose starts at the page's left text margin. The opening numbered line and numbered children keep their usual layout. Support depends on the export format; the normal web view does not show this dedent."
+msgstr ""
+
+#: templates/indigo_api/document/_cheatsheet.html:457
+msgid "PDF layout (illustration)"
+msgstr ""
+
+#: templates/indigo_api/document/_cheatsheet.html:465
+msgid "Keep the closing text inside the provision it belongs to: in this example, indent it under the subsection, at the same level as <code>PARA</code>. Do not put it inside paragraph (b), move numbered children, or use <code>QUOTE</code> merely to change indentation."
+msgstr ""
+
+#: templates/indigo_api/document/_cheatsheet.html:468
+msgid "For one unnumbered paragraph, use <code>P.akn--full-dedent</code> followed by its text on the same line. This resets that paragraph's left and first-line indentation to the page text margin independently of <code>akn--sandwich</code>."
+msgstr ""
+
+#: templates/indigo_api/document/_cheatsheet.html:472
+msgid "Preserve any existing classes when adding these classes, and check a supported PDF export after editing."
+msgstr ""
+
+#: templates/indigo_api/document/_cheatsheet.html:480
+msgid "Insert a special character"
+msgstr ""
+
+#: templates/indigo_api/document/_cheatsheet.html:484
+msgid "See guidance on using special characters in the <a href=\"https://docs.laws.africa/how-tos/document-elements/special-characters\" target=\"_blank\">Editor Guide</a>."
+msgstr ""
+
+#: templates/indigo_api/document/_cheatsheet.html:495
 msgid "Make text italics"
 msgstr ""
 
-#: templates/indigo_api/document/_cheatsheet.html:419
+#: templates/indigo_api/document/_cheatsheet.html:499
 msgid "Display a word or a sentence as italics using <code>//word//</code>. Do this for non-English and other special terms."
 msgstr ""
 
-#: templates/indigo_api/document/_cheatsheet.html:424
+#: templates/indigo_api/document/_cheatsheet.html:504
 msgid "For editorial remarks, use"
 msgstr ""
 
-#: templates/indigo_api/document/_cheatsheet.html:444
+#: templates/indigo_api/document/_cheatsheet.html:524
 msgid "Make text bold"
 msgstr ""
 
-#: templates/indigo_api/document/_cheatsheet.html:448
+#: templates/indigo_api/document/_cheatsheet.html:528
 msgid "Display a word or a sentence as bold using <code>**word**</code>. Do not use for headings or defined terms."
 msgstr ""
 
-#: templates/indigo_api/document/_cheatsheet.html:470
+#: templates/indigo_api/document/_cheatsheet.html:550
 msgid "Underline text"
 msgstr ""
 
-#: templates/indigo_api/document/_cheatsheet.html:474
+#: templates/indigo_api/document/_cheatsheet.html:554
 msgid "Underline a word or a sentence using two underscores on either side: <code>__word__</code>. Do not use for headings."
 msgstr ""
 
-#: templates/indigo_api/document/_cheatsheet.html:496
+#: templates/indigo_api/document/_cheatsheet.html:576
 msgid "Add a link to a webpage"
 msgstr ""
 
-#: templates/indigo_api/document/_cheatsheet.html:500
+#: templates/indigo_api/document/_cheatsheet.html:580
 msgid "Link to a webpage using"
 msgstr ""
 
-#: templates/indigo_api/document/_cheatsheet.html:520
+#: templates/indigo_api/document/_cheatsheet.html:600
 msgid "Add a link to another Act or work"
 msgstr ""
 
-#: templates/indigo_api/document/_cheatsheet.html:524
+#: templates/indigo_api/document/_cheatsheet.html:604
 msgid "Link to another Act or work using"
 msgstr ""
 
-#: templates/indigo_api/document/_cheatsheet.html:525
+#: templates/indigo_api/document/_cheatsheet.html:605
 msgid "where <code>frbr-uri</code> is the FRBR URI of the work you want to link to, such as <code>/akn/za/act/1998/2</code>."
 msgstr ""
 
-#: templates/indigo_api/document/_cheatsheet.html:545
+#: templates/indigo_api/document/_cheatsheet.html:625
+msgid "Insert dots / fill-in fields"
+msgstr ""
+
+#: templates/indigo_api/document/_cheatsheet.html:629
+#, python-format
+msgid "Use <code>%(markup)s</code> for a blank form field instead of typing dots. At the end of a paragraph or table-cell paragraph, it fills the remaining line width."
+msgstr ""
+
+#: templates/indigo_api/document/_cheatsheet.html:639
+#: templates/indigo_api/document/_cheatsheet.html:654
+msgid "Blank field"
+msgstr ""
+
+#: templates/indigo_api/document/_cheatsheet.html:644
+msgid "To put two fields on the same line, give each a width. Here <code>em</code> measures the width relative to the text size. Choose widths that fit the available space."
+msgstr ""
+
+#: templates/indigo_api/document/_cheatsheet.html:658
+msgid "Use lowercase fillin. Add or change fields in text mode; the table editor preserves them while you edit the surrounding table."
+msgstr ""
+
+#: templates/indigo_api/document/_cheatsheet.html:659
+msgid "See guidance on fill-in fields in the Editor Guide."
+msgstr ""
+
+#: templates/indigo_api/document/_cheatsheet.html:667
 msgid "Insert an image"
 msgstr ""
 
-#: templates/indigo_api/document/_cheatsheet.html:550
+#: templates/indigo_api/document/_cheatsheet.html:672
 #, python-format
 msgid "Insert an image by clicking <i>Insert, Insert image...</i> in the menu, or use <code>%(markup)s</code>. Click <i>Attachments <span class=\"fa fa-paperclip\"></span></i> to see images you can insert, or upload new ones."
 msgstr ""
 
-#: templates/indigo_api/document/_cheatsheet.html:574
+#: templates/indigo_api/document/_cheatsheet.html:696
 msgid "Add an editorial remark"
 msgstr ""
 
-#: templates/indigo_api/document/_cheatsheet.html:578
+#: templates/indigo_api/document/_cheatsheet.html:700
 #, python-format
 msgid "Add an editorial remark, text that isn't part of the original document, using <code>%(markup)s</code>."
 msgstr ""
 
-#: templates/indigo_api/document/_cheatsheet.html:602
+#: templates/indigo_api/document/_cheatsheet.html:724
 msgid "Ignore text that looks like a chapter, part or section but isn't"
 msgstr ""
 
-#: templates/indigo_api/document/_cheatsheet.html:606
+#: templates/indigo_api/document/_cheatsheet.html:728
 msgid "You can tell the system to ignore text that looks like a chapter, part, section or any other special words, by putting a backslash <code>\\</code> just before it."
 msgstr ""
 
-#: templates/indigo_api/document/_cheatsheet.html:633
+#: templates/indigo_api/document/_cheatsheet.html:755
 msgid "Starting a Schedule"
 msgstr ""
 
-#: templates/indigo_api/document/_cheatsheet.html:637
+#: templates/indigo_api/document/_cheatsheet.html:759
 msgid "Start a schedule using <code>SCHEDULE</code> and an optional number and title."
 msgstr ""
 
-#: templates/indigo_api/document/_cheatsheet.html:689
+#: templates/indigo_api/document/_cheatsheet.html:811
 msgid "Insert a table"
 msgstr ""
 
-#: templates/indigo_api/document/_cheatsheet.html:693
+#: templates/indigo_api/document/_cheatsheet.html:815
 msgid "Insert a table by clicking <i>Insert, Insert table</i> in the menu."
 msgstr ""
 
-#: templates/indigo_api/document/_cheatsheet.html:698
+#: templates/indigo_api/document/_cheatsheet.html:820
 msgid "See guidance on working with tables in the <a href=\"https://docs.laws.africa/how-tos/tables\" target=\"_blank\">Editor Guide</a>."
 msgstr ""
 
-#: templates/indigo_api/document/_cheatsheet.html:740
+#: templates/indigo_api/document/_cheatsheet.html:862
 msgid "Paste a table"
 msgstr ""
 
-#: templates/indigo_api/document/_cheatsheet.html:743
+#: templates/indigo_api/document/_cheatsheet.html:865
 msgid "Paste a table from a PDF or MS Word by copying it from the source, then pasting it into the editor when in Edit mode."
 msgstr ""
 
-#: templates/indigo_api/document/_cheatsheet.html:761
+#: templates/indigo_api/document/_cheatsheet.html:883
 #: templates/indigo_api/document/_toolbar.html:57
 #, python-format
 msgid "%(country)s Style Guide"
 msgstr ""
 
-#: templates/indigo_api/document/_cheatsheet.html:764
+#: templates/indigo_api/document/_cheatsheet.html:886
 msgid "Full editor documentation"
 msgstr ""
 
@@ -1362,6 +1479,7 @@ msgid "Short title"
 msgstr ""
 
 #: templates/indigo_api/document/_properties.html:15
+#: templates/indigo_api/document/_references.html:29
 #: templates/indigo_api/work/_chooser_modal.html:53
 #: templates/indigo_api/work/_form_content.html:125
 #: templates/indigo_app/place/_work_chooser.html:69
@@ -1389,7 +1507,7 @@ msgid "Date of this version of the document, either the publication date or an a
 msgstr ""
 
 #: templates/indigo_api/document/_properties.html:49
-#: templates/indigo_api/document/show.html:175
+#: templates/indigo_api/document/show.html:172
 msgid "Manage amendments"
 msgstr ""
 
@@ -1415,6 +1533,14 @@ msgstr ""
 
 #: templates/indigo_api/document/_references.html:15
 msgid "Find references"
+msgstr ""
+
+#: templates/indigo_api/document/_references.html:30
+msgid "Reference"
+msgstr ""
+
+#: templates/indigo_api/document/_references.html:45
+msgid "The document does not reference any other works."
 msgstr ""
 
 #: templates/indigo_api/document/_revisions.html:9
@@ -1443,8 +1569,41 @@ msgstr ""
 msgid "Source"
 msgstr ""
 
-#: templates/indigo_api/document/_source_att.html:9 views/places.py:248
+#: templates/indigo_api/document/_source_att.html:9 views/places.py:253
 msgid "Open"
+msgstr ""
+
+#: templates/indigo_api/document/_table_size_options.html:2
+#: templates/indigo_api/document/_toolbar.html:119
+#: templates/indigo_api/document/_toolbar.html:158
+#: templates/indigo_api/document/_toolbar.html:174
+#: templates/indigo_api/document/_toolbar.html:177
+msgid "Default"
+msgstr ""
+
+#: templates/indigo_api/document/_table_size_options.html:3
+#: templates/indigo_api/document/_toolbar.html:178
+msgid "Normal"
+msgstr ""
+
+#: templates/indigo_api/document/_table_size_options.html:4
+#: templates/indigo_api/document/_toolbar.html:179
+msgid "Small"
+msgstr ""
+
+#: templates/indigo_api/document/_table_size_options.html:5
+#: templates/indigo_api/document/_toolbar.html:180
+msgid "Extra small"
+msgstr ""
+
+#: templates/indigo_api/document/_table_size_options.html:6
+#: templates/indigo_api/document/_toolbar.html:181
+msgid "Extra-extra small"
+msgstr ""
+
+#: templates/indigo_api/document/_table_size_options.html:7
+#: templates/indigo_api/document/_toolbar.html:182
+msgid "Mixed"
 msgstr ""
 
 #: templates/indigo_api/document/_task_list.html:5
@@ -1459,7 +1618,7 @@ msgid "No tasks at %(expression_date)s."
 msgstr ""
 
 #: templates/indigo_api/document/_task_overview.html:13
-#: templates/indigo_api/task/_detail.html:25
+#: templates/indigo_api/task/_detail.html:25 views/tasks.py:35
 msgid "assigned"
 msgstr ""
 
@@ -1504,7 +1663,7 @@ msgid "All commands..."
 msgstr ""
 
 #: templates/indigo_api/document/_text_editor.html:20
-#: templates/indigo_api/document/_toolbar.html:110
+#: templates/indigo_api/document/_toolbar.html:135
 msgid "Insert"
 msgstr ""
 
@@ -1647,7 +1806,7 @@ msgstr ""
 msgid "Download as"
 msgstr ""
 
-#: templates/indigo_api/document/_toolbar.html:84 templates/main.html:72
+#: templates/indigo_api/document/_toolbar.html:84 templates/main.html:45
 msgid "Help"
 msgstr ""
 
@@ -1659,41 +1818,99 @@ msgstr ""
 msgid "Edit table"
 msgstr ""
 
-#: templates/indigo_api/document/_toolbar.html:113
-msgid "Insert row above"
+#: templates/indigo_api/document/_toolbar.html:108
+msgid "Table Formatting"
 msgstr ""
 
-#: templates/indigo_api/document/_toolbar.html:114
-msgid "Insert row below"
-msgstr ""
-
-#: templates/indigo_api/document/_toolbar.html:116
-msgid "Insert column left"
+#: templates/indigo_api/document/_toolbar.html:112
+msgid "Text size"
 msgstr ""
 
 #: templates/indigo_api/document/_toolbar.html:117
-msgid "Insert column right"
+msgid "Alignment"
+msgstr ""
+
+#: templates/indigo_api/document/_toolbar.html:120
+msgid "Left"
+msgstr ""
+
+#: templates/indigo_api/document/_toolbar.html:121
+#: templates/indigo_api/document/_toolbar.html:160
+msgid "Centre"
+msgstr ""
+
+#: templates/indigo_api/document/_toolbar.html:122
+msgid "Right"
+msgstr ""
+
+#: templates/indigo_api/document/_toolbar.html:123
+#: templates/indigo_api/document/_toolbar.html:162
+msgid "Justify"
 msgstr ""
 
 #: templates/indigo_api/document/_toolbar.html:126
-msgid "Delete row"
+msgid "Remove cell padding"
 msgstr ""
 
 #: templates/indigo_api/document/_toolbar.html:127
-msgid "Delete column"
+msgid "Remove cell borders"
 msgstr ""
 
-#: templates/indigo_api/document/_toolbar.html:137
-msgid "Merge cells"
+#: templates/indigo_api/document/_toolbar.html:128
+msgid "Default uses publication settings. Unmarked wide tables may keep legacy PDF sizing; choose Normal to override it."
 msgstr ""
 
 #: templates/indigo_api/document/_toolbar.html:138
+msgid "Insert row above"
+msgstr ""
+
+#: templates/indigo_api/document/_toolbar.html:139
+msgid "Insert row below"
+msgstr ""
+
+#: templates/indigo_api/document/_toolbar.html:141
+msgid "Insert column left"
+msgstr ""
+
+#: templates/indigo_api/document/_toolbar.html:142
+msgid "Insert column right"
+msgstr ""
+
+#: templates/indigo_api/document/_toolbar.html:151
+msgid "Delete row"
+msgstr ""
+
+#: templates/indigo_api/document/_toolbar.html:152
+msgid "Delete column"
+msgstr ""
+
+#: templates/indigo_api/document/_toolbar.html:158
+msgid "Default alignment"
+msgstr ""
+
+#: templates/indigo_api/document/_toolbar.html:159
+msgid "Align left"
+msgstr ""
+
+#: templates/indigo_api/document/_toolbar.html:161
+msgid "Align right"
+msgstr ""
+
+#: templates/indigo_api/document/_toolbar.html:163
+msgid "Merge cells"
+msgstr ""
+
+#: templates/indigo_api/document/_toolbar.html:164
 msgid "Heading"
+msgstr ""
+
+#: templates/indigo_api/document/_toolbar.html:173
+msgid "Selected cells: text size"
 msgstr ""
 
 #: templates/indigo_api/document/show.html:26
 #: templates/indigo_api/document_popup.html:9
-#: templates/indigo_app/place/_work_detail_documents.html:13
+#: templates/indigo_app/place/_work_detail_documents.html:13 views/tasks.py:38
 msgid "published"
 msgstr ""
 
@@ -1703,42 +1920,42 @@ msgstr ""
 msgid "draft"
 msgstr ""
 
-#: templates/indigo_api/document/show.html:41
-#: templates/indigo_api/document/show.html:46
+#: templates/indigo_api/document/show.html:44
+#: templates/indigo_api/document/show.html:49
 msgid "Save &amp; publish"
 msgstr ""
 
-#: templates/indigo_api/document/show.html:42
+#: templates/indigo_api/document/show.html:45
 msgid "Save draft"
 msgstr ""
 
-#: templates/indigo_api/document/show.html:47
+#: templates/indigo_api/document/show.html:50
 msgid "Unpublish &amp; save"
 msgstr ""
 
-#: templates/indigo_api/document/show.html:51
+#: templates/indigo_api/document/show.html:54
 msgid "You don't have permission to make changes."
 msgstr ""
 
-#: templates/indigo_api/document/show.html:57
+#: templates/indigo_api/document/show.html:60
 #, python-format
 msgid "<a href=\"%(url)s\">Log in </a> to make changes."
 msgstr ""
 
-#: templates/indigo_api/document/show.html:157
+#: templates/indigo_api/document/show.html:154
 #: templates/indigo_api/work/layout.html:15
-#: templates/indigo_app/place/works.html:4 templates/main.html:39
+#: templates/indigo_app/place/works.html:4 templates/main.html:40
 #: templates/place/detail.html:12 templates/place/detail.html:29
 #: templates/place/detail.html:30 templates/place/detail.html:156
 #: templates/place/detail.html:192 templates/place/tabbed_layout.html:43
 msgid "Works"
 msgstr ""
 
-#: templates/indigo_api/document/show.html:169
+#: templates/indigo_api/document/show.html:166
 msgid "this document"
 msgstr ""
 
-#: templates/indigo_api/document/show.html:179
+#: templates/indigo_api/document/show.html:176
 #: templates/indigo_api/timeline/_work_points_in_time.html:81
 msgid "Provision editor"
 msgstr ""
@@ -1911,6 +2128,8 @@ msgid "Place"
 msgstr ""
 
 #: templates/indigo_api/task/_list_table.html:25
+#: templates/templated_email/annotation_new_reply.email:2
+#: templates/templated_email/annotation_new_reply.email:8
 msgid "Document"
 msgstr ""
 
@@ -1952,6 +2171,7 @@ msgid "You don't have permission to create a task."
 msgstr ""
 
 #: templates/indigo_api/task/form.html:19
+#: templates/indigo_api/work/_form_content.html:77
 msgid "Loading..."
 msgstr ""
 
@@ -2043,9 +2263,12 @@ msgstr ""
 #: templates/indigo_api/work/_commencement_tables.html:47
 #: templates/indigo_api/work/_repeal_tables.html:10
 #: templates/indigo_api/work/_repeal_tables.html:35
-#: templates/place/detail.html:163 templates/place/detail.html:199
+#: templates/place/_place_cards.html:15 templates/place/detail.html:163
+#: templates/place/detail.html:199
 msgid "Work"
-msgstr ""
+msgid_plural "Works"
+msgstr[0] ""
+msgstr[1] ""
 
 #: templates/indigo_api/work/_amendment_tables.html:31
 #: templates/indigo_api/work/_form_amendments_made.html:4
@@ -2257,7 +2480,7 @@ msgstr ""
 msgid "Principal work"
 msgstr ""
 
-#: templates/indigo_api/work/_form_content.html:249 views/places.py:94
+#: templates/indigo_api/work/_form_content.html:249 views/places.py:99
 msgid "Principal works are not simply repeals, amendments or commencements, and should have full text content."
 msgstr ""
 
@@ -2270,7 +2493,7 @@ msgstr ""
 msgid "Taxonomy topics"
 msgstr ""
 
-#: templates/indigo_api/work/_form_content.html:282 views/places.py:56
+#: templates/indigo_api/work/_form_content.html:282 views/places.py:61
 msgid "Assent date"
 msgstr ""
 
@@ -2309,7 +2532,7 @@ msgid "Changes to commencement dates will not automatically update the <a href=\
 msgstr ""
 
 #: templates/indigo_api/work/_form_content.html:478
-#: templates/indigo_app/place/_work_detail_overview.html:40
+#: templates/indigo_app/place/_work_detail_overview.html:45
 msgid "Aliases"
 msgstr ""
 
@@ -2375,7 +2598,7 @@ msgstr ""
 
 #: templates/indigo_api/work/_parent_form.html:4
 #: templates/indigo_api/work/_subsidiary_tables.html:3
-#: templates/indigo_app/place/_work_detail_overview.html:28
+#: templates/indigo_app/place/_work_detail_overview.html:33
 msgid "Primary work"
 msgstr ""
 
@@ -2403,7 +2626,7 @@ msgstr ""
 msgid "Attach document"
 msgstr ""
 
-#: templates/indigo_api/work/_publication_document.html:45
+#: templates/indigo_api/work/_publication_document.html:76
 msgid "Upload publication document"
 msgstr ""
 
@@ -2748,16 +2971,16 @@ msgstr ""
 msgid "Import a document"
 msgstr ""
 
+#: templates/indigo_api/work/import_document.html:20
+msgid "Read the docs"
+msgstr ""
+
 #: templates/indigo_api/work/import_document.html:36
 msgid "What language is the document in?"
 msgstr ""
 
 #: templates/indigo_api/work/import_document.html:53
 msgid "Drag and drop your file here"
-msgstr ""
-
-#: templates/indigo_api/work/import_document.html:54
-msgid "or"
 msgstr ""
 
 #: templates/indigo_api/work/import_document.html:59
@@ -2774,6 +2997,10 @@ msgstr ""
 
 #: templates/indigo_api/work/import_document.html:84
 msgid "What do section titles look like?"
+msgstr ""
+
+#: templates/indigo_api/work/import_document.html:104
+msgid "Section heading"
 msgstr ""
 
 #: templates/indigo_api/work/import_document.html:115
@@ -2811,7 +3038,7 @@ msgstr ""
 msgid "Edit work"
 msgstr ""
 
-#: templates/indigo_api/work/overview.html:62
+#: templates/indigo_api/work/overview.html:62 views/tasks.py:35
 msgid "updated"
 msgstr ""
 
@@ -2841,7 +3068,7 @@ msgstr ""
 msgid "Contributors"
 msgstr ""
 
-#: templates/indigo_api/work/overview.html:162
+#: templates/indigo_api/work/overview.html:162 tests/test_localization.py:42
 #, python-format
 msgid "%(count)s task"
 msgid_plural "%(count)s tasks"
@@ -2862,10 +3089,7 @@ msgstr ""
 
 #: templates/indigo_app/actions/_action_amendment.html:4
 #, python-format
-msgid ""
-"\n"
-"    an amendment at %(date)s on\n"
-"  "
+msgid "an amendment at %(date)s on"
 msgstr ""
 
 #: templates/indigo_app/actions/_action_amendment.html:8
@@ -2876,18 +3100,12 @@ msgstr ""
 
 #: templates/indigo_app/actions/_action_arbitraryexpressiondate.html:4
 #, python-format
-msgid ""
-"\n"
-"    a consolidation at %(date)s on\n"
-"  "
+msgid "a consolidation at %(date)s on"
 msgstr ""
 
 #: templates/indigo_app/actions/_action_commencement.html:4
 #, python-format
-msgid ""
-"\n"
-"    a commencement at %(date)s on\n"
-"  "
+msgid "a commencement at %(date)s on"
 msgstr ""
 
 #: templates/indigo_app/actions/_action_document.html:5
@@ -2930,6 +3148,10 @@ msgstr ""
 msgid "in"
 msgstr ""
 
+#: templates/indigo_app/maintenance.html:6
+msgid "Take a break"
+msgstr ""
+
 #: templates/indigo_app/maintenance.html:8
 #, python-format
 msgid "%(org)s is undergoing maintenance. We'll be back soon."
@@ -2937,14 +3159,8 @@ msgstr ""
 
 #: templates/indigo_app/place/_bulk_approve_form.html:7
 #, python-format
-msgid ""
-"\n"
-"          Approve %(works_length)s work in progress\n"
-"        "
-msgid_plural ""
-"\n"
-"          Approve %(works_length)s works in progress\n"
-"        "
+msgid "Approve %(works_length)s work in progress"
+msgid_plural "Approve %(works_length)s works in progress"
 msgstr[0] ""
 msgstr[1] ""
 
@@ -2982,19 +3198,12 @@ msgstr ""
 
 #: templates/indigo_app/place/_bulk_approve_form.html:158
 #, python-format
-msgid ""
-"\n"
-"                                Create task: %(amended_title)s (%(amended_numbered_title)s) amended by %(amending_title)s (%(amending_numbered_title)s) – %(date)s\n"
-"                              "
+msgid "Create task: %(amended_title)s (%(amended_numbered_title)s) amended by %(amending_title)s (%(amending_numbered_title)s) – %(date)s"
 msgstr ""
 
 #: templates/indigo_app/place/_bulk_approve_form.html:163
 #, python-format
-msgid ""
-"\n"
-"Apply the amendments made by %(title)s (%(numbered_title)s) on the given date.\n"
-"\n"
-"The amendment has already been linked, so start at Step 3 of https://docs.laws.africa/managing-works/amending-works."
+msgid "Apply the amendments made by %(title)s (%(numbered_title)s) on the given date. The amendment has already been linked, so start at Step 3 of https://docs.laws.africa/managing-works/amending-works."
 msgstr ""
 
 #: templates/indigo_app/place/_bulk_approve_form.html:174
@@ -3073,7 +3282,12 @@ msgstr ""
 msgid "%(count)s total"
 msgstr ""
 
-#: templates/indigo_app/place/_work_detail_overview.html:54
+#: templates/indigo_app/place/_work_detail_overview.html:23
+#, python-format
+msgid "starting on page %(start_page)s"
+msgstr ""
+
+#: templates/indigo_app/place/_work_detail_overview.html:59
 msgid "Topics"
 msgstr ""
 
@@ -3183,12 +3397,12 @@ msgstr ""
 msgid "My tasks"
 msgstr ""
 
-#: templates/indigo_app/user_account/_sidebar.html:6
-msgid "Profile"
+#: templates/indigo_app/terms.html:12
+msgid "Please fill me in by creating a file called <code>templates/indigo_app/terms.html</code>."
 msgstr ""
 
-#: templates/indigo_app/user_account/_sidebar.html:12
-msgid "Email addresses"
+#: templates/indigo_app/user_account/_sidebar.html:6
+msgid "Profile"
 msgstr ""
 
 #: templates/indigo_app/user_account/_sidebar.html:17
@@ -3223,61 +3437,41 @@ msgstr ""
 msgid "Mainentance mode. Only staff can use the site."
 msgstr ""
 
-#: templates/main.html:55
-msgid "Account"
+#: templates/main.html:28
+msgid "Toggle navigation"
 msgstr ""
 
-#: templates/main.html:59
-msgid "Site settings"
-msgstr ""
-
-#: templates/main.html:63 templates/main.html:122
-msgid "Log out"
-msgstr ""
-
-#: templates/main.html:74 templates/main.html:133
+#: templates/main.html:47 templates/main.html:134
 msgid "Documentation"
 msgstr ""
 
-#: templates/main.html:75 templates/main.html:134
+#: templates/main.html:48 templates/main.html:135
 msgid "Feedback"
 msgstr ""
 
-#: templates/main.html:78 templates/main.html:135
+#: templates/main.html:51 templates/main.html:136
 msgid "Indigo on GitHub"
 msgstr ""
 
-#: templates/main.html:81 templates/main.html:142
+#: templates/main.html:54 templates/main.html:143
 msgid "Terms of Use &amp; Privacy Policy"
 msgstr ""
 
-#: templates/main.html:121
-msgid "Your account"
+#: templates/main.html:71
+msgid "Account"
 msgstr ""
 
-#: templates/place/_place_cards.html:15
-msgid ""
-"\n"
-"                    Work\n"
-"                  "
-msgid_plural ""
-"\n"
-"                    Works\n"
-"                  "
-msgstr[0] ""
-msgstr[1] ""
+#: templates/main.html:75
+msgid "Site settings"
+msgstr ""
 
-#: templates/place/_place_cards.html:23
-msgid ""
-"\n"
-"                    Task\n"
-"                  "
-msgid_plural ""
-"\n"
-"                    Tasks\n"
-"                  "
-msgstr[0] ""
-msgstr[1] ""
+#: templates/main.html:79 templates/main.html:123
+msgid "Log out"
+msgstr ""
+
+#: templates/main.html:122
+msgid "Your account"
+msgstr ""
 
 #: templates/place/_place_cards.html:36
 msgid "As at date"
@@ -3374,22 +3568,26 @@ msgid "The text to display on a document's coverpage when no Gazette (or publica
 msgstr ""
 
 #: templates/place/settings.html:71
+msgid "Shown on the HTML and PDF cover page of every document in this place."
+msgstr ""
+
+#: templates/place/settings.html:84
 msgid "The text to display on a document's coverpage when it's part of a consolidation."
 msgstr ""
 
-#: templates/place/settings.html:87
+#: templates/place/settings.html:100
 msgid "Is a consolidation being worked on in this place?<br> If checked, a Consolidation point in time will be created on bulk import for all principal works that are older than the given consolidation date — which is either the consolidation_date given per work in the spreadsheet or the as-at date recorded here.<br> For example, if the consolidation date is in 2000 and an Act is from 2001, a consolidation point in time will NOT be created for that Act on bulk import."
 msgstr ""
 
-#: templates/place/settings.html:103
+#: templates/place/settings.html:116
 msgid "Are Chapters used for Acts in this place?<br> If checked, the 'cap' column will be recorded on bulk import."
 msgstr ""
 
-#: templates/place/settings.html:117
+#: templates/place/settings.html:130
 msgid "Is the publication date optional in this place?"
 msgstr ""
 
-#: templates/place/settings.html:131
+#: templates/place/settings.html:144
 #, python-format
 msgid "Download full legislation index for %(place)s"
 msgstr ""
@@ -3460,208 +3658,339 @@ msgstr ""
 msgid "The %(INDIGO_ORGANISATION)s Team"
 msgstr ""
 
-#: views/documents.py:146
+#: templates/templated_email/badge_awarded.email:2
+msgid "Achievement unlocked"
+msgstr ""
+
+#: templates/templated_email/badge_awarded.email:7
+msgid "Achievement unlocked!"
+msgstr ""
+
+#: templates/templated_email/badge_awarded.email:10
+#, python-format
+msgid "Congratulations %(name)s, you've unlocked the <b>%(badge)s</b> badge:"
+msgstr ""
+
+#: templates/templated_email/badge_awarded.email:14
+msgid "Nice work!"
+msgstr ""
+
+#: templates/templated_email/task_assigned.email:11
+#, python-format
+msgid "%(name)s asked you to review the task"
+msgstr ""
+
+#: templates/templated_email/task_assigned.email:13
+#, python-format
+msgid "%(name)s assigned you the task"
+msgstr ""
+
+#: templates/templated_email/task_changes_requested.email:10
+#, python-format
+msgid "%(name)s requested changes on task"
+msgstr ""
+
+#: templates/templated_email/task_closed_submitter.email:8
+#, python-format
+msgid "%(name)s approved the task"
+msgstr ""
+
+#: templates/templated_email/task_closed_submitter.email:22
+#, python-format
+msgid "Nice work, %(name)s!"
+msgstr ""
+
+#: templates/templated_email/task_new_comment.email:8
+#, python-format
+msgid "%(name)s commented on"
+msgstr ""
+
+#: templates/templated_email/task_resubmitted.email:10
+#, python-format
+msgid "%(name)s resubmitted a task which you previously reviewed"
+msgstr ""
+
+#: views/documents.py:141
 #, python-format
 msgid "No provision with this id found: '%(eid)s'"
 msgstr ""
 
-#: views/places.py:53
+#: views/places.py:58
 msgid "Publication"
 msgstr ""
 
-#: views/places.py:78
+#: views/places.py:83
 msgid "As-at date"
 msgstr ""
 
-#: views/places.py:82
+#: views/places.py:87
 msgid "Consolidation date"
 msgstr ""
 
-#: views/places.py:86
+#: views/places.py:91
 msgid "Consolidation note"
 msgstr ""
 
-#: views/places.py:90
+#: views/places.py:95
 msgid "Disclaimer"
 msgstr ""
 
-#: views/places.py:254
+#: views/places.py:259
 msgid "Assigned"
 msgstr ""
 
-#: views/places.py:260
+#: views/places.py:265
 msgid "Pending review"
 msgstr ""
 
-#: views/places.py:328
+#: views/places.py:333
 msgid "List introductions containing remarks"
 msgstr ""
 
-#: views/places.py:329
+#: views/places.py:334
 msgid "Adjacent block lists"
 msgstr ""
 
-#: views/places.py:393
+#: views/places.py:398
 #, python-format
 msgid "Expression must produce elements, but found %(classname)s instead."
 msgstr ""
 
-#: views/places.py:442
+#: views/places.py:447
 msgid "Settings updated."
 msgstr ""
 
-#: views/places.py:468
+#: views/places.py:473
 msgid "Users updated."
 msgstr ""
 
-#: views/places.py:481
+#: views/places.py:486
 #, python-format
 msgid "Full index for %(place)s.xlsx"
 msgstr ""
 
-#: views/places.py:536
+#: views/places.py:541
 #, python-format
 msgid "legislation %(place)s.xlsx"
 msgstr ""
 
-#: views/places.py:679
+#: views/places.py:689
 #, python-format
 msgid "Updated %(works_count)s works."
 msgstr ""
 
-#: views/places.py:705
+#: views/places.py:715
 #, python-format
 msgid "Approved %(works_count)s works."
 msgstr ""
 
-#: views/places.py:707
+#: views/places.py:717
 #, python-format
 msgid "Created %(import_tasks_count)s Import tasks."
 msgstr ""
 
-#: views/places.py:709
+#: views/places.py:719
 #, python-format
 msgid "Created %(gazette_tasks_count)s Gazette tasks."
 msgstr ""
 
-#: views/places.py:711
+#: views/places.py:721
 #, python-format
 msgid "Created %(amendment_tasks_count)s Amendment tasks."
 msgstr ""
 
-#: views/places.py:728
+#: views/places.py:738
 #, python-format
 msgid "Unapproved %(works_count)s works."
 msgstr ""
 
-#: views/places.py:768
+#: views/places.py:778
 #, python-format
 msgid "Linked references for %(n_docs)s documents, with %(n_changed)s documents changed."
 msgstr ""
 
-#: views/tasks.py:421
+#: views/tasks.py:35
+msgid "created"
+msgstr ""
+
+#: views/tasks.py:36
+msgid "unassigned"
+msgstr ""
+
+#: views/tasks.py:36
+msgid "picked up"
+msgstr ""
+
+#: views/tasks.py:36
+msgid "submitted"
+msgstr ""
+
+#: views/tasks.py:37
+msgid "requested changes to"
+msgstr ""
+
+#: views/tasks.py:37
+msgid "unapproved"
+msgstr ""
+
+#: views/tasks.py:38
+msgid "unpublished"
+msgstr ""
+
+#: views/tasks.py:38
+msgid "deleted"
+msgstr ""
+
+#: views/tasks.py:39
+msgid "partially unblocked"
+msgstr ""
+
+#: views/tasks.py:39
+msgid "resolved a task previously blocking"
+msgstr ""
+
+#: views/tasks.py:437
 msgid "submitted for review"
 msgstr ""
 
-#: views/tasks.py:423
+#: views/tasks.py:438
 msgid "returned with changes requested"
 msgstr ""
 
-#: views/tasks.py:424
+#: views/tasks.py:439
+msgid "cancelled"
+msgstr ""
+
+#: views/tasks.py:440
+msgid "reopened"
+msgstr ""
+
+#: views/tasks.py:441
+msgid "approved"
+msgstr ""
+
+#: views/tasks.py:442
+msgid "finished"
+msgstr ""
+
+#: views/tasks.py:443
+msgid "blocked"
+msgstr ""
+
+#: views/tasks.py:444
+msgid "unblocked"
+msgstr ""
+
+#: views/tasks.py:446
 #, python-format
 msgid "Task '%(title)s' has been %(verb)s"
 msgstr ""
 
-#: views/tasks.py:461
+#: views/tasks.py:483
 #, python-format
 msgid "Task '%(title)s' has been unassigned"
 msgstr ""
 
-#: views/tasks.py:468
+#: views/tasks.py:490
 #, python-format
 msgid "You have picked up the task '%(title)s'"
 msgstr ""
 
-#: views/tasks.py:470
+#: views/tasks.py:492
 #, python-format
 msgid "Task '%(title)s' has been assigned"
 msgstr ""
 
-#: views/tasks.py:505
+#: views/tasks.py:527
 #, python-format
 msgid "Task '%(title)s' has been updated"
 msgstr ""
 
-#: views/tasks.py:510
+#: views/tasks.py:532
 #, python-format
 msgid "Task '%(title)s' has been blocked"
 msgstr ""
 
-#: views/tasks.py:516
+#: views/tasks.py:538
 #, python-format
 msgid "Task '%(title)s' has been unblocked"
 msgstr ""
 
-#: views/tasks.py:555
+#: views/tasks.py:577
 #, python-format
-msgid "Unassigned %(count)d task%(plural)s"
-msgstr ""
+msgid "Unassigned %(count)d task"
+msgid_plural "Unassigned %(count)d tasks"
+msgstr[0] ""
+msgstr[1] ""
 
-#: views/tasks.py:557
+#: views/tasks.py:581
 #, python-format
-msgid "Assigned %(count)d task%(plural)s to %(user)s"
-msgstr ""
+msgid "Assigned %(count)d task to %(user)s"
+msgid_plural "Assigned %(count)d tasks to %(user)s"
+msgstr[0] ""
+msgstr[1] ""
 
-#: views/tasks.py:562
+#: views/tasks.py:587
 msgid "Computer says no."
 msgstr ""
 
-#: views/tasks.py:584
+#: views/tasks.py:609
 #, python-format
-msgid "%(verb)s %(count)d task%(plural)s"
-msgstr ""
+msgid "Blocked %(count)d task"
+msgid_plural "Blocked %(count)d tasks"
+msgstr[0] ""
+msgstr[1] ""
 
-#: views/tasks.py:588
+#: views/tasks.py:611
 #, python-format
-msgid "Couldn't %(verb)s %(count)d task%(plural)s"
-msgstr ""
+msgid "Unblocked %(count)d task"
+msgid_plural "Unblocked %(count)d tasks"
+msgstr[0] ""
+msgstr[1] ""
 
-#: views/works.py:214
+#: views/tasks.py:615
+#, python-format
+msgid "Could not update %(count)d task"
+msgid_plural "Could not update %(count)d tasks"
+msgstr[0] ""
+msgstr[1] ""
+
+#: views/works.py:221
 msgid "Work updated."
 msgstr ""
 
-#: views/works.py:318
+#: views/works.py:325
 #, python-format
 msgid "Deleted %(title)s · %(frbr_uri)s"
 msgstr ""
 
-#: views/works.py:321
+#: views/works.py:328
 msgid "This work cannot be deleted while linked documents and related works exist."
 msgstr ""
 
-#: views/works.py:856 views/works.py:858
+#: views/works.py:863 views/works.py:865
 #, python-format
 msgid "Restored version %(version_id)s"
 msgstr ""
 
-#: views/works.py:920
+#: views/works.py:927
 msgid "Unable to get spreadsheet ID from URL"
 msgstr ""
 
-#: views/works.py:927
+#: views/works.py:934
 #, python-format
 msgid "Unable to fetch spreadsheet information. Is your spreadsheet shared with %(email)s?"
 msgstr ""
 
-#: views/works.py:1025
+#: views/works.py:1032
 #, python-format
 msgid "Error during import: %(error)s"
 msgstr ""
 
-#: views/works.py:1138
+#: views/works.py:1145
 msgid "Match on title"
 msgstr ""
 
-#: views/works.py:1139
+#: views/works.py:1146
 msgid "Match on year and number"
 msgstr ""

@@ -1,3 +1,4 @@
+{% load i18n %}
 <ul class="list-group mb-3">
   {% for facet in facets %}
     <li class="list-group-item facet-group" data-component="FacetGroup">
@@ -12,7 +13,7 @@
                      form="{{ form_id }}">
               <label class="form-check-label" for="{{ facet.name }}_{{ forloop.counter0 }}">
                 {% if item.icon %}<i class="fa fa-fw {{ item.icon }}"></i>{% endif %}
-                {% if item.negated %}<span class="badge bg-warning text-dark">NOT</span>{% endif %}
+                {% if item.negated %}<span class="badge bg-warning text-dark">{% trans 'NOT' %}</span>{% endif %}
                 {{ item.label }}
               </label>
               <a href="#" class="negate fa fa-fw {% if item.negated %}fa-search-plus{% else %}fa-search-minus{% endif %}"></a>

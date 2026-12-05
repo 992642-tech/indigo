@@ -5,7 +5,7 @@
     <div class="modal-content">
       <div class="modal-header">
         <h5 class="modal-title">{% trans 'Attachments' %}</h5>
-        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="{% trans 'Close' %}"></button>
       </div>
 
       <div class="modal-body scrollable">
@@ -13,7 +13,7 @@
       </div>
 
       <div class="modal-footer">
-        <button type="button" class="btn btn-primary" data-bs-dismiss="modal" aria-label="Close">{% trans 'Close' %}</button>
+        <button type="button" class="btn btn-primary" data-bs-dismiss="modal" aria-label="{% trans 'Close' %}">{% trans 'Close' %}</button>
       </div>
     </div>
   </div>
@@ -49,8 +49,8 @@
   <li class="add-attachment">
     <div class="wrapper">
       <input type="file" id="new-attachment-file" multiple="true">
-      <h4>Drag and drop a file</h4>
-      <h5>or</h5>
+      <h4>{% endverbatim %}{% trans 'Drag and drop a file' %}{% verbatim %}</h4>
+      <h5>{% endverbatim %}{% trans 'or' %}{% verbatim %}</h5>
       <button class="btn btn-secondary">{% endverbatim %}{% trans 'Choose a file' %}{% verbatim %}</button>
     </div>
   </li>

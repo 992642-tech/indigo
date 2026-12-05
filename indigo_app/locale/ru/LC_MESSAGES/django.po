@@ -1,0 +1,4006 @@
+# Russian translations for Indigo.
+# Distributed under the same license as Indigo.
+msgid ""
+msgstr ""
+"Project-Id-Version: Indigo\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-06 00:14+0300\n"
+"PO-Revision-Date: 2026-12-05 23:00+0300\n"
+"Last-Translator: Indigo contributors\n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+
+#: forms/documents.py:28
+msgid "Invalid json data"
+msgstr "Некорректные данные JSON"
+
+#: forms/places.py:25 forms/works.py:1677
+msgid "Please enter a valid Google Sheets URL, such as https://docs.google.com/spreadsheets/d/ABCXXX/"
+msgstr "Введите корректный URL Google Таблицы, например https://docs.google.com/spreadsheets/d/ABCXXX/"
+
+#: forms/places.py:36
+msgid "Users with edit permissions"
+msgstr "Пользователи с правом редактирования"
+
+#: forms/places.py:52
+msgid "XPath"
+msgstr "XPath"
+
+#: forms/places.py:53
+msgid "Parent context"
+msgstr "Родительский контекст"
+
+#: forms/places.py:53 forms/tasks.py:23 forms/tasks.py:37
+#: templates/indigo_api/task/_labels.html:10
+#: templates/indigo_api/work/_publication_document.html:50 views/tasks.py:337
+msgid "None"
+msgstr "Нет"
+
+#: forms/places.py:53
+msgid "1 level"
+msgstr "1 уровень"
+
+#: forms/places.py:53
+msgid "2 levels"
+msgstr "2 уровня"
+
+#: forms/places.py:54
+msgid "Include localities"
+msgstr "Включить территории"
+
+#: forms/places.py:55
+msgid "Global search"
+msgstr "Глобальный поиск"
+
+#: forms/tasks.py:23 forms/works.py:925
+#: templates/indigo_api/work/batch_create.html:151
+#: templates/indigo_api/work/batch_create.html:285
+msgid "Type"
+msgstr "Тип"
+
+#: forms/tasks.py:24
+msgid "Blocked by"
+msgstr "Блокирующие задачи"
+
+#: forms/tasks.py:107 templates/indigo_api/task/_detail.html:77
+msgid "Input file"
+msgstr "Исходный файл"
+
+#: forms/tasks.py:107 templates/indigo_api/task/_detail.html:90
+msgid "Output file"
+msgstr "Выходной файл"
+
+#: forms/tasks.py:109
+msgid "Input URL"
+msgstr "Исходный URL"
+
+#: forms/tasks.py:109
+msgid "Output URL"
+msgstr "Выходной URL"
+
+#: forms/tasks.py:149 templates/indigo_api/task/_detail.html:172
+msgid "Labels"
+msgstr "Метки"
+
+#: forms/tasks.py:150
+msgid "State"
+msgstr "Состояние"
+
+#: forms/tasks.py:151 templates/indigo_api/task/_card_single.html:59
+#: templates/indigo_api/task/_detail.html:135
+#: templates/indigo_api/task/_list_table.html:19
+#: templates/templated_email/_task_detail_block.html:12
+#: templates/templated_email/_task_detail_block.html:17
+msgid "Assigned to"
+msgstr "Исполнитель"
+
+#: forms/tasks.py:152 templates/indigo_api/task/_card_single.html:119
+msgid "Submitted by"
+msgstr "Передал на проверку"
+
+#: forms/tasks.py:153
+msgid "Task type"
+msgstr "Тип задачи"
+
+#: forms/tasks.py:172 forms/tasks.py:173 forms/tasks.py:307
+msgid "(Not assigned)"
+msgstr "(Не назначен)"
+
+#: forms/tasks.py:191 forms/works.py:991
+msgid "Created at (newest first)"
+msgstr "По дате создания: сначала новые"
+
+#: forms/tasks.py:191 forms/works.py:991
+msgid "Created at (oldest first)"
+msgstr "По дате создания: сначала старые"
+
+#: forms/tasks.py:192 forms/works.py:992
+msgid "Updated at (newest first)"
+msgstr "По дате обновления: сначала новые"
+
+#: forms/tasks.py:192 forms/works.py:992
+msgid "Updated at (oldest first)"
+msgstr "По дате обновления: сначала старые"
+
+#: forms/tasks.py:340 templates/indigo_api/task/_detail.html:141
+msgid "Unassigned"
+msgstr "Без исполнителя"
+
+#: forms/tasks.py:351
+#, python-format
+msgid "That user doesn't have appropriate permissions for %(country)s"
+msgstr "У этого пользователя нет необходимых прав для %(country)s"
+
+#: forms/users.py:12 forms/users.py:28
+msgid "First name"
+msgstr "Имя"
+
+#: forms/users.py:13 forms/users.py:29
+msgid "Last name"
+msgstr "Фамилия"
+
+#: forms/users.py:14 templates/indigo_api/document/_properties.html:19
+msgid "Language"
+msgstr "Язык"
+
+#: forms/users.py:35 templates/account/signup.html:106
+msgid "Creating new accounts is currently not allowed."
+msgstr "Создание новых учётных записей сейчас недоступно."
+
+#: forms/works.py:40
+msgid "Enter an expression FRBR URI."
+msgstr "Введите FRBR URI редакции."
+
+#: forms/works.py:79 views/works.py:1248
+msgid "Start page"
+msgstr "Начальная страница"
+
+#: forms/works.py:82 views/works.py:1251
+msgid "The page in the publication document where this work starts."
+msgstr "Страница исходной публикации, с которой начинается этот акт."
+
+#: forms/works.py:321
+msgid "Error building FRBR URI"
+msgstr "Ошибка формирования FRBR URI"
+
+#: forms/works.py:419
+msgid "Alias"
+msgstr "Альтернативное название"
+
+#: forms/works.py:507
+msgid "Amending work and date must be unique together."
+msgstr "Сочетание изменяющего акта и даты должно быть уникальным."
+
+#: forms/works.py:512 templates/indigo_api/work/batch_create.html:152
+#: templates/indigo_api/work/batch_create.html:286
+msgid "Number"
+msgstr "Номер"
+
+#: forms/works.py:513
+msgid "Validity start date"
+msgstr "Дата начала действия"
+
+#: forms/works.py:514
+msgid "Validity end date"
+msgstr "Дата окончания действия"
+
+#: forms/works.py:515
+msgid "Revision name"
+msgstr "Название пересмотренного издания"
+
+#: forms/works.py:523
+msgid "Name"
+msgstr "Название"
+
+#: forms/works.py:623
+msgid "Consolidation dates must be unique."
+msgstr "Даты сводных редакций должны быть уникальными."
+
+#: forms/works.py:659
+msgid "A main commencement already exists."
+msgstr "Основная дата вступления в силу уже указана."
+
+#: forms/works.py:669
+msgid "A commencement for all provisions must be the only commencement."
+msgstr "Если вступление в силу охватывает все положения, оно должно быть единственным."
+
+#: forms/works.py:676
+msgid "Cannot specify all provisions, and a list of provisions."
+msgstr "Нельзя одновременно указать все положения и список отдельных положений."
+
+#: forms/works.py:683
+msgid "A commencement at this date and with this commencing work already exists."
+msgstr "Вступление в силу с этой датой и этим вводящим актом уже существует."
+
+#: forms/works.py:751 forms/works.py:803
+msgid "It seems that commencements have been edited elsewhere. Cancel your edits and make them again."
+msgstr "Сведения о вступлении в силу были изменены в другом месте. Отмените свои изменения и внесите их заново."
+
+#: forms/works.py:762
+msgid "Commencing work and date must be unique together."
+msgstr "Сочетание вводящего акта и даты должно быть уникальным."
+
+#: forms/works.py:813
+msgid "Commenced work, commencing work, and date must be unique together."
+msgstr "Сочетание вводимого акта, вводящего акта и даты должно быть уникальным."
+
+#: forms/works.py:910 templates/indigo_api/document/_secondary_pane.html:11
+#: templates/indigo_app/place/_work_detail.html:35
+msgid "Amendments"
+msgstr "Изменения"
+
+#: forms/works.py:914 templates/indigo_api/work/related.html:18
+msgid "Commencement"
+msgstr "Вступление в силу"
+
+#: forms/works.py:915
+msgid "Not commenced"
+msgstr "Не вступил в силу"
+
+#: forms/works.py:915
+msgid "Commencement date unknown"
+msgstr "Дата вступления в силу неизвестна"
+
+#: forms/works.py:915 views/places.py:64
+msgid "Commenced"
+msgstr "Вступил в силу"
+
+#: forms/works.py:916
+msgid "Partially commenced"
+msgstr "Вступил в силу частично"
+
+#: forms/works.py:916
+msgid "Multiple commencements"
+msgstr "Несколько дат вступления в силу"
+
+#: forms/works.py:921 templates/indigo_app/place/_work_detail.html:43
+msgid "Repeals"
+msgstr "Утрата силы"
+
+#: forms/works.py:921
+msgid "Not repealed"
+msgstr "Не утратил силу"
+
+#: forms/works.py:921
+msgid "Repealed"
+msgstr "Утратил силу"
+
+#: forms/works.py:926 templates/place/detail.html:63
+msgid "Stubs"
+msgstr "Заглушки"
+
+#: forms/works.py:926 templates/indigo_api/work/_form_content.html:253
+msgid "Stub"
+msgstr "Заглушка"
+
+#: forms/works.py:926
+msgid "Not a stub"
+msgstr "Не заглушка"
+
+#: forms/works.py:927 forms/works.py:928
+msgid "Work in progress"
+msgstr "В работе"
+
+#: forms/works.py:928 templates/indigo_api/work/overview.html:101
+msgid "Approved"
+msgstr "Утверждён"
+
+#: forms/works.py:930
+msgid "Point in time status"
+msgstr "Статус редакции"
+
+#: forms/works.py:931
+msgid "Published"
+msgstr "Опубликован"
+
+#: forms/works.py:931
+msgid "Draft"
+msgstr "Черновик"
+
+#: forms/works.py:935 forms/works.py:936 views/places.py:98
+msgid "Principal"
+msgstr "Основной"
+
+#: forms/works.py:936
+msgid "Not Principal"
+msgstr "Не основной"
+
+#: forms/works.py:938 templates/indigo_api/document/_secondary_pane.html:8
+#: templates/indigo_api/task/list.html:4
+#: templates/indigo_api/work/batch_create.html:160
+#: templates/indigo_api/work/batch_create.html:293
+#: templates/indigo_api/work/layout.html:46
+#: templates/indigo_api/work/tasks.html:4
+#: templates/indigo_app/place/_work_detail.html:60 templates/main.html:39
+#: templates/place/detail.html:102 templates/place/tabbed_layout.html:47
+msgid "Tasks"
+msgstr "Задачи"
+
+#: forms/works.py:939
+msgid "Has open tasks"
+msgstr "Есть открытые задачи"
+
+#: forms/works.py:939
+msgid "Has unblocked tasks"
+msgstr "Есть незаблокированные задачи"
+
+#: forms/works.py:940
+msgid "Has only blocked tasks"
+msgstr "Все задачи заблокированы"
+
+#: forms/works.py:940
+msgid "Has no open tasks"
+msgstr "Нет открытых задач"
+
+#: forms/works.py:942
+msgid "Primary and subsidiary"
+msgstr "Основные и подзаконные"
+
+#: forms/works.py:943 templates/place/detail.html:69
+msgid "Primary"
+msgstr "Основные"
+
+#: forms/works.py:943 templates/indigo_api/work/related.html:11
+#: templates/indigo_app/place/_work_detail.html:51
+#: templates/place/detail.html:78
+msgid "Subsidiary"
+msgstr "Подзаконные"
+
+#: forms/works.py:945 templates/indigo_api/work/_form_consolidations.html:4
+msgid "Consolidations"
+msgstr "Сводные редакции"
+
+#: forms/works.py:946
+msgid "Has consolidation"
+msgstr "Есть сводная редакция"
+
+#: forms/works.py:946
+msgid "No consolidation"
+msgstr "Нет сводной редакции"
+
+#: forms/works.py:948 templates/indigo_api/work/_publication_document.html:4
+#: templates/indigo_app/place/_work_detail_overview.html:17
+msgid "Publication document"
+msgstr "Исходная публикация"
+
+#: forms/works.py:949
+msgid "Has publication document"
+msgstr "Есть исходная публикация"
+
+#: forms/works.py:950
+msgid "No publication document"
+msgstr "Нет исходной публикации"
+
+#: forms/works.py:952 templates/indigo_api/work/amendments.html:5
+#: templates/indigo_api/work/amendments.html:8
+#: templates/indigo_api/work/layout.html:40
+#: templates/indigo_app/place/_work_detail.html:17
+msgid "Points in time"
+msgstr "Редакции по датам"
+
+#: forms/works.py:953
+msgid "Has one point in time"
+msgstr "Есть одна редакция"
+
+#: forms/works.py:953
+msgid "Has multiple points in time"
+msgstr "Есть несколько редакций"
+
+#: forms/works.py:954
+msgid "Has no points in time"
+msgstr "Нет редакций"
+
+#: forms/works.py:958 templates/indigo_api/work/_amendment_tables.html:10
+#: templates/indigo_api/work/_amendment_tables.html:38
+#: templates/indigo_api/work/_commencement_tables.html:10
+#: templates/indigo_api/work/_commencement_tables.html:46
+#: templates/indigo_api/work/_repeal_tables.html:9
+#: templates/indigo_api/work/_repeal_tables.html:34
+msgid "Date"
+msgstr "Дата"
+
+#: forms/works.py:993
+msgid "Date (newest first)"
+msgstr "По дате: сначала новые"
+
+#: forms/works.py:993
+msgid "Date (oldest first)"
+msgstr "По дате: сначала старые"
+
+#: forms/works.py:994
+msgid "Title (A-Z)"
+msgstr "По названию: А–Я"
+
+#: forms/works.py:994
+msgid "Title (Z-A)"
+msgstr "По названию: Я–А"
+
+#: forms/works.py:995
+msgid "Number (ascending)"
+msgstr "По номеру: по возрастанию"
+
+#: forms/works.py:995
+msgid "Number (descending)"
+msgstr "По номеру: по убыванию"
+
+#: forms/works.py:1628
+msgid "Create and block tasks"
+msgstr "Создать и заблокировать задачи"
+
+#: forms/works.py:1628
+msgid "Create and cancel tasks"
+msgstr "Создать и отменить задачи"
+
+#: forms/works.py:1690
+msgid "Import content"
+msgstr "Импортировать текст"
+
+#: forms/works.py:1690
+msgid "Link gazette"
+msgstr "Связать официальный вестник"
+
+#: models.py:23
+msgid "user"
+msgstr "пользователь"
+
+#: models.py:24 models.py:59
+msgid "country"
+msgstr "страна"
+
+#: models.py:25
+msgid "accepted terms"
+msgstr "условия приняты"
+
+#: models.py:26
+msgid "Countries the user can work with."
+msgstr "Страны, с которыми может работать пользователь."
+
+#: models.py:26
+msgid "permitted countries"
+msgstr "разрешённые страны"
+
+#: models.py:27
+msgid "language"
+msgstr "язык"
+
+#: models.py:27
+msgid "Preferred language"
+msgstr "Предпочитаемый язык"
+
+#: models.py:32
+msgid "editor"
+msgstr "редактор"
+
+#: models.py:33
+msgid "editors"
+msgstr "редакторы"
+
+#: models.py:60
+msgid "name"
+msgstr "название"
+
+#: models.py:60
+msgid "Name of this publication"
+msgstr "Название этого издания"
+
+#: models.py:65
+msgid "publication"
+msgstr "издание"
+
+#: models.py:66
+msgid "publications"
+msgstr "издания"
+
+#: templates/400.html:6 templates/400.html:9
+msgid "400 Bad Request"
+msgstr "400 — Некорректный запрос"
+
+#: templates/400.html:11 templates/404.html:13 templates/500.html:13
+#: templates/main.html:38 templates/main.html:119
+msgid "Home"
+msgstr "Главная"
+
+#: templates/403.html:4 templates/403.html:14
+msgid "Permission Denied"
+msgstr "Доступ запрещён"
+
+#: templates/403.html:16
+msgid "You don't have permission to do that."
+msgstr "У вас нет прав на это действие."
+
+#: templates/404.html:6 templates/404.html:9
+msgid "404 Not Found"
+msgstr "404 — Страница не найдена"
+
+#: templates/404.html:11
+msgid "We could not find that page."
+msgstr "Не удалось найти эту страницу."
+
+#: templates/500.html:6
+msgid "400 Server Error"
+msgstr "400 — Ошибка сервера"
+
+#: templates/500.html:9
+msgid "500 Server Error"
+msgstr "500 — Ошибка сервера"
+
+#: templates/500.html:11
+msgid "Whoops, something went wrong."
+msgstr "Произошла ошибка."
+
+#: templates/_messages.html:8 templates/_messages.html:17
+#: templates/indigo_api/document/_attachments.html:8
+#: templates/indigo_api/document/_attachments.html:16
+#: templates/indigo_api/document/_cheatsheet.html:9
+#: templates/indigo_api/document/_cheatsheet.html:887
+#: templates/indigo_api/document/_defined_terms.html:36
+#: templates/indigo_api/document/_insert_image_modal.html:8
+#: templates/indigo_api/document/_italics_terms.html:51
+#: templates/indigo_api/document/_properties.html:8
+#: templates/indigo_api/document/_properties.html:61
+#: templates/indigo_api/document/_references.html:16
+#: templates/indigo_api/document/_revisions.html:18
+#: templates/indigo_api/work/_chooser_modal.html:8
+#: templates/indigo_api/work/_form_offcanvas_body.html:14
+#: templates/indigo_app/place/_work_chooser.html:7
+msgid "Close"
+msgstr "Закрыть"
+
+#: templates/account/_social_buttons.html:14
+#, python-format
+msgid "Log in with %(provider)s"
+msgstr "Войти через %(provider)s"
+
+#: templates/account/_social_buttons.html:20
+msgid "OR"
+msgstr "ИЛИ"
+
+#: templates/account/email.html:12
+#: templates/indigo_app/user_account/_sidebar.html:12
+msgid "Email addresses"
+msgstr "Адреса электронной почты"
+
+#: templates/account/email.html:16
+msgid "You can use any of these email addresses to log in."
+msgstr "Для входа можно использовать любой из этих адресов электронной почты."
+
+#: templates/account/email.html:18
+#: templates/indigo_api/commencement_detail.html:60
+#: templates/indigo_api/work/batch_create.html:55
+msgid "Note:"
+msgstr "Примечание:"
+
+#: templates/account/email.html:19
+msgid "We only send email notifications to your <strong>primary</strong> email address."
+msgstr "Уведомления отправляются только на <strong>основной</strong> адрес электронной почты."
+
+#: templates/account/email.html:33 templates/account/login.html:30
+#: templates/account/password_reset.html:18
+msgid "Email address"
+msgstr "Адрес электронной почты"
+
+#: templates/account/email.html:34
+#: templates/indigo_api/work/batch_create.html:149
+#: templates/indigo_api/work/batch_create.html:283
+#: templates/indigo_api/work/batch_update.html:50
+#: templates/indigo_api/work/batch_update.html:128
+msgid "Status"
+msgstr "Статус"
+
+#: templates/account/email.html:45
+msgid "verified"
+msgstr "подтверждён"
+
+#: templates/account/email.html:48
+msgid "unverified"
+msgstr "не подтверждён"
+
+#: templates/account/email.html:50
+msgid "primary"
+msgstr "основной"
+
+#: templates/account/email.html:58
+msgid "Re-send verification"
+msgstr "Отправить подтверждение повторно"
+
+#: templates/account/email.html:62
+msgid "Make primary"
+msgstr "Сделать основным"
+
+#: templates/account/email.html:63 templates/indigo_api/_active_facets.html:9
+#: templates/indigo_api/work/_form_amendments_form.html:54
+#: templates/indigo_api/work/_form_commencements_form.html:87
+#: templates/indigo_api/work/_form_commencements_made_form.html:55
+#: templates/indigo_api/work/_form_consolidations_form.html:42
+#: templates/indigo_api/work/_form_repeals_made_form.html:37
+#: templates/indigo_api/work/_publication_document.html:15
+#: templates/indigo_api/work/_publication_document.html:29
+#: templates/indigo_api/work/_publication_document.html:46
+msgid "Remove"
+msgstr "Удалить"
+
+#: templates/account/email.html:72
+msgid "Warning:"
+msgstr "Внимание:"
+
+#: templates/account/email.html:72
+msgid "You currently do not have any e-mail address set up. You should really add an e-mail address so you can receive notifications, reset your password, etc."
+msgstr "Вы ещё не указали адрес электронной почты. Добавьте его, чтобы получать уведомления, восстанавливать пароль и пользоваться другими возможностями."
+
+#: templates/account/email.html:76
+msgid "Add an email address"
+msgstr "Добавить адрес электронной почты"
+
+#: templates/account/email.html:92
+msgid "Add email"
+msgstr "Добавить адрес"
+
+#: templates/account/email_confirm.html:7
+msgid "Confirm E-mail Address"
+msgstr "Подтверждение адреса электронной почты"
+
+#: templates/account/email_confirm.html:13
+#, python-format
+msgid "Please confirm that <a href=\"mailto:%(email)s\">%(email)s</a> is an e-mail address for user %(user_display)s."
+msgstr "Подтвердите, что <a href=\"mailto:%(email)s\">%(email)s</a> — адрес электронной почты пользователя %(user_display)s."
+
+#: templates/account/email_confirm.html:17
+msgid "Confirm"
+msgstr "Подтвердить"
+
+#: templates/account/email_confirm.html:24
+#, python-format
+msgid "This e-mail confirmation link expired or is invalid. Please <a href=\"%(email_url)s\">issue a new e-mail confirmation request</a>."
+msgstr "Ссылка подтверждения недействительна или срок её действия истёк. <a href=\"%(email_url)s\">Запросите новое подтверждение</a>."
+
+#: templates/account/login.html:11
+msgid "Log In"
+msgstr "Войти"
+
+#: templates/account/login.html:42
+#: templates/indigo_app/user_account/_sidebar.html:9
+msgid "Password"
+msgstr "Пароль"
+
+#: templates/account/login.html:44
+msgid "Forgot your password?"
+msgstr "Забыли пароль?"
+
+#: templates/account/login.html:54
+#: templates/account/password_reset_from_key.html:55
+#: templates/account/password_reset_from_key_done.html:10
+#: templates/account/signup.html:102 templates/main.html:83
+#: templates/main.html:125
+msgid "Log in"
+msgstr "Войти"
+
+#: templates/account/login.html:57
+msgid "Don't have an account?"
+msgstr "Ещё нет учётной записи?"
+
+#: templates/account/login.html:58 templates/account/signup.html:99
+msgid "Sign up"
+msgstr "Зарегистрироваться"
+
+#: templates/account/login.html:64
+#, python-format
+msgid "By logging in you agree to our <a href=\"%(tos_url)s\">Terms of Use and Privacy Policy</a>."
+msgstr "Входя в систему, вы принимаете <a href=\"%(tos_url)s\">условия использования и политику конфиденциальности</a>."
+
+#: templates/account/logout.html:4 templates/account/logout.html:7
+#: templates/account/logout.html:17
+msgid "Log Out"
+msgstr "Выйти"
+
+#: templates/account/logout.html:9
+msgid "Are you sure you want to log out?"
+msgstr "Выйти из системы?"
+
+#: templates/account/password_change.html:4
+#: templates/account/password_change.html:55
+msgid "Change Password"
+msgstr "Изменить пароль"
+
+#: templates/account/password_change.html:14
+msgid "Change Your Password"
+msgstr "Изменение пароля"
+
+#: templates/account/password_reset.html:7
+msgid "Reset Your Password"
+msgstr "Восстановление пароля"
+
+#: templates/account/password_reset.html:12
+msgid "Forgotten your password? Enter your e-mail address below, and we'll send you an e-mail to reset it."
+msgstr "Забыли пароль? Укажите адрес электронной почты, и мы отправим письмо для его восстановления."
+
+#: templates/account/password_reset.html:29
+#: templates/account/password_reset_from_key.html:50
+msgid "Reset password"
+msgstr "Восстановить пароль"
+
+#: templates/account/password_reset_from_key.html:7
+msgid "Bad Token"
+msgstr "Недействительный токен"
+
+#: templates/account/password_reset_from_key.html:7
+#: templates/account/password_reset_from_key_done.html:7
+msgid "Reset Password"
+msgstr "Восстановить пароль"
+
+#: templates/account/password_reset_from_key.html:11
+#, python-format
+msgid "The password reset link was invalid, possibly because it has already been used.  Please request a <a href=\"%(passwd_reset_url)s\">new password reset</a>."
+msgstr "Ссылка восстановления пароля недействительна. Возможно, она уже использована. <a href=\"%(passwd_reset_url)s\">Запросите новую ссылку</a>."
+
+#: templates/account/password_reset_from_key.html:27
+msgid "New Password"
+msgstr "Новый пароль"
+
+#: templates/account/password_reset_from_key.html:39
+msgid "New Password (again)"
+msgstr "Новый пароль (ещё раз)"
+
+#: templates/account/password_reset_from_key.html:54
+#: templates/account/password_reset_from_key_done.html:8
+msgid "Your password has been reset."
+msgstr "Пароль изменён."
+
+#: templates/account/password_set.html:4 templates/account/password_set.html:43
+msgid "Set Password"
+msgstr "Установить пароль"
+
+#: templates/account/password_set.html:14
+msgid "Set Your Password"
+msgstr "Установка пароля"
+
+#: templates/account/signup.html:7
+msgid "Sign Up"
+msgstr "Регистрация"
+
+#: templates/account/signup.html:9
+#, python-format
+msgid "If you have an account, please <a href=\"%(login_url)s\">log in</a>."
+msgstr "Если у вас уже есть учётная запись, <a href=\"%(login_url)s\">войдите</a>."
+
+#: templates/allauth/layouts/base.html:17 templates/indigo_app/terms.html:4
+#: templates/indigo_app/terms.html:9
+msgid "Terms of Use and Privacy Policy"
+msgstr "Условия использования и политика конфиденциальности"
+
+#: templates/allauth/layouts/base.html:21
+#, python-format
+msgid "Need help? Please <a href=\"mailto:%(email)s\">email us</a>"
+msgstr "Нужна помощь? <a href=\"mailto:%(email)s\">Напишите нам</a>"
+
+#: templates/comments/preview.html:3
+msgid "You're not logged in, or something went wrong."
+msgstr "Вы не вошли в систему или произошла ошибка."
+
+#: templates/indigo_api/_active_facets.html:16
+#: templates/indigo_app/place/_works_facet_list_group.html:16
+msgid "NOT"
+msgstr "НЕ"
+
+#: templates/indigo_api/_copy_to_clipboard.html:6
+msgid "Copy to clipboard"
+msgstr "Скопировать в буфер обмена"
+
+#: templates/indigo_api/_copy_to_clipboard.html:8
+msgid "Copied!"
+msgstr "Скопировано!"
+
+#: templates/indigo_api/_copy_to_clipboard.html:9
+msgid "Not copied :("
+msgstr "Не удалось скопировать"
+
+#: templates/indigo_api/_copy_to_clipboard.html:10
+msgid "Copy"
+msgstr "Копировать"
+
+#: templates/indigo_api/_saved_searches.html:4
+msgid "Saved searches"
+msgstr "Сохранённые поиски"
+
+#: templates/indigo_api/amendment/_instruction_detail.html:10
+msgid "Applied"
+msgstr "Применено"
+
+#: templates/indigo_api/amendment/_instruction_detail.html:18
+msgid "Applied by"
+msgstr "Применил"
+
+#: templates/indigo_api/amendment/_instruction_detail.html:24
+msgid "Created by"
+msgstr "Создал"
+
+#: templates/indigo_api/amendment/_instruction_detail.html:29
+#: templates/indigo_api/amendment/instructions.html:15
+#: templates/indigo_api/task/_detail.html:118
+#: templates/indigo_api/work/_amendment_tables.html:3
+#: templates/indigo_api/work/_form_amended_by.html:4
+msgid "Amended by"
+msgstr "Изменён актом"
+
+#: templates/indigo_api/amendment/_instruction_detail.html:34
+#: templates/indigo_api/amendment/_instruction_detail.html:36
+msgid "Page"
+msgstr "Страница"
+
+#: templates/indigo_api/amendment/_instruction_detail.html:41
+#: templates/indigo_api/amendment/_instruction_detail.html:73
+msgid "Amended provision"
+msgstr "Изменённое положение"
+
+#: templates/indigo_api/amendment/_instruction_detail.html:62
+msgid "Amendment instruction"
+msgstr "Указание по внесению изменения"
+
+#: templates/indigo_api/amendment/_instruction_detail.html:105
+msgid "Save and done"
+msgstr "Сохранить и завершить"
+
+#: templates/indigo_api/amendment/_instruction_detail.html:115
+msgid "Mark as not done"
+msgstr "Отметить как невыполненное"
+
+#: templates/indigo_api/amendment/_instruction_detail.html:129
+#: templates/indigo_api/work/_diff_card.html:43
+msgid "Are you sure?"
+msgstr "Вы уверены?"
+
+#: templates/indigo_api/amendment/_instruction_detail.html:131
+#: templates/indigo_api/commencement_detail.html:16
+#: templates/indigo_api/document/_annotations.html:24
+#: templates/indigo_api/document/_toolbar.html:79
+#: templates/indigo_api/document/_toolbar.html:148
+#: templates/indigo_api/timeline/_amendment_dropdown.html:3
+#: templates/indigo_api/timeline/_edit_consolidation.html:15
+#: templates/indigo_api/work/_form_chapter_numbers_form.html:78
+#: templates/indigo_api/work/_form_content.html:616
+msgid "Delete"
+msgstr "Удалить"
+
+#: templates/indigo_api/amendment/_instruction_detail.html:138
+#: templates/indigo_api/commencement_detail.html:24
+#: templates/indigo_api/document/_annotations.html:23
+#: templates/indigo_api/document/_text_editor.html:5
+#: templates/indigo_api/document/_toolbar.html:63
+#: templates/indigo_api/work/form.html:5
+#: templates/indigo_app/place/_work_detail.html:114
+msgid "Edit"
+msgstr "Редактировать"
+
+#: templates/indigo_api/amendment/_instruction_form.html:79
+#: templates/indigo_api/commencement_form.html:137
+#: templates/indigo_api/document/_annotations.html:47
+#: templates/indigo_api/document/_attachments.html:67
+#: templates/indigo_api/document/_insert_image_modal.html:16
+#: templates/indigo_api/document/_text_editor.html:67
+#: templates/indigo_api/document/_toolbar.html:104
+#: templates/indigo_api/task/form.html:134
+#: templates/indigo_api/task/form.html:136
+#: templates/indigo_api/timeline/_edit_amendment.html:30
+#: templates/indigo_api/timeline/_edit_consolidation.html:26
+#: templates/indigo_api/work/_chooser_modal.html:38
+#: templates/indigo_api/work/form.html:12
+#: templates/indigo_app/place/_bulk_approve_form.html:206
+#: templates/indigo_app/place/_bulk_link_refs_form.html:40
+#: templates/indigo_app/place/_bulk_unapprove_form.html:34
+#: templates/indigo_app/place/_bulk_update_form.html:50
+#: templates/indigo_app/place/_work_chooser.html:83
+msgid "Cancel"
+msgstr "Отмена"
+
+#: templates/indigo_api/amendment/_instruction_form.html:80
+#: templates/indigo_api/commencement_form.html:138
+#: templates/indigo_api/task/form.html:138
+#: templates/indigo_api/timeline/_edit_amendment.html:29
+#: templates/indigo_api/timeline/_edit_consolidation.html:25
+#: templates/indigo_api/work/_form_offcanvas_body.html:11
+#: templates/indigo_api/work/form.html:21
+#: templates/indigo_app/user_account/edit.html:20
+#: templates/place/settings.html:138 templates/place/users.html:15
+msgid "Save"
+msgstr "Сохранить"
+
+#: templates/indigo_api/amendment/_instruction_lang_tabs.html:4
+msgid "Edit instructions"
+msgstr "Редактировать указания"
+
+#: templates/indigo_api/amendment/_instruction_list.html:16
+msgid "Add instruction"
+msgstr "Добавить указание"
+
+#: templates/indigo_api/amendment/instructions.html:5
+#: templates/indigo_api/amendment/instructions.html:24
+#: templates/indigo_api/timeline/_timeline_entry_event.html:25
+msgid "Amendment instructions"
+msgstr "Указания по внесению изменений"
+
+#: templates/indigo_api/amendment/instructions.html:48
+msgid "Are you sure you want to delete all instructions?"
+msgstr "Удалить все указания?"
+
+#: templates/indigo_api/amendment/instructions.html:49
+msgid "Delete all instructions"
+msgstr "Удалить все указания"
+
+#: templates/indigo_api/commencement_detail.html:15
+msgid "Really delete this commencement? There is no undo."
+msgstr "Удалить сведения о вступлении в силу? Отменить это действие нельзя."
+
+#: templates/indigo_api/commencement_detail.html:31
+msgid "This commencement doesn't have a date."
+msgstr "Дата этого вступления в силу не указана."
+
+#: templates/indigo_api/commencement_detail.html:37
+msgid "Commenced by"
+msgstr "Вступил в силу на основании"
+
+#: templates/indigo_api/commencement_detail.html:43
+msgid "Main commencement"
+msgstr "Основная дата вступления в силу"
+
+#: templates/indigo_api/commencement_detail.html:44
+msgid "Commences all provisions"
+msgstr "Вводит в силу все положения"
+
+#: templates/indigo_api/commencement_detail.html:47
+#, python-format
+msgid "%(count)s provision commenced:"
+msgid_plural "%(count)s provisions commenced:"
+msgstr[0] "Вступило в силу %(count)s положение:"
+msgstr[1] "Вступили в силу %(count)s положения:"
+msgstr[2] "Вступили в силу %(count)s положений:"
+
+#: templates/indigo_api/commencement_detail.html:58
+#: templates/indigo_api/commencement_form.html:126
+msgid "Loading provisions…"
+msgstr "Загрузка положений…"
+
+#: templates/indigo_api/commencement_form.html:48
+msgid "Example: See section 1 ..."
+msgstr "Например: см. раздел 1…"
+
+#: templates/indigo_api/commencement_form.html:79
+msgid "Another commencement has already been marked as 'main'."
+msgstr "Другая дата вступления в силу уже отмечена как основная."
+
+#: templates/indigo_api/commencement_form.html:109
+msgid "A commencement can only commence all provisions if it's the only one."
+msgstr "Вступление в силу может охватывать все положения, только если оно единственное."
+
+#: templates/indigo_api/commencement_form.html:136
+msgid "Discard all changes to this commencement?"
+msgstr "Отменить все изменения этих сведений о вступлении в силу?"
+
+#: templates/indigo_api/commencement_form.html:138
+#: templates/indigo_api/work/form.html:19
+msgid "Saving…"
+msgstr "Сохранение…"
+
+#: templates/indigo_api/commencements/_commencement_form_commencing_work.html:26
+#: templates/indigo_api/work/_form_commencements_form.html:50
+msgid "Change commencing work"
+msgstr "Изменить вводящий акт"
+
+#: templates/indigo_api/commencements/_commencement_form_commencing_work.html:28
+#: templates/indigo_api/work/_form_commencements_form.html:52
+msgid "Choose commencing work"
+msgstr "Выбрать вводящий акт"
+
+#: templates/indigo_api/commencements/_commencement_form_commencing_work.html:41
+#: templates/indigo_api/task/_form_input_file.html:21
+#: templates/indigo_api/task/_form_output_file.html:21
+#: templates/indigo_api/task/_form_work.html:30
+#: templates/indigo_api/work/_form_commencements_form.html:35
+#: templates/indigo_api/work/_parent_form.html:32
+#: templates/indigo_api/work/_repeal_form.html:32
+msgid "Clear"
+msgstr "Очистить"
+
+#: templates/indigo_api/commencements/_commencement_provisions_edit.html:18
+msgid "Select all provisions"
+msgstr "Выбрать все положения"
+
+#: templates/indigo_api/commencements/_commencement_provisions_edit.html:27
+msgid "Available provisions will appear here once the content has been marked up."
+msgstr "Доступные положения появятся здесь после разметки текста."
+
+#: templates/indigo_api/commencements/_commencement_provisions_edit.html:28
+msgid "Wait until the content has been finalised before selecting provisions."
+msgstr "Выбирайте положения после завершения подготовки текста."
+
+#: templates/indigo_api/commencements/_provisions_tree.html:15
+msgid "(and all subprovisions)"
+msgstr "(и все вложенные положения)"
+
+#: templates/indigo_api/commencements/_work_uncommenced_provisions_detail.html:6
+msgid "Uncommenced provisions"
+msgstr "Не вступившие в силу положения"
+
+#: templates/indigo_api/document/_activity.html:7
+msgid "This user also has this document open"
+msgstr "Этот пользователь также открыл документ"
+
+#: templates/indigo_api/document/_activity.html:9
+msgid "Saving access"
+msgstr "Право на сохранение"
+
+#: templates/indigo_api/document/_amendments_pane.html:9
+#, python-format
+msgid "No amendments to apply at %(expression_date)s."
+msgstr "На %(expression_date)s нет изменений для применения."
+
+#: templates/indigo_api/document/_annotations.html:11
+msgid "Resolve"
+msgstr "Решено"
+
+#: templates/indigo_api/document/_annotations.html:16
+#: templates/indigo_api/task/form.html:138
+#: templates/indigo_api/work/overview.html:43
+#: templates/indigo_api/work/tasks.html:9
+msgid "Create task"
+msgstr "Создать задачу"
+
+#: templates/indigo_api/document/_annotations.html:38
+#: templates/indigo_api/task/_list_table.html:17
+#: templates/place/_place_cards.html:23
+#: templates/templated_email/task_assigned.email:2
+#: templates/templated_email/task_changes_requested.email:2
+#: templates/templated_email/task_closed_submitter.email:2
+#: templates/templated_email/task_new_comment.email:2
+#: templates/templated_email/task_resubmitted.email:2
+msgid "Task"
+msgid_plural "Tasks"
+msgstr[0] "Задача"
+msgstr[1] "Задачи"
+msgstr[2] "Задач"
+
+#: templates/indigo_api/document/_annotations.html:45
+#: templates/indigo_api/document/_annotations.html:46
+#: templates/indigo_api/task/_timeline.html:43
+msgid "Comment"
+msgstr "Комментарий"
+
+#: templates/indigo_api/document/_attachments.html:7
+#: templates/indigo_api/document/_toolbar.html:5
+msgid "Attachments"
+msgstr "Вложения"
+
+#: templates/indigo_api/document/_attachments.html:52
+msgid "Drag and drop a file"
+msgstr "Перетащите файл сюда"
+
+#: templates/indigo_api/document/_attachments.html:53
+#: templates/indigo_api/work/import_document.html:54
+msgid "or"
+msgstr "или"
+
+#: templates/indigo_api/document/_attachments.html:54
+#: templates/indigo_api/work/import_document.html:56
+msgid "Choose a file"
+msgstr "Выбрать файл"
+
+#: templates/indigo_api/document/_attachments.html:66
+#: templates/indigo_api/work/_chooser_modal.html:39
+#: templates/indigo_app/place/_work_chooser.html:84
+msgid "OK"
+msgstr "ОК"
+
+#: templates/indigo_api/document/_cheatsheet.html:7
+msgid "Editor help"
+msgstr "Справка редактора"
+
+#: templates/indigo_api/document/_cheatsheet.html:8
+#: templates/indigo_api/work/_chooser_modal.html:28
+#: templates/indigo_app/place/_work_chooser.html:51
+msgid "Search..."
+msgstr "Поиск…"
+
+#: templates/indigo_api/document/_cheatsheet.html:18
+msgid "Starting the Preface"
+msgstr "Начало предисловия"
+
+#: templates/indigo_api/document/_cheatsheet.html:21
+msgid "Mark the start of the Preface, before the Preamble and body."
+msgstr "Отметьте начало предисловия перед преамбулой и основным текстом."
+
+#: templates/indigo_api/document/_cheatsheet.html:33
+msgid "Starting the Preamble"
+msgstr "Начало преамбулы"
+
+#: templates/indigo_api/document/_cheatsheet.html:36
+msgid "Mark the start of the Preamble, after the Preface and before the body."
+msgstr "Отметьте начало преамбулы после предисловия и перед основным текстом."
+
+#: templates/indigo_api/document/_cheatsheet.html:48
+msgid "Markup the long title"
+msgstr "Разметка полного названия"
+
+#: templates/indigo_api/document/_cheatsheet.html:52
+msgid "Indicate the long title of the work using <code>LONGTITLE</code>."
+msgstr "Обозначьте полное название акта с помощью <code>LONGTITLE</code>."
+
+#: templates/indigo_api/document/_cheatsheet.html:75
+msgid "Starting the body of the document"
+msgstr "Начало основного текста документа"
+
+#: templates/indigo_api/document/_cheatsheet.html:79
+msgid "Start the body of the document with <code>BODY</code>. This comes after the Preface and Preamble."
+msgstr "Начните основной текст документа с <code>BODY</code> после предисловия и преамбулы."
+
+#: templates/indigo_api/document/_cheatsheet.html:94
+msgid "Starting a new Chapter"
+msgstr "Начало новой главы"
+
+#: templates/indigo_api/document/_cheatsheet.html:98
+msgid "Start a Chapter with <code>CHAPTER</code> and a number, followed by <code> - </code> and the title. The number and title are both optional."
+msgstr "Начните главу с <code>CHAPTER</code> и номера, затем укажите <code> - </code> и заголовок. Номер и заголовок необязательны."
+
+#: templates/indigo_api/document/_cheatsheet.html:123
+msgid "Starting a new Part"
+msgstr "Начало новой части"
+
+#: templates/indigo_api/document/_cheatsheet.html:127
+msgid "Start a Part with <code>PART</code> and a number, followed by <code> - </code> and the title. The number and title are both optional."
+msgstr "Начните часть с <code>PART</code> и номера, затем укажите <code> - </code> и заголовок. Номер и заголовок необязательны."
+
+#: templates/indigo_api/document/_cheatsheet.html:152
+msgid "Starting a new Subpart"
+msgstr "Начало новой подчасти"
+
+#: templates/indigo_api/document/_cheatsheet.html:156
+msgid "A subpart is a grouping container, like a Part, but without \"Part\" in the generated heading."
+msgstr "Подчасть группирует положения, как часть, но в создаваемом заголовке нет слова «Часть»."
+
+#: templates/indigo_api/document/_cheatsheet.html:161
+msgid "Start a subpart with <code>SUBPART</code> and a number, followed by <code> - </code> and the title. The number and title are both optional."
+msgstr "Начните подчасть с <code>SUBPART</code> и номера, затем укажите <code> - </code> и заголовок. Номер и заголовок необязательны."
+
+#: templates/indigo_api/document/_cheatsheet.html:186
+msgid "Include a Crossheading"
+msgstr "Добавление промежуточного заголовка"
+
+#: templates/indigo_api/document/_cheatsheet.html:190
+msgid "Use <code>CROSSHEADING</code> to include a heading that isn't a chapter, part, or subpart."
+msgstr "Используйте <code>CROSSHEADING</code> для заголовка, который не является главой, частью или подчастью."
+
+#: templates/indigo_api/document/_cheatsheet.html:212
+msgid "Starting a Section"
+msgstr "Начало раздела"
+
+#: templates/indigo_api/document/_cheatsheet.html:216
+msgid "Start a numbered section with <code>SEC</code> and a number, followed by <code> - </code> and the title. The number and title are both optional."
+msgstr "Начните нумерованный раздел с <code>SEC</code> и номера, затем укажите <code> - </code> и заголовок. Номер и заголовок необязательны."
+
+#: templates/indigo_api/document/_cheatsheet.html:241
+msgid "Starting a Subsection"
+msgstr "Начало подраздела"
+
+#: templates/indigo_api/document/_cheatsheet.html:245
+msgid "Start a numbered subsection with <code>SUBSEC</code> and a number, followed by <code> - </code> and the title. The number and title are both optional."
+msgstr "Начните нумерованный подраздел с <code>SUBSEC</code> и номера, затем укажите <code> - </code> и заголовок. Номер и заголовок необязательны."
+
+#: templates/indigo_api/document/_cheatsheet.html:269
+msgid "Add a numbered paragraph"
+msgstr "Добавление нумерованного параграфа"
+
+#: templates/indigo_api/document/_cheatsheet.html:273
+msgid "Start a paragraph with <code>PARA</code> and a number, followed by <code> - </code> and the title. The number and title are both optional."
+msgstr "Начните параграф с <code>PARA</code> и номера, затем укажите <code> - </code> и заголовок. Номер и заголовок необязательны."
+
+#: templates/indigo_api/document/_cheatsheet.html:302
+msgid "Create a numbered list (a blocklist)"
+msgstr "Создание нумерованного списка"
+
+#: templates/indigo_api/document/_cheatsheet.html:306
+msgid "Start a numbered list with <code>ITEMS</code>. Use <code>ITEM</code> and a number for each item in the list, and indent them under <code>ITEMS</code>. Indent nested lists under the relevant item, starting with <code>ITEMS</code> again."
+msgstr "Начните нумерованный список с <code>ITEMS</code>. Каждый элемент обозначьте <code>ITEM</code> и номером с отступом относительно <code>ITEMS</code>. Вложенные списки начинайте с нового <code>ITEMS</code> с отступом относительно соответствующего элемента."
+
+#: templates/indigo_api/document/_cheatsheet.html:371
+msgid "Starting a new Article"
+msgstr "Начало новой статьи"
+
+#: templates/indigo_api/document/_cheatsheet.html:375
+msgid "Start an Article with <code>ART</code> and a number, followed by <code> - </code> and the title. The number and title are both optional."
+msgstr "Начните статью с <code>ART</code> и номера, затем укажите <code> - </code> и заголовок. Номер и заголовок необязательны."
+
+#: templates/indigo_api/document/_cheatsheet.html:400
+msgid "Starting a Proviso"
+msgstr "Начало оговорки"
+
+#: templates/indigo_api/document/_cheatsheet.html:404
+msgid "Start a Proviso with <code>PROVISO</code> and a number, followed by <code> - </code> and the title. The number and title are both optional."
+msgstr "Начните оговорку с <code>PROVISO</code> и номера, затем укажите <code> - </code> и заголовок. Номер и заголовок необязательны."
+
+#: templates/indigo_api/document/_cheatsheet.html:431
+msgid "Sandwich provisions and full dedent"
+msgstr "Положения с прерываемым текстом и сброс отступа"
+
+#: templates/indigo_api/document/_cheatsheet.html:434
+msgid "A sandwich provision starts a sentence, interrupts it with numbered provisions, then continues it afterwards. Add <code>akn--sandwich</code> to the existing owning <code>SEC</code>, <code>SUBSEC</code> or <code>PARA</code>."
+msgstr "В таком положении предложение прерывается нумерованными положениями и продолжается после них. Добавьте <code>akn--sandwich</code> к существующему родительскому элементу <code>SEC</code>, <code>SUBSEC</code> или <code>PARA</code>."
+
+#: templates/indigo_api/document/_cheatsheet.html:437
+msgid "In PDF exports that support these classes, the owner's separate continuation and closing prose starts at the page's left text margin. The opening numbered line and numbered children keep their usual layout. Support depends on the export format; the normal web view does not show this dedent."
+msgstr "В PDF-экспорте с поддержкой этих классов продолжение и завершающий текст родительского положения начинаются от левого края текстовой области страницы. Начальная нумерованная строка и вложенные нумерованные элементы сохраняют обычное оформление. Поддержка зависит от формата экспорта; обычный веб-просмотр этот сброс отступа не показывает."
+
+#: templates/indigo_api/document/_cheatsheet.html:457
+msgid "PDF layout (illustration)"
+msgstr "Оформление PDF (пример)"
+
+#: templates/indigo_api/document/_cheatsheet.html:465
+msgid "Keep the closing text inside the provision it belongs to: in this example, indent it under the subsection, at the same level as <code>PARA</code>. Do not put it inside paragraph (b), move numbered children, or use <code>QUOTE</code> merely to change indentation."
+msgstr "Оставьте завершающий текст внутри того положения, к которому он относится: в этом примере — с отступом под подразделом, на одном уровне с <code>PARA</code>. Не помещайте его в параграф (b), не перемещайте вложенные нумерованные элементы и не используйте <code>QUOTE</code> только для изменения отступа."
+
+#: templates/indigo_api/document/_cheatsheet.html:468
+msgid "For one unnumbered paragraph, use <code>P.akn--full-dedent</code> followed by its text on the same line. This resets that paragraph's left and first-line indentation to the page text margin independently of <code>akn--sandwich</code>."
+msgstr "Для одного ненумерованного абзаца используйте <code>P.akn--full-dedent</code> и его текст в той же строке. Это сбрасывает левый отступ и отступ первой строки данного абзаца до границы текстовой области страницы независимо от <code>akn--sandwich</code>."
+
+#: templates/indigo_api/document/_cheatsheet.html:472
+msgid "Preserve any existing classes when adding these classes, and check a supported PDF export after editing."
+msgstr "При добавлении этих классов сохраняйте существующие классы и проверяйте результат в PDF-экспорте, который их поддерживает."
+
+#: templates/indigo_api/document/_cheatsheet.html:480
+msgid "Insert a special character"
+msgstr "Вставка специального символа"
+
+#: templates/indigo_api/document/_cheatsheet.html:484
+msgid "See guidance on using special characters in the <a href=\"https://docs.laws.africa/how-tos/document-elements/special-characters\" target=\"_blank\">Editor Guide</a>."
+msgstr "Рекомендации по специальным символам см. в <a href=\"https://docs.laws.africa/how-tos/document-elements/special-characters\" target=\"_blank\">руководстве редактора</a>."
+
+#: templates/indigo_api/document/_cheatsheet.html:495
+msgid "Make text italics"
+msgstr "Выделение курсивом"
+
+#: templates/indigo_api/document/_cheatsheet.html:499
+msgid "Display a word or a sentence as italics using <code>//word//</code>. Do this for non-English and other special terms."
+msgstr "Чтобы выделить слово или предложение курсивом, используйте <code>//word//</code>. Применяйте это к иноязычным и другим специальным терминам."
+
+#: templates/indigo_api/document/_cheatsheet.html:504
+msgid "For editorial remarks, use"
+msgstr "Для редакторских примечаний используйте"
+
+#: templates/indigo_api/document/_cheatsheet.html:524
+msgid "Make text bold"
+msgstr "Выделение полужирным"
+
+#: templates/indigo_api/document/_cheatsheet.html:528
+msgid "Display a word or a sentence as bold using <code>**word**</code>. Do not use for headings or defined terms."
+msgstr "Чтобы выделить слово или предложение полужирным, используйте <code>**word**</code>. Не применяйте к заголовкам или определяемым терминам."
+
+#: templates/indigo_api/document/_cheatsheet.html:550
+msgid "Underline text"
+msgstr "Подчёркивание текста"
+
+#: templates/indigo_api/document/_cheatsheet.html:554
+msgid "Underline a word or a sentence using two underscores on either side: <code>__word__</code>. Do not use for headings."
+msgstr "Чтобы подчеркнуть слово или предложение, поставьте по два подчёркивания с обеих сторон: <code>__word__</code>. Не применяйте к заголовкам."
+
+#: templates/indigo_api/document/_cheatsheet.html:576
+msgid "Add a link to a webpage"
+msgstr "Ссылка на веб-страницу"
+
+#: templates/indigo_api/document/_cheatsheet.html:580
+msgid "Link to a webpage using"
+msgstr "Для ссылки на веб-страницу используйте"
+
+#: templates/indigo_api/document/_cheatsheet.html:600
+msgid "Add a link to another Act or work"
+msgstr "Ссылка на другой закон или акт"
+
+#: templates/indigo_api/document/_cheatsheet.html:604
+msgid "Link to another Act or work using"
+msgstr "Для ссылки на другой закон или акт используйте"
+
+#: templates/indigo_api/document/_cheatsheet.html:605
+msgid "where <code>frbr-uri</code> is the FRBR URI of the work you want to link to, such as <code>/akn/za/act/1998/2</code>."
+msgstr "где <code>frbr-uri</code> — FRBR URI нужного акта, например <code>/akn/za/act/1998/2</code>."
+
+#: templates/indigo_api/document/_cheatsheet.html:625
+msgid "Insert dots / fill-in fields"
+msgstr "Точки и поля для заполнения"
+
+#: templates/indigo_api/document/_cheatsheet.html:629
+#, python-format
+msgid "Use <code>%(markup)s</code> for a blank form field instead of typing dots. At the end of a paragraph or table-cell paragraph, it fills the remaining line width."
+msgstr "Вместо точек используйте <code>%(markup)s</code> для пустого поля формы. В конце абзаца или абзаца ячейки таблицы поле занимает оставшуюся ширину строки."
+
+#: templates/indigo_api/document/_cheatsheet.html:639
+#: templates/indigo_api/document/_cheatsheet.html:654
+msgid "Blank field"
+msgstr "Пустое поле"
+
+#: templates/indigo_api/document/_cheatsheet.html:644
+msgid "To put two fields on the same line, give each a width. Here <code>em</code> measures the width relative to the text size. Choose widths that fit the available space."
+msgstr "Чтобы разместить два поля в одной строке, задайте ширину каждого. Единица <code>em</code> задаёт ширину относительно размера текста. Выберите ширину с учётом доступного места."
+
+#: templates/indigo_api/document/_cheatsheet.html:658
+msgid "Use lowercase fillin. Add or change fields in text mode; the table editor preserves them while you edit the surrounding table."
+msgstr "Используйте fillin в нижнем регистре. Добавляйте и изменяйте поля в текстовом режиме; редактор таблиц сохраняет их при изменении окружающей таблицы."
+
+#: templates/indigo_api/document/_cheatsheet.html:659
+msgid "See guidance on fill-in fields in the Editor Guide."
+msgstr "Рекомендации по полям для заполнения см. в руководстве редактора."
+
+#: templates/indigo_api/document/_cheatsheet.html:667
+msgid "Insert an image"
+msgstr "Вставка изображения"
+
+#: templates/indigo_api/document/_cheatsheet.html:672
+#, python-format
+msgid "Insert an image by clicking <i>Insert, Insert image...</i> in the menu, or use <code>%(markup)s</code>. Click <i>Attachments <span class=\"fa fa-paperclip\"></span></i> to see images you can insert, or upload new ones."
+msgstr "Чтобы вставить изображение, выберите в меню <i>Вставка → Вставить изображение…</i> или используйте <code>%(markup)s</code>. Нажмите <i>Вложения <span class=\"fa fa-paperclip\"></span></i>, чтобы просмотреть доступные изображения или загрузить новые."
+
+#: templates/indigo_api/document/_cheatsheet.html:696
+msgid "Add an editorial remark"
+msgstr "Добавление редакторского примечания"
+
+#: templates/indigo_api/document/_cheatsheet.html:700
+#, python-format
+msgid "Add an editorial remark, text that isn't part of the original document, using <code>%(markup)s</code>."
+msgstr "Для редакторского примечания — текста, отсутствующего в исходном документе, — используйте <code>%(markup)s</code>."
+
+#: templates/indigo_api/document/_cheatsheet.html:724
+msgid "Ignore text that looks like a chapter, part or section but isn't"
+msgstr "Текст, похожий на заголовок главы, части или раздела"
+
+#: templates/indigo_api/document/_cheatsheet.html:728
+msgid "You can tell the system to ignore text that looks like a chapter, part, section or any other special words, by putting a backslash <code>\\</code> just before it."
+msgstr "Чтобы система не считала текст главой, частью, разделом или другим специальным словом, поставьте непосредственно перед ним обратную косую черту <code>\\</code>."
+
+#: templates/indigo_api/document/_cheatsheet.html:755
+msgid "Starting a Schedule"
+msgstr "Начало приложения"
+
+#: templates/indigo_api/document/_cheatsheet.html:759
+msgid "Start a schedule using <code>SCHEDULE</code> and an optional number and title."
+msgstr "Начните приложение с <code>SCHEDULE</code>. Можно добавить номер и заголовок."
+
+#: templates/indigo_api/document/_cheatsheet.html:811
+msgid "Insert a table"
+msgstr "Вставка таблицы"
+
+#: templates/indigo_api/document/_cheatsheet.html:815
+msgid "Insert a table by clicking <i>Insert, Insert table</i> in the menu."
+msgstr "Чтобы вставить таблицу, выберите в меню <i>Вставка → Вставить таблицу</i>."
+
+#: templates/indigo_api/document/_cheatsheet.html:820
+msgid "See guidance on working with tables in the <a href=\"https://docs.laws.africa/how-tos/tables\" target=\"_blank\">Editor Guide</a>."
+msgstr "Рекомендации по работе с таблицами см. в <a href=\"https://docs.laws.africa/how-tos/tables\" target=\"_blank\">руководстве редактора</a>."
+
+#: templates/indigo_api/document/_cheatsheet.html:862
+msgid "Paste a table"
+msgstr "Вставка скопированной таблицы"
+
+#: templates/indigo_api/document/_cheatsheet.html:865
+msgid "Paste a table from a PDF or MS Word by copying it from the source, then pasting it into the editor when in Edit mode."
+msgstr "Скопируйте таблицу из PDF или MS Word и вставьте её в редактор в режиме редактирования."
+
+#: templates/indigo_api/document/_cheatsheet.html:883
+#: templates/indigo_api/document/_toolbar.html:57
+#, python-format
+msgid "%(country)s Style Guide"
+msgstr "Руководство по оформлению: %(country)s"
+
+#: templates/indigo_api/document/_cheatsheet.html:886
+msgid "Full editor documentation"
+msgstr "Полная документация редактора"
+
+#: templates/indigo_api/document/_defined_terms.html:7
+msgid "Defined Terms"
+msgstr "Определяемые термины"
+
+#: templates/indigo_api/document/_defined_terms.html:12
+msgid "These are terms that are explicitly defined in this document. Always refresh defined terms before publishing a document to ensure that all references to terms are captured."
+msgstr "Это термины, определения которых явно даны в документе. Всегда обновляйте их перед публикацией, чтобы включить все ссылки на термины."
+
+#: templates/indigo_api/document/_defined_terms.html:21
+msgid "Only uses of defined terms can be linked and removed while editing a provision."
+msgstr "При редактировании отдельного положения можно создавать и удалять связи только с употреблениями определяемых терминов."
+
+#: templates/indigo_api/document/_defined_terms.html:22
+msgid "To mark up or remove the definitions themselves, edit the full document."
+msgstr "Для разметки или удаления самих определений откройте весь документ для редактирования."
+
+#: templates/indigo_api/document/_defined_terms.html:27
+msgid "Remove defined terms"
+msgstr "Удалить разметку определяемых терминов"
+
+#: templates/indigo_api/document/_defined_terms.html:31
+msgid "Find and link defined terms"
+msgstr "Найти и связать определяемые термины"
+
+#: templates/indigo_api/document/_defined_terms.html:33
+msgid "Link defined terms"
+msgstr "Связать определяемые термины"
+
+#: templates/indigo_api/document/_defined_terms.html:54
+msgid "No defined terms."
+msgstr "Нет определяемых терминов."
+
+#: templates/indigo_api/document/_insert_image_modal.html:7
+msgid "Choose an image"
+msgstr "Выбрать изображение"
+
+#: templates/indigo_api/document/_insert_image_modal.html:17
+msgid "Insert image"
+msgstr "Вставить изображение"
+
+#: templates/indigo_api/document/_italics_terms.html:8
+msgid "Italicised terms"
+msgstr "Термины курсивом"
+
+#: templates/indigo_api/document/_italics_terms.html:15
+msgid "In this document"
+msgstr "В этом документе"
+
+#: templates/indigo_api/document/_italics_terms.html:18
+#, python-format
+msgid "In %(country)s"
+msgstr "В юрисдикции %(country)s"
+
+#: templates/indigo_api/document/_italics_terms.html:31
+#, python-format
+msgid "Terms that will be italicised in %(country)s:"
+msgstr "Термины, выделяемые курсивом в юрисдикции %(country)s:"
+
+#: templates/indigo_api/document/_italics_terms.html:42
+#, python-format
+msgid "No terms have been selected to be italicised in %(country)s."
+msgstr "В юрисдикции %(country)s не выбраны термины для выделения курсивом."
+
+#: templates/indigo_api/document/_italics_terms.html:49
+msgid "Remove italics"
+msgstr "Удалить курсив"
+
+#: templates/indigo_api/document/_italics_terms.html:50
+msgid "Mark up italics"
+msgstr "Разметить курсив"
+
+#: templates/indigo_api/document/_italics_terms.html:73
+msgid "No italicised terms."
+msgstr "Нет терминов курсивом."
+
+#: templates/indigo_api/document/_properties.html:7
+msgid "Details of this expression"
+msgstr "Сведения об этой редакции"
+
+#: templates/indigo_api/document/_properties.html:14
+#: templates/indigo_api/work/_form_content.html:116
+msgid "Short title"
+msgstr "Краткое название"
+
+#: templates/indigo_api/document/_properties.html:15
+#: templates/indigo_api/document/_references.html:29
+#: templates/indigo_api/work/_chooser_modal.html:53
+#: templates/indigo_api/work/_form_content.html:125
+#: templates/indigo_app/place/_work_chooser.html:69
+msgid "Title"
+msgstr "Заголовок"
+
+#: templates/indigo_api/document/_properties.html:29
+msgid "Expression date"
+msgstr "Дата редакции"
+
+#: templates/indigo_api/document/_properties.html:38
+msgid "initial publication"
+msgstr "исходная публикация"
+
+#: templates/indigo_api/document/_properties.html:40
+msgid "amendment"
+msgstr "изменение"
+
+#: templates/indigo_api/document/_properties.html:42
+msgid "consolidation"
+msgstr "сводная редакция"
+
+#: templates/indigo_api/document/_properties.html:46
+msgid "Date of this version of the document, either the publication date or an amendment date"
+msgstr "Дата этой редакции документа: дата публикации или внесения изменения"
+
+#: templates/indigo_api/document/_properties.html:49
+#: templates/indigo_api/document/show.html:172
+msgid "Manage amendments"
+msgstr "Управление изменениями"
+
+#: templates/indigo_api/document/_properties.html:55
+msgid "Published URL:"
+msgstr "URL публикации:"
+
+#: templates/indigo_api/document/_provisions.html:4
+msgid "Choose provision"
+msgstr "Выбрать положение"
+
+#: templates/indigo_api/document/_provisions.html:17
+msgid "Choose a provision to edit"
+msgstr "Выберите положение для редактирования"
+
+#: templates/indigo_api/document/_references.html:7
+msgid "References"
+msgstr "Ссылки"
+
+#: templates/indigo_api/document/_references.html:14
+msgid "Remove references"
+msgstr "Удалить ссылки"
+
+#: templates/indigo_api/document/_references.html:15
+msgid "Find references"
+msgstr "Найти ссылки"
+
+#: templates/indigo_api/document/_references.html:30
+msgid "Reference"
+msgstr "Ссылка"
+
+#: templates/indigo_api/document/_references.html:45
+msgid "The document does not reference any other works."
+msgstr "В документе нет ссылок на другие акты."
+
+#: templates/indigo_api/document/_revisions.html:9
+#: templates/indigo_api/work/versions.html:26
+#: templates/indigo_app/_paginator.html:5
+#: templates/indigo_app/_paginator.html:7
+msgid "Previous"
+msgstr "Назад"
+
+#: templates/indigo_api/document/_revisions.html:10
+#: templates/indigo_api/work/versions.html:34
+#: templates/indigo_app/_paginator.html:27
+#: templates/indigo_app/_paginator.html:29
+msgid "Next"
+msgstr "Далее"
+
+#: templates/indigo_api/document/_revisions.html:14
+msgid "Recent Changes"
+msgstr "Последние изменения"
+
+#: templates/indigo_api/document/_revisions.html:47
+msgid "Restore this revision"
+msgstr "Восстановить эту версию"
+
+#: templates/indigo_api/document/_secondary_pane.html:5
+msgid "Source"
+msgstr "Источник"
+
+#: templates/indigo_api/document/_source_att.html:9 views/places.py:253
+msgid "Open"
+msgstr "Открыта"
+
+#: templates/indigo_api/document/_table_size_options.html:2
+#: templates/indigo_api/document/_toolbar.html:119
+#: templates/indigo_api/document/_toolbar.html:158
+#: templates/indigo_api/document/_toolbar.html:174
+#: templates/indigo_api/document/_toolbar.html:177
+msgid "Default"
+msgstr "По умолчанию"
+
+#: templates/indigo_api/document/_table_size_options.html:3
+#: templates/indigo_api/document/_toolbar.html:178
+msgid "Normal"
+msgstr "Обычный"
+
+#: templates/indigo_api/document/_table_size_options.html:4
+#: templates/indigo_api/document/_toolbar.html:179
+msgid "Small"
+msgstr "Мелкий"
+
+#: templates/indigo_api/document/_table_size_options.html:5
+#: templates/indigo_api/document/_toolbar.html:180
+msgid "Extra small"
+msgstr "Очень мелкий"
+
+#: templates/indigo_api/document/_table_size_options.html:6
+#: templates/indigo_api/document/_toolbar.html:181
+msgid "Extra-extra small"
+msgstr "Самый мелкий"
+
+#: templates/indigo_api/document/_table_size_options.html:7
+#: templates/indigo_api/document/_toolbar.html:182
+msgid "Mixed"
+msgstr "Смешанный"
+
+#: templates/indigo_api/document/_task_list.html:5
+#: templates/indigo_app/tasks/all_tasks.html:4
+#: templates/indigo_app/tasks/tabbed_layout.html:16
+msgid "All tasks"
+msgstr "Все задачи"
+
+#: templates/indigo_api/document/_task_list.html:20
+#, python-format
+msgid "No tasks at %(expression_date)s."
+msgstr "На %(expression_date)s нет задач."
+
+#: templates/indigo_api/document/_task_overview.html:13
+#: templates/indigo_api/task/_detail.html:25 views/tasks.py:35
+msgid "assigned"
+msgstr "назначена"
+
+#: templates/indigo_api/document/_task_overview.html:19
+#: templates/indigo_api/task/_card_single.html:17
+#: templates/indigo_api/task/_detail.html:35
+#: templates/indigo_api/task/_list_table.html:60
+#: templates/templated_email/_task_detail_block.html:6
+msgid "Changes requested"
+msgstr "Запрошены изменения"
+
+#: templates/indigo_api/document/_text_editor.html:7
+msgid "Find..."
+msgstr "Найти…"
+
+#: templates/indigo_api/document/_text_editor.html:8
+msgid "Find next"
+msgstr "Найти далее"
+
+#: templates/indigo_api/document/_text_editor.html:9
+msgid "Find previous"
+msgstr "Найти ранее"
+
+#: templates/indigo_api/document/_text_editor.html:10
+msgid "Find and replace..."
+msgstr "Найти и заменить…"
+
+#: templates/indigo_api/document/_text_editor.html:12
+msgid "Move lines up"
+msgstr "Переместить строки вверх"
+
+#: templates/indigo_api/document/_text_editor.html:13
+msgid "Move lines down"
+msgstr "Переместить строки вниз"
+
+#: templates/indigo_api/document/_text_editor.html:14
+msgid "Join lines"
+msgstr "Объединить строки"
+
+#: templates/indigo_api/document/_text_editor.html:16
+msgid "All commands..."
+msgstr "Все команды…"
+
+#: templates/indigo_api/document/_text_editor.html:20
+#: templates/indigo_api/document/_toolbar.html:135
+msgid "Insert"
+msgstr "Вставка"
+
+#: templates/indigo_api/document/_text_editor.html:22
+msgid "Insert image..."
+msgstr "Вставить изображение…"
+
+#: templates/indigo_api/document/_text_editor.html:23
+msgid "Insert table"
+msgstr "Вставить таблицу"
+
+#: templates/indigo_api/document/_text_editor.html:24
+msgid "Insert footnote"
+msgstr "Вставить сноску"
+
+#: templates/indigo_api/document/_text_editor.html:25
+msgid "Insert Schedule"
+msgstr "Вставить приложение"
+
+#: templates/indigo_api/document/_text_editor.html:27
+msgid "Insert annotation"
+msgstr "Вставить аннотацию"
+
+#: templates/indigo_api/document/_text_editor.html:29
+msgid "Substitution"
+msgstr "Замена"
+
+#: templates/indigo_api/document/_text_editor.html:30
+#: templates/indigo_api/work/related.html:25
+msgid "Amendment"
+msgstr "Изменение"
+
+#: templates/indigo_api/document/_text_editor.html:31
+msgid "Insertion"
+msgstr "Вставка"
+
+#: templates/indigo_api/document/_text_editor.html:32
+msgid "Addition"
+msgstr "Дополнение"
+
+#: templates/indigo_api/document/_text_editor.html:33
+msgid "Deletion"
+msgstr "Удаление"
+
+#: templates/indigo_api/document/_text_editor.html:34
+#: templates/indigo_api/work/related.html:32
+msgid "Repeal"
+msgstr "Утрата силы"
+
+#: templates/indigo_api/document/_text_editor.html:35
+msgid "Other"
+msgstr "Другое"
+
+#: templates/indigo_api/document/_text_editor.html:50
+msgid "Remark"
+msgstr "Примечание"
+
+#: templates/indigo_api/document/_text_editor.html:53
+msgid "Wrap lines"
+msgstr "Перенос строк"
+
+#: templates/indigo_api/document/_text_editor.html:62
+msgid "Preview changes"
+msgstr "Предпросмотр изменений"
+
+#: templates/indigo_api/document/_text_editor.html:66
+#: templates/indigo_api/document/_toolbar.html:103
+msgid "Update"
+msgstr "Обновить"
+
+#: templates/indigo_api/document/_toolbar.html:6
+#: templates/indigo_api/work/batch_update.html:54
+#: templates/indigo_api/work/layout.html:53
+#: templates/indigo_api/work/versions.html:4
+#: templates/indigo_api/work/versions.html:7
+msgid "Changes"
+msgstr "Изменения"
+
+#: templates/indigo_api/document/_toolbar.html:10
+msgid "Compare to"
+msgstr "Сравнить с"
+
+#: templates/indigo_api/document/_toolbar.html:18
+msgid "current point in time"
+msgstr "текущей редакцией"
+
+#: templates/indigo_api/document/_toolbar.html:24
+msgid "Show source"
+msgstr "Показать исходный текст"
+
+#: templates/indigo_api/document/_toolbar.html:28
+msgid "Outline Akoma Ntoso Structure"
+msgstr "Показать структуру Akoma Ntoso"
+
+#: templates/indigo_api/document/_toolbar.html:28
+msgid "Structure"
+msgstr "Структура"
+
+#: templates/indigo_api/document/_toolbar.html:29
+msgid "View only this provision"
+msgstr "Показать только это положение"
+
+#: templates/indigo_api/document/_toolbar.html:29
+msgid "Edit provision"
+msgstr "Редактировать положение"
+
+#: templates/indigo_api/document/_toolbar.html:33
+msgid "Analysis"
+msgstr "Анализ"
+
+#: templates/indigo_api/document/_toolbar.html:38
+msgid "Defined terms..."
+msgstr "Определяемые термины…"
+
+#: templates/indigo_api/document/_toolbar.html:41
+msgid "References..."
+msgstr "Ссылки…"
+
+#: templates/indigo_api/document/_toolbar.html:44
+msgid "Italicised terms..."
+msgstr "Термины курсивом…"
+
+#: templates/indigo_api/document/_toolbar.html:48
+msgid "Make headings Sentence case"
+msgstr "Регистр заголовков как в предложении"
+
+#: templates/indigo_api/document/_toolbar.html:67
+#: templates/place/settings.html:4 templates/place/settings.html:11
+#: templates/place/settings_layout.html:4
+#: templates/place/settings_layout.html:12
+#: templates/place/tabbed_layout.html:59
+msgid "Settings"
+msgstr "Настройки"
+
+#: templates/indigo_api/document/_toolbar.html:69
+msgid "Properties..."
+msgstr "Свойства…"
+
+#: templates/indigo_api/document/_toolbar.html:71
+msgid "Download as"
+msgstr "Скачать как"
+
+#: templates/indigo_api/document/_toolbar.html:84 templates/main.html:45
+msgid "Help"
+msgstr "Справка"
+
+#: templates/indigo_api/document/_toolbar.html:87
+msgid "Sidebar"
+msgstr "Боковая панель"
+
+#: templates/indigo_api/document/_toolbar.html:97
+msgid "Edit table"
+msgstr "Редактировать таблицу"
+
+#: templates/indigo_api/document/_toolbar.html:108
+msgid "Table Formatting"
+msgstr "Оформление таблицы"
+
+#: templates/indigo_api/document/_toolbar.html:112
+msgid "Text size"
+msgstr "Размер текста"
+
+#: templates/indigo_api/document/_toolbar.html:117
+msgid "Alignment"
+msgstr "Выравнивание"
+
+#: templates/indigo_api/document/_toolbar.html:120
+msgid "Left"
+msgstr "По левому краю"
+
+#: templates/indigo_api/document/_toolbar.html:121
+#: templates/indigo_api/document/_toolbar.html:160
+msgid "Centre"
+msgstr "По центру"
+
+#: templates/indigo_api/document/_toolbar.html:122
+msgid "Right"
+msgstr "По правому краю"
+
+#: templates/indigo_api/document/_toolbar.html:123
+#: templates/indigo_api/document/_toolbar.html:162
+msgid "Justify"
+msgstr "По ширине"
+
+#: templates/indigo_api/document/_toolbar.html:126
+msgid "Remove cell padding"
+msgstr "Убрать отступы в ячейках"
+
+#: templates/indigo_api/document/_toolbar.html:127
+msgid "Remove cell borders"
+msgstr "Убрать границы ячеек"
+
+#: templates/indigo_api/document/_toolbar.html:128
+msgid "Default uses publication settings. Unmarked wide tables may keep legacy PDF sizing; choose Normal to override it."
+msgstr "По умолчанию используются настройки публикации. Широкие таблицы без разметки могут сохранять прежний размер в PDF; выберите «Обычный», чтобы переопределить его."
+
+#: templates/indigo_api/document/_toolbar.html:138
+msgid "Insert row above"
+msgstr "Вставить строку выше"
+
+#: templates/indigo_api/document/_toolbar.html:139
+msgid "Insert row below"
+msgstr "Вставить строку ниже"
+
+#: templates/indigo_api/document/_toolbar.html:141
+msgid "Insert column left"
+msgstr "Вставить столбец слева"
+
+#: templates/indigo_api/document/_toolbar.html:142
+msgid "Insert column right"
+msgstr "Вставить столбец справа"
+
+#: templates/indigo_api/document/_toolbar.html:151
+msgid "Delete row"
+msgstr "Удалить строку"
+
+#: templates/indigo_api/document/_toolbar.html:152
+msgid "Delete column"
+msgstr "Удалить столбец"
+
+#: templates/indigo_api/document/_toolbar.html:158
+msgid "Default alignment"
+msgstr "Выравнивание по умолчанию"
+
+#: templates/indigo_api/document/_toolbar.html:159
+msgid "Align left"
+msgstr "Выровнять по левому краю"
+
+#: templates/indigo_api/document/_toolbar.html:161
+msgid "Align right"
+msgstr "Выровнять по правому краю"
+
+#: templates/indigo_api/document/_toolbar.html:163
+msgid "Merge cells"
+msgstr "Объединить ячейки"
+
+#: templates/indigo_api/document/_toolbar.html:164
+msgid "Heading"
+msgstr "Заголовок"
+
+#: templates/indigo_api/document/_toolbar.html:173
+msgid "Selected cells: text size"
+msgstr "Выбранные ячейки: размер текста"
+
+#: templates/indigo_api/document/show.html:26
+#: templates/indigo_api/document_popup.html:9
+#: templates/indigo_app/place/_work_detail_documents.html:13 views/tasks.py:38
+msgid "published"
+msgstr "опубликован"
+
+#: templates/indigo_api/document/show.html:27
+#: templates/indigo_api/document_popup.html:7
+#: templates/indigo_app/place/_work_detail_documents.html:11
+msgid "draft"
+msgstr "черновик"
+
+#: templates/indigo_api/document/show.html:44
+#: templates/indigo_api/document/show.html:49
+msgid "Save &amp; publish"
+msgstr "Сохранить и опубликовать"
+
+#: templates/indigo_api/document/show.html:45
+msgid "Save draft"
+msgstr "Сохранить черновик"
+
+#: templates/indigo_api/document/show.html:50
+msgid "Unpublish &amp; save"
+msgstr "Снять с публикации и сохранить"
+
+#: templates/indigo_api/document/show.html:54
+msgid "You don't have permission to make changes."
+msgstr "У вас нет прав на внесение изменений."
+
+#: templates/indigo_api/document/show.html:60
+#, python-format
+msgid "<a href=\"%(url)s\">Log in </a> to make changes."
+msgstr "<a href=\"%(url)s\">Войдите</a>, чтобы вносить изменения."
+
+#: templates/indigo_api/document/show.html:154
+#: templates/indigo_api/work/layout.html:15
+#: templates/indigo_app/place/works.html:4 templates/main.html:40
+#: templates/place/detail.html:12 templates/place/detail.html:29
+#: templates/place/detail.html:30 templates/place/detail.html:156
+#: templates/place/detail.html:192 templates/place/tabbed_layout.html:43
+msgid "Works"
+msgstr "Правовые акты"
+
+#: templates/indigo_api/document/show.html:166
+msgid "this document"
+msgstr "этот документ"
+
+#: templates/indigo_api/document/show.html:176
+#: templates/indigo_api/timeline/_work_points_in_time.html:81
+msgid "Provision editor"
+msgstr "Редактор положений"
+
+#: templates/indigo_api/task/_annotation_anchor.html:8
+#, python-format
+msgid "Here is <a href=\"%(item_url)s\">%(title)s</a> as it appears currently"
+msgstr "Текущее состояние <a href=\"%(item_url)s\">%(title)s</a>"
+
+#: templates/indigo_api/task/_annotation_anchor.html:13
+#, python-format
+msgid "(<b>%(a)s</b> may have been moved or removed)"
+msgstr "(<b>%(a)s</b>, возможно, перемещено или удалено)"
+
+#: templates/indigo_api/task/_annotation_anchor.html:22
+#, python-format
+msgid "The content at <b>%(a)s</b> is not available and may have been moved or removed."
+msgstr "Текст <b>%(a)s</b> недоступен. Возможно, он перемещён или удалён."
+
+#: templates/indigo_api/task/_assign_to_menu.html:4
+#: templates/indigo_api/task/_card_single.html:83
+#: templates/indigo_api/task/_detail.html:152
+msgid "Unassign"
+msgstr "Снять назначение"
+
+#: templates/indigo_api/task/_assign_to_menu.html:14
+msgid "too many tasks"
+msgstr "слишком много задач"
+
+#: templates/indigo_api/task/_assign_to_menu.html:18
+msgid "No users available"
+msgstr "Нет доступных пользователей"
+
+#: templates/indigo_api/task/_bulk_update_form.html:11
+#: templates/indigo_api/task/_card_single.html:101
+#: templates/indigo_api/task/_detail.html:162
+msgid "Assign to"
+msgstr "Назначить"
+
+#: templates/indigo_api/task/_bulk_update_form.html:19
+#: templates/indigo_api/task/_bulk_update_form.html:25
+msgid "Updating"
+msgstr "Обновление"
+
+#: templates/indigo_api/task/_bulk_update_form.html:20
+msgid "Unblock"
+msgstr "Разблокировать"
+
+#: templates/indigo_api/task/_bulk_update_form.html:26
+msgid "Block"
+msgstr "Заблокировать"
+
+#: templates/indigo_api/task/_buttons.html:10
+msgid "Are you sure you want to request changes to this task?"
+msgstr "Запросить изменения по этой задаче?"
+
+#: templates/indigo_api/task/_buttons.html:11
+msgid "Request changes"
+msgstr "Запросить изменения"
+
+#: templates/indigo_api/task/_buttons.html:14
+msgid "Review changes"
+msgstr "Проверить изменения"
+
+#: templates/indigo_api/task/_buttons.html:20
+msgid "Are you sure you want to approve this task?"
+msgstr "Одобрить эту задачу?"
+
+#: templates/indigo_api/task/_buttons.html:21
+#: templates/indigo_api/work/overview.html:22
+#: templates/indigo_app/place/_bulk_approve_form.html:214
+#: templates/indigo_app/place/_work_detail.html:131
+msgid "Approve"
+msgstr "Одобрить"
+
+#: templates/indigo_api/task/_buttons.html:29
+msgid "Are you sure you want to reopen this task?"
+msgstr "Открыть эту задачу заново?"
+
+#: templates/indigo_api/task/_buttons.html:30
+msgid "Reopen"
+msgstr "Открыть заново"
+
+#: templates/indigo_api/task/_buttons.html:38
+msgid "Are you sure you want to finish this task?"
+msgstr "Завершить эту задачу?"
+
+#: templates/indigo_api/task/_buttons.html:40
+msgid "Finish"
+msgstr "Завершить"
+
+#: templates/indigo_api/task/_buttons.html:46
+msgid "Are you sure you want to submit this task for review?"
+msgstr "Передать эту задачу на проверку?"
+
+#: templates/indigo_api/task/_buttons.html:47
+msgid "Submit for review"
+msgstr "Передать на проверку"
+
+#: templates/indigo_api/task/_card_single.html:79
+msgid "Reassign"
+msgstr "Переназначить"
+
+#: templates/indigo_api/task/_card_single.html:82
+#: templates/indigo_api/task/_detail.html:150
+msgid "Are you sure you want to unassign this task?"
+msgstr "Снять назначение этой задачи?"
+
+#: templates/indigo_api/task/_card_single.html:112
+msgid "Approved by"
+msgstr "Утвердил"
+
+#: templates/indigo_api/task/_detail.html:8
+msgid "This task is blocked."
+msgstr "Эта задача заблокирована."
+
+#: templates/indigo_api/task/_detail.html:10
+msgid "These tasks must be completed first:"
+msgstr "Сначала нужно выполнить следующие задачи:"
+
+#: templates/indigo_api/task/_detail.html:60
+msgid "Edit task"
+msgstr "Редактировать задачу"
+
+#: templates/indigo_api/task/_detail.html:182
+msgid "Choose labels"
+msgstr "Выбрать метки"
+
+#: templates/indigo_api/task/_detail.html:200
+msgid "Blocking"
+msgstr "Блокирует"
+
+#: templates/indigo_api/task/_detail.html:204
+msgid "This task is blocking these tasks:"
+msgstr "Эта задача блокирует следующие задачи:"
+
+#: templates/indigo_api/task/_form_input_file.html:49
+msgid "Paste in a URL (preferred), or upload a file."
+msgstr "Вставьте URL (предпочтительно) или загрузите файл."
+
+#: templates/indigo_api/task/_form_output_file.html:49
+msgid "Upload the converted file."
+msgstr "Загрузите преобразованный файл."
+
+#: templates/indigo_api/task/_form_title.html:7
+msgid "A short description of this task"
+msgstr "Краткое описание задачи"
+
+#: templates/indigo_api/task/_form_work.html:24
+msgid "Change work"
+msgstr "Изменить акт"
+
+#: templates/indigo_api/task/_form_work.html:24
+msgid "Choose work"
+msgstr "Выбрать акт"
+
+#: templates/indigo_api/task/_form_work.html:53
+msgid "Choose a document, or enter a date (optional)."
+msgstr "Выберите документ или введите дату (необязательно)."
+
+#: templates/indigo_api/task/_list_table.html:6
+#, python-format
+msgid "%(count)s task (of %(total_tasks)s total)"
+msgid_plural "%(count)s tasks (of %(total_tasks)s total)"
+msgstr[0] "%(count)s задача (всего: %(total_tasks)s)"
+msgstr[1] "%(count)s задачи (всего: %(total_tasks)s)"
+msgstr[2] "%(count)s задач (всего: %(total_tasks)s)"
+
+#: templates/indigo_api/task/_list_table.html:22
+msgid "Place"
+msgstr "Юрисдикция"
+
+#: templates/indigo_api/task/_list_table.html:25
+#: templates/templated_email/annotation_new_reply.email:2
+#: templates/templated_email/annotation_new_reply.email:8
+msgid "Document"
+msgstr "Документ"
+
+#: templates/indigo_api/task/_list_table.html:27
+msgid "Work or Document"
+msgstr "Акт или документ"
+
+#: templates/indigo_api/task/_list_table.html:29
+#: templates/indigo_api/work/batch_update.html:142
+#: templates/indigo_app/place/_work.html:42 templates/place/detail.html:164
+msgid "Updated"
+msgstr "Обновлено"
+
+#: templates/indigo_api/task/_list_table.html:120
+msgid "No tasks found"
+msgstr "Задачи не найдены"
+
+#: templates/indigo_api/task/_timeline.html:8
+#: templates/indigo_api/work/_comments.html:8
+msgid "commented"
+msgstr "добавил(а) комментарий"
+
+#: templates/indigo_api/task/_timeline.html:34
+#: templates/indigo_api/work/_comments.html:33
+msgid "Add a comment"
+msgstr "Добавить комментарий"
+
+#: templates/indigo_api/task/_timeline.html:47
+#, python-format
+msgid "Please <a href=\"%(login_url)s\">log in</a> to leave a comment."
+msgstr "<a href=\"%(login_url)s\">Войдите</a>, чтобы оставить комментарий."
+
+#: templates/indigo_api/task/form.html:4 templates/indigo_api/task/list.html:25
+msgid "New task"
+msgstr "Новая задача"
+
+#: templates/indigo_api/task/form.html:9
+msgid "You don't have permission to create a task."
+msgstr "У вас нет прав на создание задачи."
+
+#: templates/indigo_api/task/form.html:19
+#: templates/indigo_api/work/_form_content.html:77
+msgid "Loading..."
+msgstr "Загрузка…"
+
+#: templates/indigo_api/task/form.html:54
+msgid "Choose a type, or enter a title."
+msgstr "Выберите тип или введите название."
+
+#: templates/indigo_api/task/form.html:118
+msgid "Are you sure you want to cancel this task?"
+msgstr "Отменить эту задачу?"
+
+#: templates/indigo_api/task/form.html:119
+msgid "Cancel task"
+msgstr "Отменить задачу"
+
+#: templates/indigo_api/task/form.html:124
+msgid "Are you sure you want to block this task?"
+msgstr "Заблокировать эту задачу?"
+
+#: templates/indigo_api/task/form.html:125
+msgid "Block task"
+msgstr "Заблокировать задачу"
+
+#: templates/indigo_api/task/form.html:128
+msgid "Are you sure you want to unblock this task?"
+msgstr "Разблокировать эту задачу?"
+
+#: templates/indigo_api/task/form.html:129
+msgid "Unblock task"
+msgstr "Разблокировать задачу"
+
+#: templates/indigo_api/timeline/_amendment_dropdown.html:3
+msgid "Really delete this amendment?"
+msgstr "Удалить это изменение?"
+
+#: templates/indigo_api/timeline/_edit_amendment.html:17
+#: templates/indigo_api/timeline/_edit_consolidation.html:10
+msgid "Options"
+msgstr "Параметры"
+
+#: templates/indigo_api/timeline/_edit_amendment.html:20
+#: templates/indigo_api/timeline/_edit_consolidation.html:13
+msgid "Change date"
+msgstr "Изменить дату"
+
+#: templates/indigo_api/timeline/_edit_consolidation.html:15
+msgid "Really delete this consolidation?"
+msgstr "Удалить эту сводную редакцию?"
+
+#: templates/indigo_api/timeline/_work_points_in_time.html:14
+#: templates/indigo_api/work/_form_amended_by.html:22
+#: templates/indigo_api/work/_form_amendments_made.html:22
+msgid "Add amendment"
+msgstr "Добавить изменение"
+
+#: templates/indigo_api/timeline/_work_points_in_time.html:26
+msgid "Consolidation already exists at"
+msgstr "Сводная редакция уже существует на дату"
+
+#: templates/indigo_api/timeline/_work_points_in_time.html:32
+msgid "Add consolidation date"
+msgstr "Добавить дату сводной редакции"
+
+#: templates/indigo_api/timeline/_work_points_in_time.html:51
+msgid "No event recorded for this date"
+msgstr "На эту дату события не зарегистрированы"
+
+#: templates/indigo_api/timeline/_work_points_in_time.html:54
+msgid "Stranded documents:"
+msgstr "Документы без связанной даты:"
+
+#: templates/indigo_api/timeline/_work_points_in_time.html:107
+#: templates/indigo_api/work/_form_offcanvas_body.html:11
+#: templates/indigo_api/work/form.html:21
+msgid "Create"
+msgstr "Создать"
+
+#: templates/indigo_api/timeline/_work_points_in_time.html:109
+msgid "Create amended version"
+msgstr "Создать изменённую редакцию"
+
+#: templates/indigo_api/timeline/_work_points_in_time.html:119
+msgid "Import document"
+msgstr "Импортировать документ"
+
+#: templates/indigo_api/work/_amendment_tables.html:11
+#: templates/indigo_api/work/_amendment_tables.html:39
+#: templates/indigo_api/work/_commencement_tables.html:11
+#: templates/indigo_api/work/_commencement_tables.html:47
+#: templates/indigo_api/work/_repeal_tables.html:10
+#: templates/indigo_api/work/_repeal_tables.html:35
+#: templates/place/_place_cards.html:15 templates/place/detail.html:163
+#: templates/place/detail.html:199
+msgid "Work"
+msgid_plural "Works"
+msgstr[0] "Правовой акт"
+msgstr[1] "Правовые акты"
+msgstr[2] "Правовых актов"
+
+#: templates/indigo_api/work/_amendment_tables.html:31
+#: templates/indigo_api/work/_form_amendments_made.html:4
+msgid "Amendments made"
+msgstr "Внесённые изменения"
+
+#: templates/indigo_api/work/_chooser_modal.html:7
+#: templates/indigo_app/place/_work_chooser.html:6
+msgid "Choose a work"
+msgstr "Выберите акт"
+
+#: templates/indigo_api/work/_chooser_modal.html:37
+#: templates/indigo_app/place/_work_chooser.html:82
+msgid "Create a new work"
+msgstr "Создать новый акт"
+
+#: templates/indigo_api/work/_chooser_modal.html:52
+#: templates/indigo_api/work/batch_create.html:153
+#: templates/indigo_api/work/batch_create.html:287
+#: templates/indigo_app/place/_work_chooser.html:68
+msgid "Year"
+msgstr "Год"
+
+#: templates/indigo_api/work/_chooser_modal.html:54
+#: templates/indigo_api/work/batch_create.html:157
+#: templates/indigo_api/work/batch_create.html:291
+#: templates/indigo_api/work/batch_update.html:52
+#: templates/indigo_api/work/batch_update.html:130
+#: templates/indigo_app/place/_work_chooser.html:70
+msgid "FRBR URI"
+msgstr "FRBR URI"
+
+#: templates/indigo_api/work/_chooser_modal.html:65
+#: templates/indigo_api/work/_info_badges.html:11
+msgid "stub"
+msgstr "заглушка"
+
+#: templates/indigo_api/work/_chooser_modal.html:68
+#: templates/indigo_api/work/_info_badges.html:17
+msgid "not commenced"
+msgstr "не вступил в силу"
+
+#: templates/indigo_api/work/_chooser_modal.html:72
+#: templates/indigo_api/work/_info_badges.html:19
+msgid "commencement date unknown"
+msgstr "дата вступления в силу неизвестна"
+
+#: templates/indigo_api/work/_chooser_modal.html:83
+msgid "Load more..."
+msgstr "Загрузить ещё…"
+
+#: templates/indigo_api/work/_commencement_tables.html:3
+#: templates/indigo_api/work/_form_commencements.html:4
+#: templates/indigo_api/work/commencements.html:5
+#: templates/indigo_api/work/layout.html:43
+#: templates/indigo_app/place/_work_detail.html:26
+msgid "Commencements"
+msgstr "Вступления в силу"
+
+#: templates/indigo_api/work/_commencement_tables.html:12
+#: templates/indigo_api/work/_commencement_tables.html:48
+msgid "Note"
+msgstr "Примечание"
+
+#: templates/indigo_api/work/_commencement_tables.html:13
+#: templates/indigo_api/work/_commencement_tables.html:49
+msgid "In full"
+msgstr "В полном объёме"
+
+#: templates/indigo_api/work/_commencement_tables.html:39
+#: templates/indigo_api/work/_form_commencements_made.html:4
+msgid "Commencements made"
+msgstr "Установленные вступления в силу"
+
+#: templates/indigo_api/work/_comments.html:36
+msgid "Add comment"
+msgstr "Добавить комментарий"
+
+#: templates/indigo_api/work/_diff_card.html:5
+#, python-format
+msgid "made %(n_changes)s change"
+msgid_plural "made %(n_changes)s changes"
+msgstr[0] "внесено %(n_changes)s изменение"
+msgstr[1] "внесено %(n_changes)s изменения"
+msgstr[2] "внесено %(n_changes)s изменений"
+
+#: templates/indigo_api/work/_diff_card.html:14
+msgid "Show changes"
+msgstr "Показать изменения"
+
+#: templates/indigo_api/work/_diff_card.html:22
+#: templates/indigo_api/work/_diff_card.html:24
+msgid "Version"
+msgstr "Версия"
+
+#: templates/indigo_api/work/_diff_card.html:24
+msgid "Current version"
+msgstr "Текущая версия"
+
+#: templates/indigo_api/work/_diff_card.html:43
+msgid "Restore this version"
+msgstr "Восстановить эту версию"
+
+#: templates/indigo_api/work/_filter_form.html:14
+msgid "Filter..."
+msgstr "Фильтр…"
+
+#: templates/indigo_api/work/_filter_form.html:27
+msgid "Advanced..."
+msgstr "Дополнительно…"
+
+#: templates/indigo_api/work/_filter_form.html:30
+msgid "Clear all filters"
+msgstr "Сбросить все фильтры"
+
+#: templates/indigo_api/work/_filter_form.html:33
+msgid "Apply"
+msgstr "Применить"
+
+#: templates/indigo_api/work/_filter_form.html:50
+msgid "Publication date range"
+msgstr "Период публикации"
+
+#: templates/indigo_api/work/_filter_form.html:66
+msgid "Commencement date range"
+msgstr "Период вступления в силу"
+
+#: templates/indigo_api/work/_filter_form.html:82
+msgid "Amendment date range"
+msgstr "Период внесения изменений"
+
+#: templates/indigo_api/work/_filter_form.html:98
+msgid "Repeal date range"
+msgstr "Период утраты силы"
+
+#: templates/indigo_api/work/_filter_form.html:114
+msgid "Assent date range"
+msgstr "Период подписания"
+
+#: templates/indigo_api/work/_filter_form.html:129
+msgid "FRBR URIs"
+msgstr "FRBR URI"
+
+#: templates/indigo_api/work/_filter_form.html:139
+msgid "Clear filters"
+msgstr "Сбросить фильтры"
+
+#: templates/indigo_api/work/_filter_form.html:140
+msgid "Apply filters"
+msgstr "Применить фильтры"
+
+#: templates/indigo_api/work/_form_chapter_numbers_form.html:51
+msgid "e.g. Revised Laws 2004"
+msgstr "например, Пересмотренное законодательство 2004 года"
+
+#: templates/indigo_api/work/_form_commencements.html:20
+#: templates/indigo_api/work/_form_commencements_made.html:22
+msgid "Add commencement"
+msgstr "Добавить вступление в силу"
+
+#: templates/indigo_api/work/_form_consolidations.html:21
+msgid "Add consolidation"
+msgstr "Добавить сводную редакцию"
+
+#: templates/indigo_api/work/_form_content.html:6
+msgid "You don't have permission to create or change a work."
+msgstr "У вас нет прав на создание или изменение акта."
+
+#: templates/indigo_api/work/_form_content.html:11
+msgid "There were some errors in the information you entered. Please correct the following:"
+msgstr "Введённые данные содержат ошибки. Исправьте следующее:"
+
+#: templates/indigo_api/work/_form_content.html:130
+msgid "Work type"
+msgstr "Тип акта"
+
+#: templates/indigo_api/work/_form_content.html:145
+msgid "Work subtype"
+msgstr "Подтип акта"
+
+#: templates/indigo_api/work/_form_content.html:152
+msgid "(none)"
+msgstr "(нет)"
+
+#: templates/indigo_api/work/_form_content.html:161
+msgid "Year (or date) of introduction"
+msgstr "Год или дата принятия"
+
+#: templates/indigo_api/work/_form_content.html:175
+msgid "Number within year"
+msgstr "Номер в пределах года"
+
+#: templates/indigo_api/work/_form_content.html:187
+msgid "Number or short name that uniquely identifies this legislation within the year of introduction. Numbers, letters and '-' only."
+msgstr "Номер или краткое название, однозначно идентифицирующее акт в пределах года принятия. Допустимы только цифры, буквы и дефис."
+
+#: templates/indigo_api/work/_form_content.html:216
+msgid "Chapter numbers"
+msgstr "Номера глав"
+
+#: templates/indigo_api/work/_form_content.html:226
+msgid "Responsible organisation (actor)"
+msgstr "Ответственная организация (орган)"
+
+#: templates/indigo_api/work/_form_content.html:238
+msgid "Organisation that created this work. Not normally used for national legislation. Numbers, letters and '-' only."
+msgstr "Организация, принявшая акт. Обычно не используется для национального законодательства. Допустимы только цифры, буквы и дефис."
+
+#: templates/indigo_api/work/_form_content.html:245
+msgid "Principal work"
+msgstr "Основной акт"
+
+#: templates/indigo_api/work/_form_content.html:249 views/places.py:99
+msgid "Principal works are not simply repeals, amendments or commencements, and should have full text content."
+msgstr "Основные акты не сводятся к отмене, изменению или введению в действие других актов и должны иметь полный текст."
+
+#: templates/indigo_api/work/_form_content.html:258
+msgid "Check this option for commencing or amending works, or other works for which content won't be marked up."
+msgstr "Отметьте для актов, вводящих в действие или изменяющих другие акты, и других актов, текст которых не будет размечаться."
+
+#: templates/indigo_api/work/_form_content.html:271
+#: templates/indigo_api/work/batch_create.html:159
+msgid "Taxonomy topics"
+msgstr "Темы классификатора"
+
+#: templates/indigo_api/work/_form_content.html:282 views/places.py:61
+msgid "Assent date"
+msgstr "Дата подписания"
+
+#: templates/indigo_api/work/_form_content.html:302
+msgid "Publication date"
+msgstr "Дата публикации"
+
+#: templates/indigo_api/work/_form_content.html:318
+msgid "Publication name"
+msgstr "Название издания"
+
+#: templates/indigo_api/work/_form_content.html:334
+msgid "Usually the Government Gazette."
+msgstr "Обычно официальный вестник."
+
+#: templates/indigo_api/work/_form_content.html:338
+msgid "Publication number"
+msgstr "Номер издания"
+
+#: templates/indigo_api/work/_form_content.html:348
+msgid "Usually the gazette number."
+msgstr "Обычно номер официального вестника."
+
+#: templates/indigo_api/work/_form_content.html:372
+msgid "Check if this work has come into force, or has a future commencement date."
+msgstr "Отметьте, если акт вступил в силу или имеет будущую дату вступления в силу."
+
+#: templates/indigo_api/work/_form_content.html:375
+#, python-format
+msgid "Add basic commencement details below, or go to the <a href=\"%(comm_url)s\" target=\"_blank\">Commencements</a> page for more options."
+msgstr "Укажите основные сведения о вступлении в силу ниже или откройте страницу <a href=\"%(comm_url)s\" target=\"_blank\">«Вступления в силу»</a> для дополнительных параметров."
+
+#: templates/indigo_api/work/_form_content.html:381
+#, python-format
+msgid "Changes to commencement dates will not automatically update the <a href=\"%(related_url)s\" target=\"_blank\">commencements, amendments, and repeals made</a> by this work."
+msgstr "Изменение дат вступления в силу не обновляет автоматически <a href=\"%(related_url)s\" target=\"_blank\">вступления в силу, изменения и утраты силы</a>, установленные этим актом."
+
+#: templates/indigo_api/work/_form_content.html:478
+#: templates/indigo_app/place/_work_detail_overview.html:45
+msgid "Aliases"
+msgstr "Альтернативные названия"
+
+#: templates/indigo_api/work/_form_content.html:499
+msgid "Common aliases for this work, such as 'Penal Code' or 'POPIA'."
+msgstr "Распространённые альтернативные названия акта, например «Уголовный кодекс» или «POPIA»."
+
+#: templates/indigo_api/work/_form_content.html:513
+#, python-format
+msgid "Date up to which this work was last checked for updates. Only set this if it should be different from %(name)s's as-at date"
+msgstr "Дата последней проверки обновлений этого акта. Укажите её, только если она отличается от даты актуальности юрисдикции %(name)s"
+
+#: templates/indigo_api/work/_form_content.html:533
+#, python-format
+msgid "Consolidation note that applies to just this work. Overrides a consolidation note in %(name)s if set."
+msgstr "Примечание к сводной редакции только этого акта. Заменяет общее примечание юрисдикции %(name)s, если задано."
+
+#: templates/indigo_api/work/_form_content.html:554
+msgid "Disclaimer for this work; it will be shown on all expressions."
+msgstr "Оговорка об этом акте; отображается во всех редакциях."
+
+#: templates/indigo_api/work/_form_content.html:571
+msgid "Change country or locality"
+msgstr "Изменить страну или территорию"
+
+#: templates/indigo_api/work/_form_content.html:575
+msgid "Country and locality (advanced)"
+msgstr "Страна и территория (дополнительно)"
+
+#: templates/indigo_api/work/_form_content.html:608
+#, python-format
+msgid "This work cannot be deleted while <a href=\"%(amendments_url)s\">linked documents</a> and <a href=\"%(related_url)s\">related works</a> exist."
+msgstr "Акт нельзя удалить, пока существуют <a href=\"%(amendments_url)s\">связанные документы</a> и <a href=\"%(related_url)s\">связанные акты</a>."
+
+#: templates/indigo_api/work/_form_content.html:615
+msgid "Are you sure you want to delete this work?"
+msgstr "Удалить этот акт?"
+
+#: templates/indigo_api/work/_form_offcanvas_body.html:9
+msgid "Saving"
+msgstr "Сохранение"
+
+#: templates/indigo_api/work/_form_repeals_made.html:4
+#: templates/indigo_api/work/_repeal_tables.html:27
+msgid "Repeals made"
+msgstr "Установленные утраты силы"
+
+#: templates/indigo_api/work/_form_repeals_made.html:22
+msgid "Add repealed work"
+msgstr "Добавить акт, утративший силу"
+
+#: templates/indigo_api/work/_info_badges.html:5
+msgid "principal"
+msgstr "основной"
+
+#: templates/indigo_api/work/_info_badges.html:14
+msgid "subsidiary"
+msgstr "подзаконный"
+
+#: templates/indigo_api/work/_info_badges.html:22
+msgid "work in progress"
+msgstr "в работе"
+
+#: templates/indigo_api/work/_parent_form.html:4
+#: templates/indigo_api/work/_subsidiary_tables.html:3
+#: templates/indigo_app/place/_work_detail_overview.html:33
+msgid "Primary work"
+msgstr "Основной акт"
+
+#: templates/indigo_api/work/_parent_form.html:25
+msgid "Choose primary work"
+msgstr "Выбрать основной акт"
+
+#: templates/indigo_api/work/_parent_form.html:37
+msgid "The primary work for regulations is the Act in terms of which they were promulgated."
+msgstr "Основным актом для подзаконного акта является закон, на основании которого он принят."
+
+#: templates/indigo_api/work/_possible_duplicates.html:6
+msgid "A work with this FRBR URI already exists. Edit it instead, or change the core fields on this work to avoid a clash."
+msgstr "Акт с таким FRBR URI уже существует. Отредактируйте его или измените основные поля этого акта, чтобы избежать совпадения."
+
+#: templates/indigo_api/work/_possible_duplicates.html:20
+msgid "This work may be a duplicate. Edit one of the below instead?"
+msgstr "Возможно, этот акт уже существует. Отредактировать один из перечисленных ниже?"
+
+#: templates/indigo_api/work/_possible_publication_documents.html:5
+msgid "Possible documents"
+msgstr "Возможные документы"
+
+#: templates/indigo_api/work/_possible_publication_documents.html:18
+msgid "Attach document"
+msgstr "Прикрепить документ"
+
+#: templates/indigo_api/work/_publication_document.html:76
+msgid "Upload publication document"
+msgstr "Загрузить исходную публикацию"
+
+#: templates/indigo_api/work/_repeal_form.html:4
+#: templates/indigo_api/work/_repeal_tables.html:3
+msgid "Repealed by"
+msgstr "Утратил силу на основании"
+
+#: templates/indigo_api/work/_repeal_form.html:25
+msgid "Choose repealing work"
+msgstr "Выбрать прекращающий действие акт"
+
+#: templates/indigo_api/work/_repeal_form.html:39
+msgid "Repeal date"
+msgstr "Дата утраты силы"
+
+#: templates/indigo_api/work/_repeal_form.html:48
+msgid "The default date of repeal is the date of commencement of the selected repealing work."
+msgstr "По умолчанию дата утраты силы совпадает с датой вступления выбранного прекращающего действие акта в силу."
+
+#: templates/indigo_api/work/_repeal_form.html:56
+msgid "Repeal verb"
+msgstr "Глагол утраты силы"
+
+#: templates/indigo_api/work/_repeal_form.html:68
+msgid "Repeal note"
+msgstr "Примечание об утрате силы"
+
+#: templates/indigo_api/work/_subsidiary_tables.html:20
+#: templates/indigo_api/work/overview.html:84
+msgid "Subsidiary works"
+msgstr "Подзаконные акты"
+
+#: templates/indigo_api/work/amendments.html:13
+msgid "Stub works should not have points in time."
+msgstr "У актов-заглушек не должно быть редакций на определённую дату."
+
+#: templates/indigo_api/work/amendments.html:15
+msgid "Either remove these points in time or don't mark this work as a stub."
+msgstr "Удалите эти редакции или снимите отметку заглушки."
+
+#: templates/indigo_api/work/batch_create.html:5
+msgid "Create a new batch"
+msgstr "Создать новый пакет"
+
+#: templates/indigo_api/work/batch_create.html:10
+msgid "Import a batch of works from Google Sheets"
+msgstr "Импортировать пакет актов из Google Таблиц"
+
+#: templates/indigo_api/work/batch_create.html:34
+msgid "Google Sheets URL"
+msgstr "URL Google Таблицы"
+
+#: templates/indigo_api/work/batch_create.html:35
+msgid "The URL of the spreadsheet"
+msgstr "URL электронной таблицы"
+
+#: templates/indigo_api/work/batch_create.html:45
+msgid "Spreadsheet tab"
+msgstr "Лист таблицы"
+
+#: templates/indigo_api/work/batch_create.html:55
+msgid "The first (leftmost) sheet will be imported."
+msgstr "Будет импортирован первый (крайний слева) лист."
+
+#: templates/indigo_api/work/batch_create.html:60
+msgid "Choose a topic for newly created works"
+msgstr "Выберите тему для создаваемых актов"
+
+#: templates/indigo_api/work/batch_create.html:66
+msgid "Choose a project topic"
+msgstr "Выберите тему проекта"
+
+#: templates/indigo_api/work/batch_create.html:78
+msgid "There are no project topics"
+msgstr "Нет тем проекта"
+
+#: templates/indigo_api/work/batch_create.html:85
+msgid "Block ALL 'Convert document' tasks on creation"
+msgstr "Блокировать ВСЕ задачи «Преобразовать документ» при создании"
+
+#: templates/indigo_api/work/batch_create.html:90
+msgid "Cancel ALL 'Convert document' tasks on creation (this will override blocking them)"
+msgstr "Отменять ВСЕ задачи «Преобразовать документ» при создании (имеет приоритет над блокировкой)"
+
+#: templates/indigo_api/work/batch_create.html:95
+msgid "Block ALL 'Import content' tasks on creation"
+msgstr "Блокировать ВСЕ задачи «Импортировать текст» при создании"
+
+#: templates/indigo_api/work/batch_create.html:100
+msgid "Cancel ALL 'Import content' tasks on creation (this will override blocking them)"
+msgstr "Отменять ВСЕ задачи «Импортировать текст» при создании (имеет приоритет над блокировкой)"
+
+#: templates/indigo_api/work/batch_create.html:105
+msgid "Block ALL 'Link gazette' tasks on creation"
+msgstr "Блокировать ВСЕ задачи «Связать официальный вестник» при создании"
+
+#: templates/indigo_api/work/batch_create.html:110
+msgid "Cancel ALL 'Link gazette' tasks on creation (this will override blocking them)"
+msgstr "Отменять ВСЕ задачи «Связать официальный вестник» при создании (имеет приоритет над блокировкой)"
+
+#: templates/indigo_api/work/batch_create.html:115
+msgid "Block ALL 'Apply amendment' tasks on creation"
+msgstr "Блокировать ВСЕ задачи «Применить изменение» при создании"
+
+#: templates/indigo_api/work/batch_create.html:120
+msgid "Cancel ALL 'Apply amendment' tasks on creation (this will override blocking them)"
+msgstr "Отменять ВСЕ задачи «Применить изменение» при создании (имеет приоритет над блокировкой)"
+
+#: templates/indigo_api/work/batch_create.html:129
+msgid "Preview"
+msgstr "Предпросмотр"
+
+#: templates/indigo_api/work/batch_create.html:131
+#: templates/indigo_api/work/batch_create.html:269
+#: templates/indigo_api/work/batch_create.html:382
+msgid "You don't have permission to create works."
+msgstr "У вас нет прав на создание актов."
+
+#: templates/indigo_api/work/batch_create.html:142
+msgid "Preview of your import"
+msgstr "Предпросмотр импорта"
+
+#: templates/indigo_api/work/batch_create.html:148
+#: templates/indigo_api/work/batch_create.html:282
+#: templates/indigo_api/work/batch_update.html:49
+#: templates/indigo_api/work/batch_update.html:127
+msgid "Row"
+msgstr "Строка"
+
+#: templates/indigo_api/work/batch_create.html:150
+#: templates/indigo_api/work/batch_create.html:284
+#: templates/indigo_api/work/batch_update.html:51
+#: templates/indigo_api/work/batch_update.html:129
+msgid "Title / Error message"
+msgstr "Название / сообщение об ошибке"
+
+#: templates/indigo_api/work/batch_create.html:158
+#: templates/indigo_api/work/batch_create.html:292
+msgid "Taxonomy"
+msgstr "Классификация"
+
+#: templates/indigo_api/work/batch_create.html:161
+#: templates/indigo_api/work/batch_create.html:294
+msgid "Relationships"
+msgstr "Связи"
+
+#: templates/indigo_api/work/batch_create.html:162
+msgid "Notes"
+msgstr "Примечания"
+
+#: templates/indigo_api/work/batch_create.html:173
+msgid "Ready to import"
+msgstr "Готово к импорту"
+
+#: templates/indigo_api/work/batch_create.html:175
+#: templates/indigo_api/work/batch_create.html:307
+msgid "Duplicate"
+msgstr "Дубликат"
+
+#: templates/indigo_api/work/batch_create.html:177
+#: templates/indigo_api/work/batch_create.html:309
+#: templates/indigo_api/work/batch_update.html:69
+#: templates/indigo_api/work/batch_update.html:146
+msgid "Error"
+msgstr "Ошибка"
+
+#: templates/indigo_api/work/batch_create.html:184
+#: templates/indigo_api/work/batch_create.html:316
+msgid "A work with this type, year and number already exists in this place."
+msgstr "Акт с таким типом, годом и номером уже существует в этой юрисдикции."
+
+#: templates/indigo_api/work/batch_create.html:266
+#: templates/indigo_api/work/batch_create.html:379
+#: templates/indigo_api/work/batch_update.html:111
+#: templates/indigo_api/work/batch_update.html:179
+msgid "Refresh preview"
+msgstr "Обновить предпросмотр"
+
+#: templates/indigo_api/work/batch_create.html:267
+#: templates/indigo_api/work/batch_create.html:380
+#: templates/indigo_api/work/batch_create.html:420
+msgid "Import works"
+msgstr "Импортировать акты"
+
+#: templates/indigo_api/work/batch_create.html:276
+msgid "Import complete"
+msgstr "Импорт завершён"
+
+#: templates/indigo_api/work/batch_create.html:305
+msgid "Imported"
+msgstr "Импортировано"
+
+#: templates/indigo_api/work/batch_create.html:399
+msgid "Instructions"
+msgstr "Инструкции"
+
+#: templates/indigo_api/work/batch_create.html:403
+#, python-format
+msgid "Make a copy of the <a href=\"%(template_href)s\" target=\"_blank\">Legislation index template</a>: 'File | Make a copy'."
+msgstr "Создайте копию <a href=\"%(template_href)s\" target=\"_blank\">шаблона реестра законодательства</a>: «Файл → Создать копию»."
+
+#: templates/indigo_api/work/batch_create.html:408
+#, python-format
+msgid "Record the Spreadsheet URL under <a href=\"%(place_url)s\" target=\"_blank\">Settings</a>."
+msgstr "Укажите URL таблицы в <a href=\"%(place_url)s\" target=\"_blank\">настройках</a>."
+
+#: templates/indigo_api/work/batch_create.html:413
+#, python-format
+msgid "Share the spreadsheet with %(share)s."
+msgstr "Предоставьте доступ к таблице: %(share)s."
+
+#: templates/indigo_api/work/batch_create.html:414
+msgid "Choose a spreadsheet tab and a project."
+msgstr "Выберите лист таблицы и проект."
+
+#: templates/indigo_api/work/batch_create.html:416
+msgid "Make it accessible by turning link sharing on: 'Share | General access | Anyone with the link' (top-right corner)."
+msgstr "Откройте доступ по ссылке: «Настройки доступа → Общий доступ → Все, у кого есть ссылка» в правом верхнем углу."
+
+#: templates/indigo_api/work/batch_create.html:417
+msgid "Choose a project."
+msgstr "Выберите проект."
+
+#: templates/indigo_api/work/batch_create.html:419
+msgid "<strong>Preview</strong> the new works to be created, resolve any errors / duplicates and <strong>Refresh preview</strong>."
+msgstr "Откройте <strong>предпросмотр</strong> создаваемых актов, исправьте ошибки и дубликаты, затем нажмите <strong>«Обновить предпросмотр»</strong>."
+
+#: templates/indigo_api/work/batch_update.html:5
+msgid "Update an existing batch"
+msgstr "Обновить существующий пакет"
+
+#: templates/indigo_api/work/batch_update.html:8
+msgid "Update a batch of works from Google Sheets"
+msgstr "Обновить пакет актов из Google Таблиц"
+
+#: templates/indigo_api/work/batch_update.html:12
+msgid "Please note we are phasing out projects, and no project needs to be chosen for new tasks on existing works. Instead, tasks are now grouped according to their work's topic. You're welcome to choose a project during the transition."
+msgstr "Использование проектов постепенно прекращается. Для новых задач по существующим актам проект выбирать не нужно: задачи группируются по теме акта. В переходный период можно продолжать выбирать проект."
+
+#: templates/indigo_api/work/batch_update.html:18
+msgid "Choose columns to update"
+msgstr "Выберите столбцы для обновления"
+
+#: templates/indigo_api/work/batch_update.html:23
+msgid "(Choose at least one column to update)"
+msgstr "(Выберите хотя бы один столбец для обновления)"
+
+#: templates/indigo_api/work/batch_update.html:43
+msgid "Preview of your update"
+msgstr "Предпросмотр обновления"
+
+#: templates/indigo_api/work/batch_update.html:53
+msgid "Tasks (new)"
+msgstr "Задачи (новые)"
+
+#: templates/indigo_api/work/batch_update.html:65
+msgid "Ready to update"
+msgstr "Готово к обновлению"
+
+#: templates/indigo_api/work/batch_update.html:67
+#: templates/indigo_api/work/batch_update.html:144
+msgid "No change"
+msgstr "Без изменений"
+
+#: templates/indigo_api/work/batch_update.html:112
+#: templates/indigo_api/work/batch_update.html:180
+msgid "Update works"
+msgstr "Обновить акты"
+
+#: templates/indigo_api/work/batch_update.html:114
+#: templates/indigo_api/work/batch_update.html:182
+msgid "You don't have permission to update works."
+msgstr "У вас нет прав на обновление актов."
+
+#: templates/indigo_api/work/batch_update.html:121
+msgid "Update complete"
+msgstr "Обновление завершено"
+
+#: templates/indigo_api/work/batch_update.html:131
+#: templates/indigo_api/work/overview.html:145
+msgid "Open tasks"
+msgstr "Открытые задачи"
+
+#: templates/indigo_api/work/commencements.html:9
+msgid "This work has commenced, but the commencement date is unknown."
+msgstr "Этот акт вступил в силу, но дата неизвестна."
+
+#: templates/indigo_api/work/commencements.html:13
+msgid "This work has not commenced."
+msgstr "Этот акт не вступил в силу."
+
+#: templates/indigo_api/work/commencements.html:18
+msgid "This work has <a href=\"#uncommenced-provisions\">uncommenced provisions</a>."
+msgstr "У этого акта есть <a href=\"#uncommenced-provisions\">не вступившие в силу положения</a>."
+
+#: templates/indigo_api/work/commencements.html:30
+msgid "A commencement without a date or a commencing work already exists. Edit it before adding another one."
+msgstr "Вступление в силу без даты и вводящего акта уже существует. Отредактируйте его, прежде чем добавлять новое."
+
+#: templates/indigo_api/work/commencements.html:37
+msgid "Add a commencement"
+msgstr "Добавить вступление в силу"
+
+#: templates/indigo_api/work/commencements.html:48
+msgid "Unknown"
+msgstr "Неизвестно"
+
+#: templates/indigo_api/work/commencements.html:62
+msgid "Loading uncommenced provisions…"
+msgstr "Загрузка не вступивших в силу положений…"
+
+#: templates/indigo_api/work/commencements.html:68
+msgid "Not yet commenced?"
+msgstr "Ещё не вступил в силу?"
+
+#: templates/indigo_api/work/commencements.html:69
+msgid "Remove all commencement detail and mark as not commenced."
+msgstr "Удалить все сведения о вступлении в силу и отметить акт как не вступивший в силу."
+
+#: templates/indigo_api/work/commencements.html:70
+msgid "Are you sure? ALL commencement information will be permanently deleted."
+msgstr "Вы уверены? ВСЕ сведения о вступлении в силу будут удалены безвозвратно."
+
+#: templates/indigo_api/work/commencements.html:70
+msgid "This work has not commenced"
+msgstr "Этот акт не вступил в силу"
+
+#: templates/indigo_api/work/commencements.html:81
+msgid "Loading…"
+msgstr "Загрузка…"
+
+#: templates/indigo_api/work/form.html:5
+msgid "New work"
+msgstr "Новый акт"
+
+#: templates/indigo_api/work/import_document.html:4
+msgid "Import"
+msgstr "Импорт"
+
+#: templates/indigo_api/work/import_document.html:19
+msgid "Import a document"
+msgstr "Импортировать документ"
+
+#: templates/indigo_api/work/import_document.html:20
+msgid "Read the docs"
+msgstr "Открыть документацию"
+
+#: templates/indigo_api/work/import_document.html:36
+msgid "What language is the document in?"
+msgstr "На каком языке составлен документ?"
+
+#: templates/indigo_api/work/import_document.html:53
+msgid "Drag and drop your file here"
+msgstr "Перетащите файл сюда"
+
+#: templates/indigo_api/work/import_document.html:59
+msgid "You can import legislation from most document formats including PDF, Word, RTF and plain text."
+msgstr "Можно импортировать законодательство из большинства форматов документов, включая PDF, Word, RTF и обычный текст."
+
+#: templates/indigo_api/work/import_document.html:76
+msgid "Pages to import"
+msgstr "Страницы для импорта"
+
+#: templates/indigo_api/work/import_document.html:78
+msgid "eg."
+msgstr "например"
+
+#: templates/indigo_api/work/import_document.html:84
+msgid "What do section titles look like?"
+msgstr "Как выглядят заголовки разделов?"
+
+#: templates/indigo_api/work/import_document.html:104
+msgid "Section heading"
+msgstr "Заголовок раздела"
+
+#: templates/indigo_api/work/import_document.html:115
+msgid "Guess automatically"
+msgstr "Определить автоматически"
+
+#: templates/indigo_api/work/import_document.html:124
+msgid "Go for it!"
+msgstr "Начать!"
+
+#: templates/indigo_api/work/import_document.html:135
+msgid "Importing, this may take a few minutes..."
+msgstr "Импорт может занять несколько минут…"
+
+#: templates/indigo_api/work/layout.html:37
+#: templates/indigo_app/place/_work.html:53
+#: templates/indigo_app/place/_work_detail.html:8
+#: templates/place/tabbed_layout.html:39
+msgid "Overview"
+msgstr "Обзор"
+
+#: templates/indigo_api/work/layout.html:50
+#: templates/indigo_api/work/related.html:5
+#: templates/indigo_api/work/related.html:8
+msgid "Related works"
+msgstr "Связанные акты"
+
+#: templates/indigo_api/work/overview.html:37
+#: templates/indigo_app/place/_bulk_unapprove_form.html:42
+#: templates/indigo_app/place/_work_detail.html:139
+msgid "Unapprove"
+msgstr "Отменить утверждение"
+
+#: templates/indigo_api/work/overview.html:44
+msgid "Edit work"
+msgstr "Редактировать акт"
+
+#: templates/indigo_api/work/overview.html:62 views/tasks.py:35
+msgid "updated"
+msgstr "обновлено"
+
+#: templates/indigo_api/work/overview.html:65
+msgid "recent changes"
+msgstr "последние изменения"
+
+#: templates/indigo_api/work/overview.html:88
+#, python-format
+msgid "%(n_kids)s subsidiary works"
+msgstr "Подзаконные акты: %(n_kids)s"
+
+#: templates/indigo_api/work/overview.html:123
+msgid "Manage points in time"
+msgstr "Управление редакциями по датам"
+
+#: templates/indigo_api/work/overview.html:130
+msgid "Stub works should not have points in time. Either remove these points in time or don't mark this work as a stub."
+msgstr "У актов-заглушек не должно быть редакций на определённую дату. Удалите эти редакции или снимите отметку заглушки."
+
+#: templates/indigo_api/work/overview.html:138
+#: templates/indigo_app/place/_work_detail.html:69
+msgid "Comments"
+msgstr "Комментарии"
+
+#: templates/indigo_api/work/overview.html:155
+msgid "Contributors"
+msgstr "Участники"
+
+#: templates/indigo_api/work/overview.html:162 tests/test_localization.py:42
+#, python-format
+msgid "%(count)s task"
+msgid_plural "%(count)s tasks"
+msgstr[0] "%(count)s задача"
+msgstr[1] "%(count)s задачи"
+msgstr[2] "%(count)s задач"
+
+#: templates/indigo_api/work/tasks.html:18
+msgid "No tasks."
+msgstr "Нет задач."
+
+#: templates/indigo_api/work/versions.html:41
+msgid "There are no saved previous versions of this work."
+msgstr "У этого акта нет сохранённых предыдущих версий."
+
+#: templates/indigo_app/_offline.html:5
+msgid "It looks like you're offline or the server is unavailable."
+msgstr "Похоже, нет подключения к сети или сервер недоступен."
+
+#: templates/indigo_app/actions/_action_amendment.html:4
+#, python-format
+msgid "an amendment at %(date)s on"
+msgstr "изменение от %(date)s для"
+
+#: templates/indigo_app/actions/_action_amendment.html:8
+#: templates/indigo_app/actions/_action_commencement.html:9
+#: templates/place/detail.html:180 templates/place/detail.html:216
+msgid "by"
+msgstr "пользователь"
+
+#: templates/indigo_app/actions/_action_arbitraryexpressiondate.html:4
+#, python-format
+msgid "a consolidation at %(date)s on"
+msgstr "сводную редакцию от %(date)s для"
+
+#: templates/indigo_app/actions/_action_commencement.html:4
+#, python-format
+msgid "a commencement at %(date)s on"
+msgstr "вступление в силу от %(date)s для"
+
+#: templates/indigo_app/actions/_action_document.html:5
+msgid "a document on"
+msgstr "документ для"
+
+#: templates/indigo_app/actions/_action_placesettings.html:4
+msgid "the settings for"
+msgstr "настройки для"
+
+#: templates/indigo_app/actions/_action_task.html:10
+msgid "this task"
+msgstr "эта задача"
+
+#: templates/indigo_app/actions/_action_task.html:17
+msgid "on this work"
+msgstr "по этому акту"
+
+#: templates/indigo_app/actions/_action_task.html:19
+msgid "on"
+msgstr "для"
+
+#: templates/indigo_app/actions/_action_task.html:30
+msgid "from"
+msgstr "из"
+
+#: templates/indigo_app/actions/_action_task.html:32
+msgid "to"
+msgstr "в"
+
+#: templates/indigo_app/actions/_action_task.html:44
+msgid "for review"
+msgstr "на проверку"
+
+#: templates/indigo_app/actions/_activity_list.html:20
+msgid "No recent activity"
+msgstr "Нет недавних действий"
+
+#: templates/indigo_app/actions/_in_place.html:4
+msgid "in"
+msgstr "в"
+
+#: templates/indigo_app/maintenance.html:6
+msgid "Take a break"
+msgstr "Небольшой перерыв"
+
+#: templates/indigo_app/maintenance.html:8
+#, python-format
+msgid "%(org)s is undergoing maintenance. We'll be back soon."
+msgstr "%(org)s временно недоступна: ведутся технические работы. Скоро вернёмся."
+
+#: templates/indigo_app/place/_bulk_approve_form.html:7
+#, python-format
+msgid "Approve %(works_length)s work in progress"
+msgid_plural "Approve %(works_length)s works in progress"
+msgstr[0] "Утвердить %(works_length)s акт в работе"
+msgstr[1] "Утвердить %(works_length)s акта в работе"
+msgstr[2] "Утвердить %(works_length)s актов в работе"
+
+#: templates/indigo_app/place/_bulk_approve_form.html:45
+msgid "These works cannot be approved in bulk:"
+msgstr "Эти акты нельзя утвердить массово:"
+
+#: templates/indigo_app/place/_bulk_approve_form.html:62
+msgid "Conversion and Import tasks will be created – Import tasks will be blocked"
+msgstr "Будут созданы задачи преобразования и импорта; задачи импорта будут заблокированы"
+
+#: templates/indigo_app/place/_bulk_approve_form.html:75
+msgid "Import date missing – add a publication date, a commencement date, or a consolidation date"
+msgstr "Не указана дата импорта: добавьте дату публикации, вступления в силу или сводной редакции"
+
+#: templates/indigo_app/place/_bulk_approve_form.html:81
+msgid "Task description: Conversion tasks"
+msgstr "Описание задач преобразования"
+
+#: templates/indigo_app/place/_bulk_approve_form.html:97
+msgid "Task description: Import tasks"
+msgstr "Описание задач импорта"
+
+#: templates/indigo_app/place/_bulk_approve_form.html:114
+msgid "Gazette tasks will be created"
+msgstr "Будут созданы задачи по официальным вестникам"
+
+#: templates/indigo_app/place/_bulk_approve_form.html:126
+msgid "Task description"
+msgstr "Описание задачи"
+
+#: templates/indigo_app/place/_bulk_approve_form.html:143
+msgid "Amendment tasks will be created"
+msgstr "Будут созданы задачи по внесению изменений"
+
+#: templates/indigo_app/place/_bulk_approve_form.html:158
+#, python-format
+msgid "Create task: %(amended_title)s (%(amended_numbered_title)s) amended by %(amending_title)s (%(amending_numbered_title)s) – %(date)s"
+msgstr "Создать задачу: %(amended_title)s (%(amended_numbered_title)s) изменён актом %(amending_title)s (%(amending_numbered_title)s) — %(date)s"
+
+#: templates/indigo_app/place/_bulk_approve_form.html:163
+#, python-format
+msgid "Apply the amendments made by %(title)s (%(numbered_title)s) on the given date. The amendment has already been linked, so start at Step 3 of https://docs.laws.africa/managing-works/amending-works."
+msgstr "Примените изменения, внесённые актом %(title)s (%(numbered_title)s), на указанную дату. Связь с изменяющим актом уже установлена. Начните с шага 3: https://docs.laws.africa/managing-works/amending-works."
+
+#: templates/indigo_app/place/_bulk_approve_form.html:174
+msgid "Potential duplicates"
+msgstr "Возможные дубликаты"
+
+#: templates/indigo_app/place/_bulk_approve_form.html:213
+msgid "Approving..."
+msgstr "Утверждение…"
+
+#: templates/indigo_app/place/_bulk_link_refs_form.html:7
+#, python-format
+msgid "Link references for %(works_length)s works"
+msgstr "Связать ссылки для актов: %(works_length)s"
+
+#: templates/indigo_app/place/_bulk_link_refs_form.html:23
+msgid "References will be linked for all documents."
+msgstr "Ссылки будут связаны во всех документах."
+
+#: templates/indigo_app/place/_bulk_link_refs_form.html:27
+msgid "Remove existing references first"
+msgstr "Сначала удалить существующие ссылки"
+
+#: templates/indigo_app/place/_bulk_link_refs_form.html:47
+msgid "Linking references..."
+msgstr "Создание ссылок…"
+
+#: templates/indigo_app/place/_bulk_link_refs_form.html:48
+msgid "Link references"
+msgstr "Связать ссылки"
+
+#: templates/indigo_app/place/_bulk_unapprove_form.html:7
+#, python-format
+msgid "Unapprove %(works_length)s works"
+msgstr "Отменить утверждение актов: %(works_length)s"
+
+#: templates/indigo_app/place/_bulk_unapprove_form.html:23
+msgid "Any documents will be unpublished."
+msgstr "Все документы будут сняты с публикации."
+
+#: templates/indigo_app/place/_bulk_unapprove_form.html:41
+msgid "Unapproving..."
+msgstr "Отмена утверждения…"
+
+#: templates/indigo_app/place/_bulk_update_form.html:7
+#, python-format
+msgid "Update %(works_length)s works"
+msgstr "Обновить акты: %(works_length)s"
+
+#: templates/indigo_app/place/_bulk_update_form.html:24
+msgid "Add taxonomy topics"
+msgstr "Добавить темы классификатора"
+
+#: templates/indigo_app/place/_bulk_update_form.html:33
+msgid "Remove taxonomy topics"
+msgstr "Удалить темы классификатора"
+
+#: templates/indigo_app/place/_bulk_update_form.html:57
+msgid "Updating..."
+msgstr "Обновление…"
+
+#: templates/indigo_app/place/_bulk_update_form.html:58
+msgid "Save changes"
+msgstr "Сохранить изменения"
+
+#: templates/indigo_app/place/_overridden.html:3
+msgid "Overridden"
+msgstr "Переопределено"
+
+#: templates/indigo_app/place/_work.html:38
+msgid "Created"
+msgstr "Создано"
+
+#: templates/indigo_app/place/_work_chooser_list.html:5
+#, python-format
+msgid "%(count)s total"
+msgstr "Всего: %(count)s"
+
+#: templates/indigo_app/place/_work_detail_overview.html:23
+#, python-format
+msgid "starting on page %(start_page)s"
+msgstr "начиная со страницы %(start_page)s"
+
+#: templates/indigo_app/place/_work_detail_overview.html:59
+msgid "Topics"
+msgstr "Темы"
+
+#: templates/indigo_app/place/_works_actions.html:22
+#, python-format
+msgid "Update %(works_length)s selected..."
+msgstr "Обновить выбранные: %(works_length)s…"
+
+#: templates/indigo_app/place/_works_actions.html:47
+#, python-format
+msgid "Approve %(works_length)s selected..."
+msgstr "Утвердить выбранные: %(works_length)s…"
+
+#: templates/indigo_app/place/_works_actions.html:73
+#, python-format
+msgid "Unapprove %(works_length)s selected..."
+msgstr "Отменить утверждение выбранных: %(works_length)s…"
+
+#: templates/indigo_app/place/_works_actions.html:98
+#, python-format
+msgid "Link references for %(works_length)s selected..."
+msgstr "Связать ссылки для выбранных: %(works_length)s…"
+
+#: templates/indigo_app/place/_works_actions.html:114
+#, python-format
+msgid "You do not have country permissions to update %(n_disallowed)s of the selected works."
+msgstr "Недостаточно прав для стран, к которым относятся выбранные акты: %(n_disallowed)s."
+
+#: templates/indigo_app/place/_works_list.html:15
+#, python-format
+msgid "%(count)s work (of %(total_works)s total)"
+msgid_plural "%(count)s works (of %(total_works)s total)"
+msgstr[0] "%(count)s акт (всего: %(total_works)s)"
+msgstr[1] "%(count)s акта (всего: %(total_works)s)"
+msgstr[2] "%(count)s актов (всего: %(total_works)s)"
+
+#: templates/indigo_app/place/_works_list.html:27
+msgid "Download to Excel"
+msgstr "Скачать в Excel"
+
+#: templates/indigo_app/place/_works_list.html:45
+#, python-format
+msgid "Select all %(works_length)s matching works"
+msgstr "Выбрать все подходящие акты: %(works_length)s"
+
+#: templates/indigo_app/place/works.html:20
+msgid "Add new work"
+msgstr "Добавить новый акт"
+
+#: templates/indigo_app/place/works.html:24
+msgid "Batch add new works"
+msgstr "Массовое добавление актов"
+
+#: templates/indigo_app/place/works.html:25
+msgid "Batch update works"
+msgstr "Массовое обновление актов"
+
+#: templates/indigo_app/tasks/_user_tasks.html:9
+msgid "Your current tasks"
+msgstr "Ваши текущие задачи"
+
+#: templates/indigo_app/tasks/_user_tasks.html:11
+#: templates/place/detail.html:103
+msgid "Current tasks"
+msgstr "Текущие задачи"
+
+#: templates/indigo_app/tasks/_user_tasks.html:21
+msgid "You don't have any assigned tasks right now."
+msgstr "Сейчас вам не назначены задачи."
+
+#: templates/indigo_app/tasks/_user_tasks.html:23
+#, python-format
+msgid "%(username)s doesn't have any assigned tasks right now."
+msgstr "Пользователю %(username)s сейчас не назначены задачи."
+
+#: templates/indigo_app/tasks/_user_tasks.html:37
+msgid "Tasks waiting for approval"
+msgstr "Задачи, ожидающие одобрения"
+
+#: templates/indigo_app/tasks/_user_tasks.html:45
+msgid "You have no tasks waiting for approval."
+msgstr "У вас нет задач, ожидающих одобрения."
+
+#: templates/indigo_app/tasks/_user_tasks.html:48
+#, python-format
+msgid "%(username)s has no tasks waiting for approval."
+msgstr "У пользователя %(username)s нет задач, ожидающих одобрения."
+
+#: templates/indigo_app/tasks/_user_tasks.html:63
+msgid "Your recently approved tasks"
+msgstr "Ваши недавно одобренные задачи"
+
+#: templates/indigo_app/tasks/_user_tasks.html:65
+msgid "Recently approved tasks"
+msgstr "Недавно одобренные задачи"
+
+#: templates/indigo_app/tasks/_user_tasks.html:74
+msgid "You have no tasks that have been approved."
+msgstr "У вас нет одобренных задач."
+
+#: templates/indigo_app/tasks/_user_tasks.html:77
+#, python-format
+msgid "%(username)s has no tasks that have been approved."
+msgstr "У пользователя %(username)s нет одобренных задач."
+
+#: templates/indigo_app/tasks/my_tasks.html:4
+#: templates/indigo_app/tasks/tabbed_layout.html:10
+msgid "My tasks"
+msgstr "Мои задачи"
+
+#: templates/indigo_app/terms.html:12
+msgid "Please fill me in by creating a file called <code>templates/indigo_app/terms.html</code>."
+msgstr "Заполните эту страницу, создав файл <code>templates/indigo_app/terms.html</code>."
+
+#: templates/indigo_app/user_account/_sidebar.html:6
+msgid "Profile"
+msgstr "Профиль"
+
+#: templates/indigo_app/user_account/_sidebar.html:17
+#: templates/socialaccount/connections.html:4
+#: templates/socialaccount/connections.html:11
+msgid "Social accounts"
+msgstr "Социальные учётные записи"
+
+#: templates/indigo_app/user_account/_sidebar.html:21
+#: templates/indigo_app/user_account/api.html:4
+#: templates/indigo_app/user_account/api.html:14
+msgid "API access"
+msgstr "Доступ к API"
+
+#: templates/indigo_app/user_account/api.html:17
+msgid "Use the API token below to authenticate your calls to the Indigo API. <strong>Keep it secret!</strong>"
+msgstr "Используйте токен ниже для авторизации запросов к Indigo API. <strong>Храните его в секрете!</strong>"
+
+#: templates/indigo_app/user_account/api.html:26
+msgid "Generate a new API token if your current token has been leaked. <strong>Your old token will stop working.</strong>"
+msgstr "Если текущий токен раскрыт, создайте новый. <strong>Старый токен перестанет работать.</strong>"
+
+#: templates/indigo_app/user_account/api.html:32
+msgid "Generate new API token"
+msgstr "Создать новый токен API"
+
+#: templates/indigo_app/user_account/edit.html:4
+msgid "Edit Profile"
+msgstr "Редактировать профиль"
+
+#: templates/main.html:14
+msgid "Mainentance mode. Only staff can use the site."
+msgstr "Режим обслуживания. Сайт доступен только сотрудникам."
+
+#: templates/main.html:28
+msgid "Toggle navigation"
+msgstr "Показать или скрыть навигацию"
+
+#: templates/main.html:47 templates/main.html:134
+msgid "Documentation"
+msgstr "Документация"
+
+#: templates/main.html:48 templates/main.html:135
+msgid "Feedback"
+msgstr "Обратная связь"
+
+#: templates/main.html:51 templates/main.html:136
+msgid "Indigo on GitHub"
+msgstr "Indigo на GitHub"
+
+#: templates/main.html:54 templates/main.html:143
+msgid "Terms of Use &amp; Privacy Policy"
+msgstr "Условия использования и политика конфиденциальности"
+
+#: templates/main.html:71
+msgid "Account"
+msgstr "Учётная запись"
+
+#: templates/main.html:75
+msgid "Site settings"
+msgstr "Настройки сайта"
+
+#: templates/main.html:79 templates/main.html:123
+msgid "Log out"
+msgstr "Выйти"
+
+#: templates/main.html:122
+msgid "Your account"
+msgstr "Ваша учётная запись"
+
+#: templates/place/_place_cards.html:36
+msgid "As at date"
+msgstr "Дата актуальности"
+
+#: templates/place/_place_top_contributors.html:8
+#, python-format
+msgid "%(counter)s task"
+msgid_plural "%(counter)s tasks"
+msgstr[0] "%(counter)s задача"
+msgstr[1] "%(counter)s задачи"
+msgstr[2] "%(counter)s задач"
+
+#: templates/place/activity.html:4 templates/place/activity.html:9
+#: templates/place/tabbed_layout.html:50
+msgid "Activity"
+msgstr "Активность"
+
+#: templates/place/detail.html:17
+msgid "Works up to date as at"
+msgstr "Акты актуальны по состоянию на"
+
+#: templates/place/detail.html:54
+msgid "Principal works"
+msgstr "Основные акты"
+
+#: templates/place/detail.html:89
+msgid "Contributor leaderboard"
+msgstr "Рейтинг участников"
+
+#: templates/place/detail.html:157
+msgid "Recently updated works"
+msgstr "Недавно обновлённые акты"
+
+#: templates/place/detail.html:178 templates/place/detail.html:214
+msgid "by you"
+msgstr "вами"
+
+#: templates/place/detail.html:193
+msgid "Recently added works"
+msgstr "Недавно добавленные акты"
+
+#: templates/place/detail.html:200
+msgid "Added"
+msgstr "Добавлено"
+
+#: templates/place/detail.html:207
+msgid "repealed"
+msgstr "утратил силу"
+
+#: templates/place/explorer.html:8 templates/place/insights_layout.html:8
+msgid "Explorer"
+msgstr "Исследователь"
+
+#: templates/place/explorer.html:16
+msgid "Go"
+msgstr "Выполнить"
+
+#: templates/place/explorer.html:20
+msgid "Use <code>a:</code> as the Akoma Ntoso namespace prefix, and <code>re:</code> for <a href=\"https://lxml.de/xpathxslt.html#regular-expressions-in-xpath\" target=\"_blank\" rel=\"noreferrer noopener\">regular expressions</a>. Also see the <a href=\"https://devhints.io/xpath\" target=\"_blank\" rel=\"noreferrer noopener\">XPath cheatsheet</a>."
+msgstr "Используйте <code>a:</code> как префикс пространства имён Akoma Ntoso и <code>re:</code> для <a href=\"https://lxml.de/xpathxslt.html#regular-expressions-in-xpath\" target=\"_blank\" rel=\"noreferrer noopener\">регулярных выражений</a>. См. также <a href=\"https://devhints.io/xpath\" target=\"_blank\" rel=\"noreferrer noopener\">шпаргалку по XPath</a>."
+
+#: templates/place/explorer.html:55
+msgid "Examples"
+msgstr "Примеры"
+
+#: templates/place/explorer.html:67
+#, python-format
+msgid "%(n_matches)s matches in %(n_documents)s documents"
+msgstr "Совпадений: %(n_matches)s; документов: %(n_documents)s"
+
+#: templates/place/list.html:4
+msgid "Places"
+msgstr "Юрисдикции"
+
+#: templates/place/localities.html:4 templates/place/tabbed_layout.html:54
+msgid "Localities"
+msgstr "Территории"
+
+#: templates/place/settings.html:17
+msgid "URL of the Google Sheets spreadsheet with work metadata."
+msgstr "URL Google Таблицы со сведениями об актах."
+
+#: templates/place/settings.html:31
+msgid "Date up to which all works have been consolidated."
+msgstr "Дата, по которую подготовлены сводные редакции всех актов."
+
+#: templates/place/settings.html:45
+#, python-format
+msgid "URL of the Style Guide documentation for %(place_name)s."
+msgstr "URL руководства по оформлению для юрисдикции %(place_name)s."
+
+#: templates/place/settings.html:58
+msgid "The text to display on a document's coverpage when no Gazette (or publication document) is associated with the work."
+msgstr "Текст на титульном листе документа при отсутствии связанного с актом официального вестника или другой исходной публикации."
+
+#: templates/place/settings.html:71
+msgid "Shown on the HTML and PDF cover page of every document in this place."
+msgstr "Отображается на титульном листе HTML и PDF каждого документа этой юрисдикции."
+
+#: templates/place/settings.html:84
+msgid "The text to display on a document's coverpage when it's part of a consolidation."
+msgstr "Текст на титульном листе документа, входящего в сводную редакцию."
+
+#: templates/place/settings.html:100
+msgid "Is a consolidation being worked on in this place?<br> If checked, a Consolidation point in time will be created on bulk import for all principal works that are older than the given consolidation date — which is either the consolidation_date given per work in the spreadsheet or the as-at date recorded here.<br> For example, if the consolidation date is in 2000 and an Act is from 2001, a consolidation point in time will NOT be created for that Act on bulk import."
+msgstr "Ведётся ли подготовка сводной редакции в этой юрисдикции?<br> Если отмечено, при массовом импорте для всех основных актов старше даты сводной редакции будет создана соответствующая редакция. Используется consolidation_date, указанная для акта в таблице, или записанная здесь дата актуальности.<br> Например, если дата сводной редакции приходится на 2000 год, а закон принят в 2001 году, при массовом импорте сводная редакция для него создана НЕ будет."
+
+#: templates/place/settings.html:116
+msgid "Are Chapters used for Acts in this place?<br> If checked, the 'cap' column will be recorded on bulk import."
+msgstr "Используются ли обозначения глав для законов этой юрисдикции?<br> Если отмечено, при массовом импорте будет сохранён столбец cap."
+
+#: templates/place/settings.html:130
+msgid "Is the publication date optional in this place?"
+msgstr "Необязательна ли дата публикации в этой юрисдикции?"
+
+#: templates/place/settings.html:144
+#, python-format
+msgid "Download full legislation index for %(place)s"
+msgstr "Скачать полный реестр законодательства: %(place)s"
+
+#: templates/place/settings_layout.html:15
+msgid "Permissions"
+msgstr "Права доступа"
+
+#: templates/place/tabbed_layout.html:19
+msgid "Change locality"
+msgstr "Изменить территорию"
+
+#: templates/place/tabbed_layout.html:19
+msgid "Choose locality"
+msgstr "Выбрать территорию"
+
+#: templates/place/users.html:4
+msgid "Users"
+msgstr "Пользователи"
+
+#: templates/place/users.html:10
+msgid "Allowed Users"
+msgstr "Разрешённые пользователи"
+
+#: templates/socialaccount/authentication_error.html:5
+#: templates/socialaccount/authentication_error.html:8
+msgid "Social Network Login Failure"
+msgstr "Ошибка входа через социальную сеть"
+
+#: templates/socialaccount/authentication_error.html:10
+msgid "An error occurred while attempting to login via your social network account."
+msgstr "При входе через учётную запись социальной сети произошла ошибка."
+
+#: templates/socialaccount/authentication_error.html:12
+msgid "Details"
+msgstr "Подробности"
+
+#: templates/socialaccount/connections.html:14
+msgid "You can sign in to your account using any of these third party accounts:"
+msgstr "Можно войти с помощью любой из этих внешних учётных записей:"
+
+#: templates/socialaccount/connections.html:36
+msgid "Really remove this social account?"
+msgstr "Удалить эту социальную учётную запись?"
+
+#: templates/socialaccount/connections.html:36
+msgid "Disconnect"
+msgstr "Отключить"
+
+#: templates/socialaccount/connections.html:46
+msgid "You currently have no social network accounts connected to this account."
+msgstr "К этой учётной записи пока не подключены социальные учётные записи."
+
+#: templates/socialaccount/connections.html:51
+msgid "Connect a social account"
+msgstr "Подключить социальную учётную запись"
+
+#: templates/socialaccount/connections.html:53
+msgid "Connecting to a social account allows you to use it to login to Indigo."
+msgstr "Подключённую социальную учётную запись можно использовать для входа в Indigo."
+
+#: templates/socialaccount/connections.html:62
+msgid "Connect to"
+msgstr "Подключить"
+
+#: templates/templated_email/_footer.html:6
+#, python-format
+msgid "The %(INDIGO_ORGANISATION)s Team"
+msgstr "Команда %(INDIGO_ORGANISATION)s"
+
+#: templates/templated_email/badge_awarded.email:2
+msgid "Achievement unlocked"
+msgstr "Новое достижение"
+
+#: templates/templated_email/badge_awarded.email:7
+msgid "Achievement unlocked!"
+msgstr "Новое достижение!"
+
+#: templates/templated_email/badge_awarded.email:10
+#, python-format
+msgid "Congratulations %(name)s, you've unlocked the <b>%(badge)s</b> badge:"
+msgstr "Поздравляем, %(name)s! Вам присвоен значок <b>%(badge)s</b>:"
+
+#: templates/templated_email/badge_awarded.email:14
+msgid "Nice work!"
+msgstr "Отличная работа!"
+
+#: templates/templated_email/task_assigned.email:11
+#, python-format
+msgid "%(name)s asked you to review the task"
+msgstr "%(name)s просит вас проверить задачу"
+
+#: templates/templated_email/task_assigned.email:13
+#, python-format
+msgid "%(name)s assigned you the task"
+msgstr "%(name)s назначил(а) вам задачу"
+
+#: templates/templated_email/task_changes_requested.email:10
+#, python-format
+msgid "%(name)s requested changes on task"
+msgstr "%(name)s запросил(а) изменения по задаче"
+
+#: templates/templated_email/task_closed_submitter.email:8
+#, python-format
+msgid "%(name)s approved the task"
+msgstr "%(name)s одобрил(а) задачу"
+
+#: templates/templated_email/task_closed_submitter.email:22
+#, python-format
+msgid "Nice work, %(name)s!"
+msgstr "Отличная работа, %(name)s!"
+
+#: templates/templated_email/task_new_comment.email:8
+#, python-format
+msgid "%(name)s commented on"
+msgstr "%(name)s добавил(а) комментарий к"
+
+#: templates/templated_email/task_resubmitted.email:10
+#, python-format
+msgid "%(name)s resubmitted a task which you previously reviewed"
+msgstr "%(name)s повторно передал(а) на проверку задачу, которую вы уже проверяли"
+
+#: views/documents.py:141
+#, python-format
+msgid "No provision with this id found: '%(eid)s'"
+msgstr "Положение с идентификатором «%(eid)s» не найдено"
+
+#: views/places.py:58
+msgid "Publication"
+msgstr "Публикация"
+
+#: views/places.py:83
+msgid "As-at date"
+msgstr "Дата актуальности"
+
+#: views/places.py:87
+msgid "Consolidation date"
+msgstr "Дата сводной редакции"
+
+#: views/places.py:91
+msgid "Consolidation note"
+msgstr "Примечание к сводной редакции"
+
+#: views/places.py:95
+msgid "Disclaimer"
+msgstr "Оговорка"
+
+#: views/places.py:259
+msgid "Assigned"
+msgstr "Назначена"
+
+#: views/places.py:265
+msgid "Pending review"
+msgstr "На проверке"
+
+#: views/places.py:333
+msgid "List introductions containing remarks"
+msgstr "Вводные части списков с примечаниями"
+
+#: views/places.py:334
+msgid "Adjacent block lists"
+msgstr "Смежные блочные списки"
+
+#: views/places.py:398
+#, python-format
+msgid "Expression must produce elements, but found %(classname)s instead."
+msgstr "Выражение должно возвращать элементы, но получено %(classname)s."
+
+#: views/places.py:447
+msgid "Settings updated."
+msgstr "Настройки обновлены."
+
+#: views/places.py:473
+msgid "Users updated."
+msgstr "Пользователи обновлены."
+
+#: views/places.py:486
+#, python-format
+msgid "Full index for %(place)s.xlsx"
+msgstr "Полный реестр %(place)s.xlsx"
+
+#: views/places.py:541
+#, python-format
+msgid "legislation %(place)s.xlsx"
+msgstr "Законодательство %(place)s.xlsx"
+
+#: views/places.py:689
+#, python-format
+msgid "Updated %(works_count)s works."
+msgstr "Обновлено актов: %(works_count)s."
+
+#: views/places.py:715
+#, python-format
+msgid "Approved %(works_count)s works."
+msgstr "Утверждено актов: %(works_count)s."
+
+#: views/places.py:717
+#, python-format
+msgid "Created %(import_tasks_count)s Import tasks."
+msgstr "Создано задач импорта: %(import_tasks_count)s."
+
+#: views/places.py:719
+#, python-format
+msgid "Created %(gazette_tasks_count)s Gazette tasks."
+msgstr "Создано задач по официальным вестникам: %(gazette_tasks_count)s."
+
+#: views/places.py:721
+#, python-format
+msgid "Created %(amendment_tasks_count)s Amendment tasks."
+msgstr "Создано задач по внесению изменений: %(amendment_tasks_count)s."
+
+#: views/places.py:738
+#, python-format
+msgid "Unapproved %(works_count)s works."
+msgstr "Отменено утверждение актов: %(works_count)s."
+
+#: views/places.py:778
+#, python-format
+msgid "Linked references for %(n_docs)s documents, with %(n_changed)s documents changed."
+msgstr "Связаны ссылки для документов: %(n_docs)s; изменено документов: %(n_changed)s."
+
+#: views/tasks.py:35
+msgid "created"
+msgstr "создано"
+
+#: views/tasks.py:36
+msgid "unassigned"
+msgstr "снято назначение"
+
+#: views/tasks.py:36
+msgid "picked up"
+msgstr "взято в работу"
+
+#: views/tasks.py:36
+msgid "submitted"
+msgstr "передано"
+
+#: views/tasks.py:37
+msgid "requested changes to"
+msgstr "запрошены изменения для"
+
+#: views/tasks.py:37
+msgid "unapproved"
+msgstr "отменено утверждение"
+
+#: views/tasks.py:38
+msgid "unpublished"
+msgstr "снято с публикации"
+
+#: views/tasks.py:38
+msgid "deleted"
+msgstr "удалено"
+
+#: views/tasks.py:39
+msgid "partially unblocked"
+msgstr "частично разблокировано"
+
+#: views/tasks.py:39
+msgid "resolved a task previously blocking"
+msgstr "решена задача, ранее блокировавшая"
+
+#: views/tasks.py:437
+msgid "submitted for review"
+msgstr "передана на проверку"
+
+#: views/tasks.py:438
+msgid "returned with changes requested"
+msgstr "возвращена на доработку"
+
+#: views/tasks.py:439
+msgid "cancelled"
+msgstr "отменена"
+
+#: views/tasks.py:440
+msgid "reopened"
+msgstr "открыта заново"
+
+#: views/tasks.py:441
+msgid "approved"
+msgstr "одобрена"
+
+#: views/tasks.py:442
+msgid "finished"
+msgstr "завершена"
+
+#: views/tasks.py:443
+msgid "blocked"
+msgstr "заблокирована"
+
+#: views/tasks.py:444
+msgid "unblocked"
+msgstr "разблокирована"
+
+#: views/tasks.py:446
+#, python-format
+msgid "Task '%(title)s' has been %(verb)s"
+msgstr "Задача «%(title)s»: %(verb)s"
+
+#: views/tasks.py:483
+#, python-format
+msgid "Task '%(title)s' has been unassigned"
+msgstr "Снято назначение задачи «%(title)s»"
+
+#: views/tasks.py:490
+#, python-format
+msgid "You have picked up the task '%(title)s'"
+msgstr "Вы взяли задачу «%(title)s»"
+
+#: views/tasks.py:492
+#, python-format
+msgid "Task '%(title)s' has been assigned"
+msgstr "Задача «%(title)s» назначена"
+
+#: views/tasks.py:527
+#, python-format
+msgid "Task '%(title)s' has been updated"
+msgstr "Задача «%(title)s» обновлена"
+
+#: views/tasks.py:532
+#, python-format
+msgid "Task '%(title)s' has been blocked"
+msgstr "Задача «%(title)s» заблокирована"
+
+#: views/tasks.py:538
+#, python-format
+msgid "Task '%(title)s' has been unblocked"
+msgstr "Задача «%(title)s» разблокирована"
+
+#: views/tasks.py:577
+#, python-format
+msgid "Unassigned %(count)d task"
+msgid_plural "Unassigned %(count)d tasks"
+msgstr[0] "Снято назначение %(count)d задачи"
+msgstr[1] "Снято назначение %(count)d задач"
+msgstr[2] "Снято назначение %(count)d задач"
+
+#: views/tasks.py:581
+#, python-format
+msgid "Assigned %(count)d task to %(user)s"
+msgid_plural "Assigned %(count)d tasks to %(user)s"
+msgstr[0] "Пользователю %(user)s назначена %(count)d задача"
+msgstr[1] "Пользователю %(user)s назначены %(count)d задачи"
+msgstr[2] "Пользователю %(user)s назначено %(count)d задач"
+
+#: views/tasks.py:587
+msgid "Computer says no."
+msgstr "Не удалось выполнить операцию."
+
+#: views/tasks.py:609
+#, python-format
+msgid "Blocked %(count)d task"
+msgid_plural "Blocked %(count)d tasks"
+msgstr[0] "Заблокирована %(count)d задача"
+msgstr[1] "Заблокированы %(count)d задачи"
+msgstr[2] "Заблокировано %(count)d задач"
+
+#: views/tasks.py:611
+#, python-format
+msgid "Unblocked %(count)d task"
+msgid_plural "Unblocked %(count)d tasks"
+msgstr[0] "Разблокирована %(count)d задача"
+msgstr[1] "Разблокированы %(count)d задачи"
+msgstr[2] "Разблокировано %(count)d задач"
+
+#: views/tasks.py:615
+#, python-format
+msgid "Could not update %(count)d task"
+msgid_plural "Could not update %(count)d tasks"
+msgstr[0] "Не удалось обновить %(count)d задачу"
+msgstr[1] "Не удалось обновить %(count)d задачи"
+msgstr[2] "Не удалось обновить %(count)d задач"
+
+#: views/works.py:221
+msgid "Work updated."
+msgstr "Акт обновлён."
+
+#: views/works.py:325
+#, python-format
+msgid "Deleted %(title)s · %(frbr_uri)s"
+msgstr "Удалён %(title)s · %(frbr_uri)s"
+
+#: views/works.py:328
+msgid "This work cannot be deleted while linked documents and related works exist."
+msgstr "Акт нельзя удалить, пока существуют связанные документы и акты."
+
+#: views/works.py:863 views/works.py:865
+#, python-format
+msgid "Restored version %(version_id)s"
+msgstr "Восстановлена версия %(version_id)s"
+
+#: views/works.py:927
+msgid "Unable to get spreadsheet ID from URL"
+msgstr "Не удалось определить идентификатор таблицы по URL"
+
+#: views/works.py:934
+#, python-format
+msgid "Unable to fetch spreadsheet information. Is your spreadsheet shared with %(email)s?"
+msgstr "Не удалось получить сведения о таблице. Предоставлен ли доступ для %(email)s?"
+
+#: views/works.py:1032
+#, python-format
+msgid "Error during import: %(error)s"
+msgstr "Ошибка при импорте: %(error)s"
+
+#: views/works.py:1145
+msgid "Match on title"
+msgstr "Сопоставить по названию"
+
+#: views/works.py:1146
+msgid "Match on year and number"
+msgstr "Сопоставить по году и номеру"

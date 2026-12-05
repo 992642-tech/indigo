@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-06-17 11:26+0200\n"
+"POT-Creation-Date: 2026-12-05 23:32+0300\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -26,43 +26,69 @@ msgstr ""
 msgid "Set run time to now"
 msgstr ""
 
-#: exporters.py:302 exporters.py:304 models/works.py:439
+#: exceptions.py:28
+#, python-format
+msgid "This document was changed by %(user)s after you opened it. Your changes have not been saved."
+msgstr ""
+
+#: exceptions.py:33
+msgid "This document was changed after you opened it. Your changes have not been saved."
+msgstr ""
+
+#: exceptions.py:55
+#, python-format
+msgid "Saving is currently reserved by %(user)s. You can continue editing."
+msgstr ""
+
+#: exceptions.py:73
+msgid "Your saving access has expired or was replaced. Your changes have not been saved."
+msgstr ""
+
+#: exporters.py:149
+msgid "Blank field"
+msgstr ""
+
+#: exporters.py:312 exporters.py:314 models/works.py:440
 msgid "Not commenced"
 msgstr ""
 
-#: exporters.py:315
+#: exporters.py:326
 #, python-format
 msgid "%(friendly_type)s <b>%(repealed_verb)s</b> on %(date)s by <ref href=\"%(url)s\">%(title)s</ref>."
 msgstr ""
 
-#: exporters.py:319
+#: exporters.py:333
 #, python-format
 msgid "%(friendly_type)s <b>%(repealed_verb)s</b> on %(date)s."
 msgstr ""
 
-#: exporters.py:328
+#: exporters.py:346
 #, python-format
 msgid "This %(friendly_type)s has <b>not yet come into force</b>."
 msgstr ""
 
-#: exporters.py:333
+#: exporters.py:353
 #, python-format
 msgid "This %(friendly_type)s has not yet come into force in full. See the commencements table for more information."
 msgstr ""
 
-#: exporters.py:337
+#: exporters.py:357
 #, python-format
 msgid "This %(friendly_type)s will come into force on %(date)s."
 msgstr ""
 
-#: exporters.py:342
+#: exporters.py:363
 #, python-format
 msgid "This is not the latest available version of this %(friendly_type)s. <ref href=\"%(url)s\">View it online</ref>."
 msgstr ""
 
-#: exporters.py:347
+#: exporters.py:374
 #, python-format
 msgid "There are <b>outstanding amendments</b> that have not yet been applied:<br/>%(numbered_titles)s."
+msgstr ""
+
+#: migrations/0063_placesettings_document_notice.py:15 models/places.py:261
+msgid "Notice shown on every document in this place"
 msgstr ""
 
 #: models/amendments.py:24
@@ -81,8 +107,8 @@ msgstr ""
 msgid "Work making the amendment"
 msgstr ""
 
-#: models/amendments.py:28 models/works.py:515 models/works.py:944
-#: models/works.py:1021
+#: models/amendments.py:28 models/works.py:516 models/works.py:966
+#: models/works.py:1043
 msgid "date"
 msgstr ""
 
@@ -98,28 +124,28 @@ msgstr ""
 msgid "Replace with e.g. 'revised' as needed"
 msgstr ""
 
-#: models/amendments.py:32 models/amendments.py:134 models/documents.py:368
-#: models/documents.py:749 models/documents.py:821 models/documents.py:884
-#: models/tasks.py:184 models/tasks.py:670 models/works.py:569
-#: models/works.py:894 models/works.py:960 models/works.py:1026
+#: models/amendments.py:32 models/amendments.py:134 models/documents.py:378
+#: models/documents.py:761 models/documents.py:833 models/documents.py:896
+#: models/tasks.py:184 models/tasks.py:683 models/works.py:570
+#: models/works.py:906 models/works.py:982 models/works.py:1048
 msgid "created at"
 msgstr ""
 
-#: models/amendments.py:33 models/amendments.py:135 models/documents.py:370
-#: models/documents.py:750 models/documents.py:822 models/documents.py:885
-#: models/tasks.py:185 models/tasks.py:671 models/works.py:570
-#: models/works.py:895 models/works.py:961 models/works.py:1027
+#: models/amendments.py:33 models/amendments.py:135 models/documents.py:380
+#: models/documents.py:762 models/documents.py:834 models/documents.py:897
+#: models/tasks.py:185 models/tasks.py:684 models/works.py:571
+#: models/works.py:907 models/works.py:983 models/works.py:1049
 msgid "updated at"
 msgstr ""
 
-#: models/amendments.py:36 models/amendments.py:136 models/documents.py:373
-#: models/documents.py:816 models/works.py:574 models/works.py:964
-#: models/works.py:1030
+#: models/amendments.py:36 models/amendments.py:136 models/documents.py:383
+#: models/documents.py:828 models/works.py:575 models/works.py:986
+#: models/works.py:1052
 msgid "created by"
 msgstr ""
 
-#: models/amendments.py:38 models/documents.py:374 models/works.py:576
-#: models/works.py:966 models/works.py:1032
+#: models/amendments.py:38 models/documents.py:384 models/works.py:577
+#: models/works.py:988 models/works.py:1054
 msgid "updated by"
 msgstr ""
 
@@ -143,8 +169,8 @@ msgstr ""
 msgid "amending provision"
 msgstr ""
 
-#: models/amendments.py:114 models/documents.py:349 models/tasks.py:155
-#: models/tasks.py:645 models/works.py:506
+#: models/amendments.py:114 models/documents.py:359 models/tasks.py:155
+#: models/tasks.py:658 models/works.py:507
 msgid "title"
 msgstr ""
 
@@ -188,7 +214,7 @@ msgstr ""
 msgid "final amended text"
 msgstr ""
 
-#: models/citations.py:14 models/works.py:606
+#: models/citations.py:14 models/works.py:607
 msgid "Invalid FRBR URI"
 msgstr ""
 
@@ -200,7 +226,7 @@ msgstr ""
 msgid "Two letter country code, with optional locality code"
 msgstr ""
 
-#: models/citations.py:20 models/works.py:502
+#: models/citations.py:20 models/works.py:503
 msgid "FRBR URI"
 msgstr ""
 
@@ -220,214 +246,250 @@ msgstr ""
 msgid "Citation aliases"
 msgstr ""
 
-#: models/documents.py:305
+#: models/documents.py:315
 #, python-format
 msgid "This is the version of this document from %(start)s and includes any amendments published up to %(end)s."
 msgstr ""
 
-#: models/documents.py:307
+#: models/documents.py:317
 #, python-format
 msgid "This is the version of this document from %(start)s."
 msgstr ""
 
-#: models/documents.py:310
+#: models/documents.py:320
 #, python-format
 msgid "This is the version of this document at %(start)s and includes any amendments published up to %(end)s."
 msgstr ""
 
-#: models/documents.py:312
+#: models/documents.py:322
 #, python-format
 msgid "This is the version of this document at %(start)s."
 msgstr ""
 
-#: models/documents.py:315
+#: models/documents.py:325
 #, python-format
 msgid "This is the version of this document as it was from %(start)s to %(end)s."
 msgstr ""
 
-#: models/documents.py:318
+#: models/documents.py:328
 #, python-format
 msgid "This is the version of this document as it was at %(start)s to %(end)s."
 msgstr ""
 
-#: models/documents.py:321
+#: models/documents.py:331
 #, python-format
 msgid "This is the version of this document as it was at %(start)s."
 msgstr ""
 
-#: models/documents.py:331 models/documents.py:744 models/documents.py:815
-#: models/documents.py:880 models/tasks.py:161
+#: models/documents.py:341 models/documents.py:756 models/documents.py:827
+#: models/documents.py:892 models/documents.py:922 models/tasks.py:161
 msgid "document"
 msgstr ""
 
-#: models/documents.py:332
+#: models/documents.py:342
 msgid "documents"
 msgstr ""
 
-#: models/documents.py:337 models/tasks.py:160 models/works.py:499
-#: models/works.py:887 models/works.py:1023 models/works.py:1099
-#: models/works.py:1114
+#: models/documents.py:347 models/tasks.py:160 models/works.py:500
+#: models/works.py:888 models/works.py:1045 models/works.py:1121
+#: models/works.py:1136
 msgid "work"
 msgstr ""
 
-#: models/documents.py:345
+#: models/documents.py:355
 msgid "frbr uri"
 msgstr ""
 
-#: models/documents.py:346 models/works.py:503
+#: models/documents.py:356 models/works.py:504
 msgid "Used globally to identify this work"
 msgstr ""
 
-#: models/documents.py:353 models/places.py:25 models/places.py:32
-#: models/places.py:308 models/places.py:322
+#: models/documents.py:363 models/places.py:25 models/places.py:32
+#: models/places.py:310 models/places.py:324
 msgid "language"
 msgstr ""
 
-#: models/documents.py:354
+#: models/documents.py:364
 msgid "Language this document is in."
 msgstr ""
 
-#: models/documents.py:355
+#: models/documents.py:365
 msgid "draft"
 msgstr ""
 
-#: models/documents.py:355
+#: models/documents.py:365
 msgid "Drafts aren't available through the public API"
 msgstr ""
 
-#: models/documents.py:358
+#: models/documents.py:368
 msgid "document XML"
 msgstr ""
 
-#: models/documents.py:363
+#: models/documents.py:373
 msgid "expression date"
 msgstr ""
 
-#: models/documents.py:364
+#: models/documents.py:374
 msgid "Date of publication or latest amendment"
 msgstr ""
 
-#: models/documents.py:366
+#: models/documents.py:376
 msgid "deleted"
 msgstr ""
 
-#: models/documents.py:366
+#: models/documents.py:376
 msgid "Has this document been deleted?"
 msgstr ""
 
-#: models/documents.py:369
+#: models/documents.py:379
 msgid "Timestamp of when the expression was first created."
 msgstr ""
 
-#: models/documents.py:371
+#: models/documents.py:381
 msgid "Timestamp of when the expression was last updated."
 msgstr ""
 
-#: models/documents.py:745 models/tasks.py:665 models/works.py:889
+#: models/documents.py:757 models/tasks.py:678 models/works.py:890
 msgid "file"
 msgstr ""
 
-#: models/documents.py:746 models/tasks.py:667
+#: models/documents.py:758 models/tasks.py:680
 msgid "size"
 msgstr ""
 
-#: models/documents.py:747 models/tasks.py:668
+#: models/documents.py:759 models/tasks.py:681
 msgid "filename"
 msgstr ""
 
-#: models/documents.py:747
+#: models/documents.py:759
 msgid "Unique attachment filename"
 msgstr ""
 
-#: models/documents.py:748
+#: models/documents.py:760
 msgid "mime type"
 msgstr ""
 
-#: models/documents.py:754
+#: models/documents.py:766
 msgid "attachment"
 msgstr ""
 
-#: models/documents.py:755
+#: models/documents.py:767
 msgid "attachments"
 msgstr ""
 
-#: models/documents.py:795 models/places.py:205 models/saved_searches.py:11
-#: models/works.py:54 models/works.py:1065 models/works.py:1113
+#: models/documents.py:807 models/places.py:205 models/saved_searches.py:11
+#: models/works.py:55 models/works.py:1087 models/works.py:1135
 msgid "name"
 msgstr ""
 
-#: models/documents.py:795
+#: models/documents.py:807
 msgid "Name of this colophon"
 msgstr ""
 
-#: models/documents.py:797
+#: models/documents.py:809
 msgid "Which country does this colophon apply to?"
 msgstr ""
 
-#: models/documents.py:798 models/places.py:58 models/places.py:79
+#: models/documents.py:810 models/places.py:58 models/places.py:79
 #: models/places.py:204 models/places.py:252 models/tasks.py:158
-#: models/works.py:508
+#: models/works.py:509
 msgid "country"
 msgstr ""
 
-#: models/documents.py:799
+#: models/documents.py:811
 msgid "body"
 msgstr ""
 
-#: models/documents.py:802
+#: models/documents.py:814
 msgid "colophon"
 msgstr ""
 
-#: models/documents.py:803
+#: models/documents.py:815
 msgid "colophons"
 msgstr ""
 
-#: models/documents.py:817
+#: models/documents.py:829
 msgid "in reply to"
 msgstr ""
 
-#: models/documents.py:818
+#: models/documents.py:830
 msgid "text"
 msgstr ""
 
-#: models/documents.py:819
+#: models/documents.py:831
 msgid "anchor id"
 msgstr ""
 
-#: models/documents.py:820
+#: models/documents.py:832
 msgid "closed"
 msgstr ""
 
-#: models/documents.py:823 models/tasks.py:150
+#: models/documents.py:835 models/tasks.py:150
 msgid "task"
 msgstr ""
 
-#: models/documents.py:824
+#: models/documents.py:836
 msgid "selectors"
 msgstr ""
 
-#: models/documents.py:829
+#: models/documents.py:841
 msgid "annotation"
 msgstr ""
 
-#: models/documents.py:830
+#: models/documents.py:842
 msgid "annotations"
 msgstr ""
 
-#: models/documents.py:882
+#: models/documents.py:894 models/documents.py:925
 msgid "user"
 msgstr ""
 
-#: models/documents.py:883
+#: models/documents.py:895
 msgid "nonce"
 msgstr ""
 
-#: models/documents.py:895
+#: models/documents.py:907
 msgid "document activity"
 msgstr ""
 
-#: models/documents.py:896
+#: models/documents.py:908
 msgid "document activities"
+msgstr ""
+
+#: models/documents.py:927
+msgid "token"
+msgstr ""
+
+#: models/documents.py:929
+msgid "client id"
+msgstr ""
+
+#: models/documents.py:931
+msgid "activity nonce"
+msgstr ""
+
+#: models/documents.py:933
+msgid "document updated at"
+msgstr ""
+
+#: models/documents.py:934
+msgid "acquired at"
+msgstr ""
+
+#: models/documents.py:935
+msgid "renewed at"
+msgstr ""
+
+#: models/documents.py:936
+msgid "expires at"
+msgstr ""
+
+#: models/documents.py:944
+msgid "document edit lease"
+msgstr ""
+
+#: models/documents.py:945
+msgid "document edit leases"
 msgstr ""
 
 #: models/places.py:33
@@ -463,7 +525,7 @@ msgid "code"
 msgstr ""
 
 #: models/places.py:212 models/places.py:254 models/tasks.py:159
-#: models/works.py:510
+#: models/works.py:511
 msgid "locality"
 msgstr ""
 
@@ -487,67 +549,71 @@ msgstr ""
 msgid "consolidation note"
 msgstr ""
 
-#: models/places.py:261
-msgid "'No publication document' text"
-msgstr ""
-
-#: models/places.py:262
-msgid "Note: The original publication document is not available and this content could not be verified."
+#: models/places.py:260
+msgid "document notice"
 msgstr ""
 
 #: models/places.py:263
-msgid "publication date is optional"
+msgid "'No publication document' text"
 msgstr ""
 
 #: models/places.py:264
-msgid "Are publication dates optional in this place?"
+msgid "Note: The original publication document is not available and this content could not be verified."
 msgstr ""
 
 #: models/places.py:265
-msgid "a consolidation is being imported"
+msgid "publication date is optional"
 msgstr ""
 
 #: models/places.py:266
-msgid "Is a consolidation being worked on in this place?"
+msgid "Are publication dates optional in this place?"
 msgstr ""
 
 #: models/places.py:267
-msgid "chapters are used"
+msgid "a consolidation is being imported"
 msgstr ""
 
 #: models/places.py:268
+msgid "Is a consolidation being worked on in this place?"
+msgstr ""
+
+#: models/places.py:269
+msgid "chapters are used"
+msgstr ""
+
+#: models/places.py:270
 msgid "Are Chapters used for Acts in this place?"
 msgstr ""
 
-#: models/places.py:271
+#: models/places.py:273
 msgid "place settings"
 msgstr ""
 
-#: models/places.py:272
+#: models/places.py:274
 msgid "places' settings"
 msgstr ""
 
-#: models/places.py:309
+#: models/places.py:311
 msgid "terms"
 msgstr ""
 
-#: models/places.py:312 models/places.py:313
+#: models/places.py:314 models/places.py:315
 msgid "accented terms"
 msgstr ""
 
-#: models/places.py:320
+#: models/places.py:322
 msgid "annotation title"
 msgstr ""
 
-#: models/places.py:320
+#: models/places.py:322
 msgid "to be shown in the document's drop-down menu"
 msgstr ""
 
-#: models/places.py:321
+#: models/places.py:323
 msgid "annotation content"
 msgstr ""
 
-#: models/places.py:321
+#: models/places.py:323
 msgid "will always be wrapped in []s — don't include them again"
 msgstr ""
 
@@ -735,8 +801,8 @@ msgstr ""
 msgid "tasks"
 msgstr ""
 
-#: models/tasks.py:156 models/tasks.py:647 models/works.py:58
-#: models/works.py:1022
+#: models/tasks.py:156 models/tasks.py:660 models/works.py:59
+#: models/works.py:1044
 msgid "description"
 msgstr ""
 
@@ -812,490 +878,510 @@ msgstr ""
 msgid "Tasks blocking this task from being done."
 msgstr ""
 
-#: models/tasks.py:646 models/works.py:56
+#: models/tasks.py:659 models/works.py:57
 msgid "slug"
 msgstr ""
 
-#: models/tasks.py:651
+#: models/tasks.py:664
 msgid "task label"
 msgstr ""
 
-#: models/tasks.py:652
+#: models/tasks.py:665
 msgid "task labels"
 msgstr ""
 
-#: models/tasks.py:666
+#: models/tasks.py:679
 msgid "URL"
 msgstr ""
 
-#: models/tasks.py:669
+#: models/tasks.py:682
 msgid "mimetype"
 msgstr ""
 
-#: models/tasks.py:674
+#: models/tasks.py:687
 msgid "task file"
 msgstr ""
 
-#: models/tasks.py:675
+#: models/tasks.py:688
 msgid "task files"
 msgstr ""
 
-#: models/works.py:36
+#: models/works.py:37
 #, python-format
 msgid "Work for FRBR URI '%(uri)s' doesn't exist"
 msgstr ""
 
-#: models/works.py:55
+#: models/works.py:56
 msgid "Name of the taxonomy topic"
 msgstr ""
 
-#: models/works.py:57
+#: models/works.py:58
 msgid "Unique short name (code) for the topic."
 msgstr ""
 
-#: models/works.py:59
+#: models/works.py:60
 msgid "Description of the topic"
 msgstr ""
 
-#: models/works.py:60
+#: models/works.py:61
 msgid "public"
 msgstr ""
 
-#: models/works.py:61
+#: models/works.py:62
 msgid "project"
 msgstr ""
 
-#: models/works.py:63
+#: models/works.py:64
 msgid "copy from principal work"
 msgstr ""
 
-#: models/works.py:64
+#: models/works.py:65
 msgid "Copy this topic from principal works to works that amend, commence or repeal the principal work."
 msgstr ""
 
-#: models/works.py:69
+#: models/works.py:70
 msgid "taxonomy topic"
 msgstr ""
 
-#: models/works.py:70 models/works.py:553
+#: models/works.py:71 models/works.py:554
 msgid "taxonomy topics"
 msgstr ""
 
-#: models/works.py:438
+#: models/works.py:439
 msgid "Commencement date unknown"
 msgstr ""
 
-#: models/works.py:444
+#: models/works.py:445
 msgid "There are multiple commencements"
 msgstr ""
 
-#: models/works.py:483
+#: models/works.py:484
 msgid "repealed"
 msgstr ""
 
-#: models/works.py:484
+#: models/works.py:485
 msgid "revoked"
 msgstr ""
 
-#: models/works.py:485
+#: models/works.py:486
 msgid "withdrawn"
 msgstr ""
 
-#: models/works.py:486
+#: models/works.py:487
 msgid "lapsed"
 msgstr ""
 
-#: models/works.py:487
+#: models/works.py:488
 msgid "retired"
 msgstr ""
 
-#: models/works.py:488
+#: models/works.py:489
 msgid "expired"
 msgstr ""
 
-#: models/works.py:489
+#: models/works.py:490
 msgid "replaced"
 msgstr ""
 
-#: models/works.py:490
+#: models/works.py:491
 msgid "disapplied"
 msgstr ""
 
-#: models/works.py:495
+#: models/works.py:496
 msgid "Can review work details"
 msgstr ""
 
-#: models/works.py:496
+#: models/works.py:497
 msgid "Can import works in bulk"
 msgstr ""
 
-#: models/works.py:497
+#: models/works.py:498
 msgid "Can export works in bulk"
 msgstr ""
 
-#: models/works.py:500
+#: models/works.py:501
 msgid "works"
 msgstr ""
 
-#: models/works.py:512
+#: models/works.py:513
 msgid "doctype"
 msgstr ""
 
-#: models/works.py:512
+#: models/works.py:513
 msgid "FRBR doctype"
 msgstr ""
 
-#: models/works.py:513 models/works.py:1073
+#: models/works.py:514 models/works.py:1095
 msgid "subtype"
 msgstr ""
 
-#: models/works.py:513
+#: models/works.py:514
 msgid "FRBR subtype"
 msgstr ""
 
-#: models/works.py:514
+#: models/works.py:515
 msgid "actor"
 msgstr ""
 
-#: models/works.py:514
+#: models/works.py:515
 msgid "FRBR actor"
 msgstr ""
 
-#: models/works.py:515
+#: models/works.py:516
 msgid "FRBR date"
 msgstr ""
 
-#: models/works.py:516 models/works.py:1112
+#: models/works.py:517 models/works.py:1134
 msgid "number"
 msgstr ""
 
-#: models/works.py:516
+#: models/works.py:517
 msgid "FRBR number"
 msgstr ""
 
-#: models/works.py:519
+#: models/works.py:520
 msgid "publication name"
 msgstr ""
 
-#: models/works.py:520
+#: models/works.py:521
 msgid "Original publication's name, e.g. Government Gazette"
 msgstr ""
 
-#: models/works.py:521
+#: models/works.py:522
 msgid "publication number"
 msgstr ""
 
-#: models/works.py:522
+#: models/works.py:523
 msgid "Publication's sequence number, eg. gazette number"
 msgstr ""
 
-#: models/works.py:523
+#: models/works.py:524
 msgid "publication date"
 msgstr ""
 
-#: models/works.py:523
+#: models/works.py:524
 msgid "Date of publication"
 msgstr ""
 
-#: models/works.py:525
+#: models/works.py:526
 msgid "assent date"
 msgstr ""
 
-#: models/works.py:525
+#: models/works.py:526
 msgid "Date signed by the president"
 msgstr ""
 
-#: models/works.py:527
+#: models/works.py:528
 msgid "commenced"
 msgstr ""
 
-#: models/works.py:528
+#: models/works.py:529
 msgid "Has this work commenced? (Date may be unknown)"
 msgstr ""
 
-#: models/works.py:532
+#: models/works.py:533
 msgid "Work that repealed this work"
 msgstr ""
 
-#: models/works.py:533
+#: models/works.py:534
 msgid "repealed by"
 msgstr ""
 
-#: models/works.py:534
+#: models/works.py:535
 msgid "repealed date"
 msgstr ""
 
-#: models/works.py:534
+#: models/works.py:535
 msgid "Date of repeal of this work"
 msgstr ""
 
-#: models/works.py:535
+#: models/works.py:536
 msgid "repealed verb"
 msgstr ""
 
-#: models/works.py:536
+#: models/works.py:537
 msgid "Specify if it should be anything other than 'repealed' (the default)"
 msgstr ""
 
-#: models/works.py:537
+#: models/works.py:538
 msgid "repealed note"
 msgstr ""
 
-#: models/works.py:538
+#: models/works.py:539
 msgid "Optional note giving extra detail about the repeal"
 msgstr ""
 
-#: models/works.py:542
+#: models/works.py:543
 msgid "Parent (primary) work for subsidiary legislation"
 msgstr ""
 
-#: models/works.py:543
+#: models/works.py:544
 msgid "parent (primary) work"
 msgstr ""
 
-#: models/works.py:545
+#: models/works.py:546
 msgid "principal"
 msgstr ""
 
-#: models/works.py:546
+#: models/works.py:547
 msgid "Principal works are not simply repeals, amendments or commencements, and should have full text content."
 msgstr ""
 
-#: models/works.py:548
+#: models/works.py:549
 msgid "stub"
 msgstr ""
 
-#: models/works.py:548
+#: models/works.py:549
 msgid "Stub works do not have content or points in time"
 msgstr ""
 
-#: models/works.py:551
+#: models/works.py:552
 msgid "properties"
 msgstr ""
 
-#: models/works.py:555
+#: models/works.py:556
 msgid "as-at date override"
 msgstr ""
 
-#: models/works.py:556
+#: models/works.py:557
 msgid "Date up to which this work was last checked for updates"
 msgstr ""
 
-#: models/works.py:557
+#: models/works.py:558
 msgid "consolidation note override"
 msgstr ""
 
-#: models/works.py:558
+#: models/works.py:559
 msgid "Consolidation note about this particular work, to override any consolidation note for the place"
 msgstr ""
 
-#: models/works.py:560
+#: models/works.py:561
 msgid "disclaimer"
 msgstr ""
 
-#: models/works.py:561
+#: models/works.py:562
 msgid "Disclaimer text about this work"
 msgstr ""
 
-#: models/works.py:563
+#: models/works.py:564
 msgid "work in progress"
 msgstr ""
 
-#: models/works.py:564
+#: models/works.py:565
 msgid "Work in progress, to be approved"
 msgstr ""
 
-#: models/works.py:571
+#: models/works.py:572
 msgid "approved at"
 msgstr ""
 
-#: models/works.py:578
+#: models/works.py:579
 msgid "approved by"
 msgstr ""
 
-#: models/works.py:596
+#: models/works.py:597
 #, python-format
 msgid "No such locality for this country: %(code)s"
 msgstr ""
 
-#: models/works.py:611
+#: models/works.py:612
 msgid "This field is required."
 msgstr ""
 
-#: models/works.py:751
+#: models/works.py:752
 msgid "This document was unpublished because its work was unapproved."
 msgstr ""
 
-#: models/works.py:890
+#: models/works.py:891
 msgid "trusted URL"
 msgstr ""
 
-#: models/works.py:891
+#: models/works.py:893
+msgid "expression FRBR URI"
+msgstr ""
+
+#: models/works.py:894
+msgid "The expression FRBR URI of the gazette containing this publication document."
+msgstr ""
+
+#: models/works.py:896
 msgid "file size"
 msgstr ""
 
-#: models/works.py:892
+#: models/works.py:897
 msgid "file name"
 msgstr ""
 
-#: models/works.py:893
+#: models/works.py:898
 msgid "file MIME type"
 msgstr ""
 
-#: models/works.py:898
+#: models/works.py:900
+msgid "start page"
+msgstr ""
+
+#: models/works.py:904
+msgid "The page in the publication document where this work starts."
+msgstr ""
+
+#: models/works.py:910
 msgid "publication document"
 msgstr ""
 
-#: models/works.py:899
+#: models/works.py:911
 msgid "publication documents"
 msgstr ""
 
-#: models/works.py:939
+#: models/works.py:961
 msgid "commenced work"
 msgstr ""
 
-#: models/works.py:940
+#: models/works.py:962
 msgid "Principal work being commenced"
 msgstr ""
 
-#: models/works.py:941
+#: models/works.py:963
 msgid "commencing work"
 msgstr ""
 
-#: models/works.py:942
+#: models/works.py:964
 msgid "Work that provides the commencement date for the principal work"
 msgstr ""
 
-#: models/works.py:945
+#: models/works.py:967
 msgid "Date of the commencement, or null if it is unknown"
 msgstr ""
 
-#: models/works.py:946
+#: models/works.py:968
 msgid "main"
 msgstr ""
 
-#: models/works.py:947
+#: models/works.py:969
 msgid "This commencement date is the date on which most of the provisions of the commenced work come into force"
 msgstr ""
 
-#: models/works.py:949
+#: models/works.py:971
 msgid "all provisions"
 msgstr ""
 
-#: models/works.py:950
+#: models/works.py:972
 msgid "All provisions of this work commenced on this date"
 msgstr ""
 
-#: models/works.py:951
+#: models/works.py:973
 msgid "note"
 msgstr ""
 
-#: models/works.py:952
+#: models/works.py:974
 msgid "Usually a reference to a provision of the commenced work or a commencing work, if there is a commencement but the date is open to interpretation"
 msgstr ""
 
-#: models/works.py:956
+#: models/works.py:978
 msgid "commenced provisions"
 msgstr ""
 
-#: models/works.py:957
+#: models/works.py:979
 msgid "A list of the element ids of the provisions that come into force with this commencement"
 msgstr ""
 
-#: models/works.py:971
+#: models/works.py:993
 msgid "commencement"
 msgstr ""
 
-#: models/works.py:972
+#: models/works.py:994
 msgid "commencements"
 msgstr ""
 
-#: models/works.py:1021
+#: models/works.py:1043
 msgid "Arbitrary date, e.g. consolidation date"
 msgstr ""
 
-#: models/works.py:1037
+#: models/works.py:1059
 msgid "arbitrary expression date"
 msgstr ""
 
-#: models/works.py:1038
+#: models/works.py:1060
 msgid "arbitrary expression dates"
 msgstr ""
 
-#: models/works.py:1065
+#: models/works.py:1087
 msgid "Name of the subtype"
 msgstr ""
 
-#: models/works.py:1066
+#: models/works.py:1088
 msgid "abbreviation"
 msgstr ""
 
-#: models/works.py:1067
+#: models/works.py:1089
 msgid "Short abbreviation to use in the FRBR URI. No punctuation."
 msgstr ""
 
-#: models/works.py:1074
+#: models/works.py:1096
 msgid "subtypes"
 msgstr ""
 
-#: models/works.py:1098
+#: models/works.py:1120
 msgid "alias"
 msgstr ""
 
-#: models/works.py:1098
+#: models/works.py:1120
 msgid "Alias e.g. Penal Code, etc"
 msgstr ""
 
-#: models/works.py:1104
+#: models/works.py:1126
 msgid "work alias"
 msgstr ""
 
-#: models/works.py:1105
+#: models/works.py:1127
 msgid "work aliases"
 msgstr ""
 
-#: models/works.py:1112
+#: models/works.py:1134
 msgid "The Chapter number"
 msgstr ""
 
-#: models/works.py:1113
+#: models/works.py:1135
 msgid "Specify if it should be anything other than 'chapter' (the default)"
 msgstr ""
 
-#: models/works.py:1115
+#: models/works.py:1137
 msgid "validity start date"
 msgstr ""
 
-#: models/works.py:1115
+#: models/works.py:1137
 msgid "Date from which this Chapter number applied to the work"
 msgstr ""
 
-#: models/works.py:1116
+#: models/works.py:1138
 msgid "validity end date"
 msgstr ""
 
-#: models/works.py:1116
+#: models/works.py:1138
 msgid "Date until which this Chapter number applied to the work"
 msgstr ""
 
-#: models/works.py:1117
+#: models/works.py:1139
 msgid "revision name"
 msgstr ""
 
-#: models/works.py:1117
+#: models/works.py:1139
 msgid "Name of the publication in which this Chapter number was assigned to the work"
 msgstr ""
 
-#: models/works.py:1121
+#: models/works.py:1143
 msgid "chapter number"
 msgstr ""
 
-#: models/works.py:1122
+#: models/works.py:1144
 msgid "chapter numbers"
 msgstr ""
 
-#: models/works.py:1135
+#: models/works.py:1157
 msgid "Chapter"
+msgstr ""
+
+#: serializers.py:357
+msgid "This field is required when saving with an edit lease."
 msgstr ""
 
 #: templates/admin/tree_change_list.html:7
@@ -1511,14 +1597,14 @@ msgstr ""
 msgid "Consolidation"
 msgstr ""
 
-#: views/documents.py:102
+#: views/documents.py:114
 msgid "DELETE not allowed for published documents, mark as a draft first."
 msgstr ""
 
-#: views/documents.py:206
+#: views/documents.py:218
 msgid "Cannot create a task for a reply annotation."
 msgstr ""
 
-#: views/documents.py:369
+#: views/documents.py:451
 msgid "Error during import"
 msgstr ""

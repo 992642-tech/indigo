@@ -26,8 +26,8 @@
   <table class="table table-striped table-sm">
     <thead>
       <tr>
-        <th>Title</th>
-        <th>Reference</th>
+        <th>{% endverbatim %}{% trans 'Title' %}{% verbatim %}</th>
+        <th>{% endverbatim %}{% trans 'Reference' %}{% verbatim %}</th>
       </tr>
     </thead>
     <tbody>
@@ -42,7 +42,7 @@
 
 {{else}}
 <div class="modal-body">
-  <em>The document does not reference any other works.</em>
+  <em>{% endverbatim %}{% trans 'The document does not reference any other works.' %}{% verbatim %}</em>
 </div>
 {{/if}}
 

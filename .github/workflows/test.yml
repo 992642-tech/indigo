@@ -33,14 +33,14 @@ jobs:
     - name: Cache APT packages
       uses: awalsh128/cache-apt-pkgs-action@v1
       with:
-        packages: poppler-utils libreoffice
+        packages: poppler-utils libreoffice gettext
         version: test-apt-dependencies-v1
         execute_install_scripts: true
 
     - name: Install LibreOffice
       run: |
         sudo apt-get update
-        sudo apt-get install -y libreoffice poppler-utils
+        sudo apt-get install -y libreoffice poppler-utils gettext
 
     - name: Install binary dependencies
       run: |
@@ -69,6 +69,11 @@ jobs:
 
     - name: Run linters
       run: npm run lint
+
+    - name: Validate Russian translations
+      run: |
+        python scripts/check-russian-translations.py
+        python manage.py compilemessages -l ru
 
     - name: Build javascript
       run: |

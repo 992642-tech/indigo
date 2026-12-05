@@ -1,6 +1,7 @@
 from django.dispatch import receiver
 from django.contrib.auth.models import User
 from django.conf import settings
+from django.utils.translation import gettext_lazy as _
 from allauth.account.signals import user_signed_up
 
 from indigo_social.badges import PermissionBadge, badges
@@ -16,17 +17,17 @@ from indigo_social.badges import PermissionBadge, badges
 
 class ContentAPIBadge(PermissionBadge):
     slug = 'content-api'
-    name = 'Content API'
-    group_name = name + ' Badge'
-    description = 'Can use the Content API'
+    name = _('Content API')
+    group_name = 'Content API Badge'
+    description = _('Can use the Content API')
     permissions = ('indigo_api.view_published_document', 'indigo_api.view_taxonomytopic')
 
 
 class ContributorBadge(PermissionBadge):
     slug = 'contributor'
-    name = 'Contributor'
-    group_name = name + ' Badge'
-    description = 'Can view work details'
+    name = _('Contributor')
+    group_name = 'Contributor Badge'
+    description = _('Can view work details')
     permissions = (
         'indigo_api.view_annotation', 'indigo_api.add_annotation', 'indigo_api.change_annotation', 'indigo_api.delete_annotation',
         'indigo_api.view_work', 'indigo_api.view_document', 'indigo_api.view_commencement',
@@ -39,9 +40,9 @@ class ContributorBadge(PermissionBadge):
 
 class EditorBadge(PermissionBadge):
     slug = 'editor'
-    name = 'Editor'
-    group_name = name + ' Badge'
-    description = 'Can create new works and edit the details of existing works, as well as working with tasks'
+    name = _('Editor')
+    group_name = 'Editor Badge'
+    description = _('Can create new works and edit the details of existing works, as well as working with tasks')
     permissions = (
         'indigo_api.add_work', 'indigo_api.change_work',
         'indigo_api.view_work',
@@ -59,9 +60,9 @@ class EditorBadge(PermissionBadge):
 
 class PlaceAdminBadge(PermissionBadge):
     slug = 'place-admin'
-    name = 'Place Admin'
-    group_name = name + ' Badge'
-    description = 'Can edit place settings'
+    name = _('Place Admin')
+    group_name = 'Place Admin Badge'
+    description = _('Can edit place settings')
     permissions = (
         'indigo_api.view_placesettings', 'indigo_api.add_placesettings', 'indigo_api.change_placesettings', 'indigo_api.delete_placesettings',
     )
@@ -69,9 +70,9 @@ class PlaceAdminBadge(PermissionBadge):
 
 class ResearcherBadge(PermissionBadge):
     slug = 'researcher'
-    name = 'Researcher'
-    group_name = name + ' Badge'
-    description = 'Can perform bulk imports from and exports to spreadsheets'
+    name = _('Researcher')
+    group_name = 'Researcher Badge'
+    description = _('Can perform bulk imports from and exports to spreadsheets')
     permissions = (
         'indigo_api.bulk_add_work', 'indigo_api.bulk_export_work',
         'indigo_api.add_amendmentinstruction', 'indigo_api.change_amendmentinstruction', 'indigo_api.delete_amendmentinstruction',
@@ -80,9 +81,9 @@ class ResearcherBadge(PermissionBadge):
 
 class ReviewerBadge(PermissionBadge):
     slug = 'reviewer'
-    name = 'Reviewer'
-    group_name = name + ' Badge'
-    description = 'Can review works and tasks and delete documents and works'
+    name = _('Reviewer')
+    group_name = 'Reviewer Badge'
+    description = _('Can review works and tasks and delete documents and works')
     permissions = (
         'indigo_api.delete_work', 'indigo_api.review_work',
         'indigo_api.add_commencement', 'indigo_api.change_commencement', 'indigo_api.delete_commencement',
@@ -93,9 +94,9 @@ class ReviewerBadge(PermissionBadge):
 
 class SuperReviewerBadge(PermissionBadge):
     slug = 'super-reviewer'
-    name = 'Super Reviewer'
-    group_name = name + ' Badge'
-    description = 'Can approve any tasks'
+    name = _('Super Reviewer')
+    group_name = 'Super Reviewer Badge'
+    description = _('Can approve any tasks')
     permissions = (
         'indigo_api.close_any_task', 'indigo_api.exceed_task_limits',
         'indigo_api.add_placesettings', 'indigo_api.change_placesettings', 'indigo_api.delete_placesettings',

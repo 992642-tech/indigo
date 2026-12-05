@@ -59,12 +59,7 @@
 
       _.each(revisions, function(r) {
         // format date nicely
-        r.date_str = moment(r.date).calendar(null, {
-          sameDay: '[Today at] LTS',
-          lastDay: '[Yesterday at] LTS',
-          lastWeek: '[Last] dddd [at] LTS',
-          sameElse: 'LL [at] LTS',
-        });
+        r.date_str = moment(r.date).calendar();
       });
 
       this.$el.find('.revisions-container').html(this.template({

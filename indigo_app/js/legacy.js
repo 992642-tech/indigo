@@ -1,6 +1,21 @@
 export function setupLegacyJquery () {
   const Indigo = window.Indigo;
 
+  // The legacy picker otherwise takes its language from English defaults.
+  if ($.fn.selectpicker) {
+    const options = {
+      noneSelectedText: $t('Nothing selected'),
+      noneResultsText: $t('No results matched {0}'),
+      countSelectedText: $t('Selected {0}'),
+      maxOptionsText: [$t('Selection limit {n}'), $t('Group selection limit {n}')],
+      selectAllText: $t('Select all'),
+      deselectAllText: $t('Deselect all'),
+      doneButtonText: $t('Close')
+    };
+    Object.assign($.fn.selectpicker.Constructor.DEFAULTS, options);
+    $('.selectpicker').selectpicker(options).selectpicker('refresh');
+  }
+
   /**
    * This converts a jquery deferred into javascript promise/async function
    */
@@ -20,16 +35,16 @@ export function setupLegacyJquery () {
 
       // 500-level status code?
       if (Math.trunc(xhr.status / 100) === 5) {
-        Indigo.errorView.show('Whoops, something went wrong. ' + xhr.statusText);
+        Indigo.errorView.show($t('Something went wrong. Please try again.'));
       } else if (xhr.status === 405) {
         // method not allowed
         Indigo.errorView.show(msg);
       } else if (xhr.status === 403) {
         // permission denied
         if (Indigo.user.authenticated()) {
-          Indigo.errorView.show("You aren't allowed to do that.");
+          Indigo.errorView.show($t("You aren't allowed to do that."));
         } else {
-          Indigo.errorView.show('Please log in first.');
+          Indigo.errorView.show($t('Please log in first.'));
         }
       } else if (xhr.status === 400) {
         let details;

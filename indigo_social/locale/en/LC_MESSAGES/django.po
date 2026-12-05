@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2024-08-28 13:29+0200\n"
+"POT-Creation-Date: 2026-12-05 23:47+0300\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -17,6 +17,62 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: default_badges.py:20
+msgid "Content API"
+msgstr ""
+
+#: default_badges.py:22
+msgid "Can use the Content API"
+msgstr ""
+
+#: default_badges.py:28
+msgid "Contributor"
+msgstr ""
+
+#: default_badges.py:30
+msgid "Can view work details"
+msgstr ""
+
+#: default_badges.py:43
+msgid "Editor"
+msgstr ""
+
+#: default_badges.py:45
+msgid "Can create new works and edit the details of existing works, as well as working with tasks"
+msgstr ""
+
+#: default_badges.py:63
+msgid "Place Admin"
+msgstr ""
+
+#: default_badges.py:65
+msgid "Can edit place settings"
+msgstr ""
+
+#: default_badges.py:73
+msgid "Researcher"
+msgstr ""
+
+#: default_badges.py:75
+msgid "Can perform bulk imports from and exports to spreadsheets"
+msgstr ""
+
+#: default_badges.py:84
+msgid "Reviewer"
+msgstr ""
+
+#: default_badges.py:86
+msgid "Can review works and tasks and delete documents and works"
+msgstr ""
+
+#: default_badges.py:97
+msgid "Super Reviewer"
+msgstr ""
+
+#: default_badges.py:99
+msgid "Can approve any tasks"
+msgstr ""
 
 #: forms.py:19
 msgid "Your username cannot include spaces, punctuation or capital letters."
@@ -46,7 +102,7 @@ msgstr ""
 msgid "Language"
 msgstr ""
 
-#: forms.py:54
+#: forms.py:37
 msgid "This username is already taken."
 msgstr ""
 
@@ -55,67 +111,11 @@ msgid "user"
 msgstr ""
 
 #: models.py:40
-msgid "bio"
-msgstr ""
-
-#: models.py:40
-msgid "A short bio"
-msgstr ""
-
-#: models.py:41
-msgid "qualifications"
-msgstr ""
-
-#: models.py:41 templates/indigo_social/user_layout.html:66
-msgid "Qualifications"
-msgstr ""
-
-#: models.py:42
-msgid "skills"
-msgstr ""
-
-#: models.py:42 templates/indigo_social/user_layout.html:61
-msgid "Skills"
-msgstr ""
-
-#: models.py:43
-msgid "organisations"
-msgstr ""
-
-#: models.py:43 templates/indigo_social/user_layout.html:56
-msgid "Organisations"
-msgstr ""
-
-#: models.py:44
-msgid "specialisations"
-msgstr ""
-
-#: models.py:44 templates/indigo_social/user_layout.html:71
-msgid "Specialisations"
-msgstr ""
-
-#: models.py:45
-msgid "areas of law"
-msgstr ""
-
-#: models.py:45 templates/indigo_social/user_layout.html:76
-msgid "Areas of law"
-msgstr ""
-
-#: models.py:46
 msgid "profile photo"
 msgstr ""
 
-#: models.py:47
+#: models.py:41
 msgid "profile photo nonce"
-msgstr ""
-
-#: models.py:48
-msgid "twitter username"
-msgstr ""
-
-#: models.py:49
-msgid "linkedin profile"
 msgstr ""
 
 #: templates/indigo_app/user_account/edit.html:4
@@ -130,39 +130,27 @@ msgstr ""
 msgid "manage your email addresses"
 msgstr ""
 
-#: templates/indigo_app/user_account/edit.html:42
-msgid "Tell us a bit about yourself"
-msgstr ""
-
-#: templates/indigo_app/user_account/edit.html:64
+#: templates/indigo_app/user_account/edit.html:51
 msgid "Are you sure you want to remove your profile photo?"
 msgstr ""
 
-#: templates/indigo_app/user_account/edit.html:70
+#: templates/indigo_app/user_account/edit.html:51
+msgid "Remove photo"
+msgstr ""
+
+#: templates/indigo_app/user_account/edit.html:57
 msgid "Upload a photo"
 msgstr ""
 
-#: templates/indigo_app/user_account/edit.html:72
+#: templates/indigo_app/user_account/edit.html:59
 msgid "A square photo at least 200 pixels wide is best."
 msgstr ""
 
-#: templates/indigo_app/user_account/edit.html:88
-msgid "Professional skills"
-msgstr ""
-
-#: templates/indigo_app/user_account/edit.html:95
-msgid "What organisations do you work for or with?"
-msgstr ""
-
-#: templates/indigo_app/user_account/edit.html:157
-msgid "Social media profiles"
-msgstr ""
-
-#: templates/indigo_app/user_account/edit.html:195
+#: templates/indigo_app/user_account/edit.html:76
 msgid "Save"
 msgstr ""
 
-#: templates/indigo_app/user_account/edit.html:196
+#: templates/indigo_app/user_account/edit.html:77
 msgid "View my profile"
 msgstr ""
 
@@ -206,19 +194,19 @@ msgid "Contributors"
 msgstr ""
 
 #: templates/indigo_social/user_activity.html:6
-#: templates/indigo_social/user_layout.html:92
+#: templates/indigo_social/user_layout.html:48
 msgid "Activity"
 msgstr ""
 
-#: templates/indigo_social/user_layout.html:82
+#: templates/indigo_social/user_layout.html:38
 msgid "Edit profile"
 msgstr ""
 
-#: templates/indigo_social/user_layout.html:89
+#: templates/indigo_social/user_layout.html:45
 msgid "Overview"
 msgstr ""
 
-#: templates/indigo_social/user_layout.html:95
+#: templates/indigo_social/user_layout.html:51
 msgid "Tasks"
 msgstr ""
 

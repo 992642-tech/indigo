@@ -13,7 +13,7 @@
         data-value="{{ item.value }}"
       >
         {% if item.icon %}<i class="fa fa-fw {{ item.icon }}"></i>{% endif %}
-        {% if item.negated %}<span class="badge bg-warning text-dark">NOT</span>{% endif %}
+        {% if item.negated %}<span class="badge bg-warning text-dark">{% trans 'NOT' %}</span>{% endif %}
         {{ item.label }} &nbsp;×
       </button>
     {% endif %}

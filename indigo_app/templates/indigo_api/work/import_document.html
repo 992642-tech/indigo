@@ -17,7 +17,7 @@
 
           <h4 class="mb-3">
             {% trans 'Import a document' %}
-            <a class="help" href="http://indigo.readthedocs.org/en/latest/guide/managing.html" target="_blank" title="Read the docs"><i class="far fa-question-circle"></i></a>
+            <a class="help" href="http://indigo.readthedocs.org/en/latest/guide/managing.html" target="_blank" title="{% trans 'Read the docs' %}"><i class="far fa-question-circle"></i></a>
           </h4>
 
           {% if form.errors or form.non_field_errors %}
@@ -101,7 +101,7 @@
                     <label>
                       <input type="radio" name="file_options.section_number_position" value="after-title">
                       <div class="example">
-                        <h5>Section heading</h5>
+                        <h5>{% trans 'Section heading' %}</h5>
                         <p><strong>12.</strong> The section number is after the section heading, like this.</p>
                       </div>
                     </label>
