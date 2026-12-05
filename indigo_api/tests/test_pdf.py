@@ -186,8 +186,10 @@ class PDFExporterTestCase(TestCase):
             with open(xml_file, "wb") as f:
                 f.write(xml_in.encode('utf-8'))
             outf = tempfile.NamedTemporaryFile('rb', dir=tmpdir, suffix='.xml')
-            xsl_fo = self.xsl_fo_path
-            text = self.exporter.update_base_xsl_fo_dir(xsl_fo)
+            xsl_fo = os.path.join(tmpdir, 'fo.xsl')
+            with open(self.xsl_fo_path) as f:
+                original_stylesheet = f.read()
+            text = self.exporter.update_base_xsl_fo_dir(self.xsl_fo_path)
             with open(xsl_fo, 'w') as f:
                 f.write(text)
             run_fop(outf.name, tmpdir, xml_file, xsl_fo, output_fo=True)
@@ -195,6 +197,9 @@ class PDFExporterTestCase(TestCase):
             # check actual PDF won't throw an error either
             outf_name = os.path.join(tmpdir, "out.pdf")
             run_fop(outf_name, tmpdir, xml_file, xsl_fo)
+
+            with open(self.xsl_fo_path) as f:
+                self.assertEqual(original_stylesheet, f.read())
 
             if update:
                 # update the fixture to match the actual
