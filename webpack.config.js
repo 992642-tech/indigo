@@ -92,6 +92,10 @@ const monacoConfig = {
   module: {
     rules: [
       {
+        test: /monaco-editor[\\/]esm[\\/]vs[\\/]nls\.js$/,
+        use: [path.resolve(__dirname, 'scripts/monaco-russian-loader.cjs')]
+      },
+      {
         test: /\.css$/,
         use: ['style-loader', 'css-loader']
       },
@@ -103,7 +107,9 @@ const monacoConfig = {
   },
   plugins: [new MonacoWebpackPlugin({
     languages: ['xml'],
-    filename: '[name].worker.[contenthash].js',
+    // Monaco hashes the original worker entry, before our NLS loader runs.
+    // Use a new URL for the localized worker to invalidate existing caches.
+    filename: '[name].worker.i18n.[contenthash].js',
   })],
   optimization: {
     usedExports: 'global',

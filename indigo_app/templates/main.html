@@ -116,7 +116,7 @@
             <div class="col-md-4">
               {% block site-footer-col-1 %}
               <ul class="list-unstyled">
-                <li><a href="/">Home</a></li>
+                <li><a href="/">{% trans 'Home' %}</a></li>
 
                 {% if request.user.is_authenticated %}
                 <li><a href="{% url 'edit_account' %}">{% trans "Your account" %}</a></li>

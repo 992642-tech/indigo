@@ -1,0 +1,1585 @@
+# Russian translations for Indigo.
+# Distributed under the same license as Indigo.
+msgid ""
+msgstr ""
+"Project-Id-Version: Indigo\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-05 23:32+0300\n"
+"PO-Revision-Date: 2026-12-05 23:00+0300\n"
+"Last-Translator: Indigo contributors\n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+
+#: admin.py:123
+msgid "Updated run time to now for selected tasks."
+msgstr "Для выбранных задач установлено текущее время запуска."
+
+#: admin.py:126
+msgid "Set run time to now"
+msgstr "Установить текущее время запуска"
+
+#: exceptions.py:28
+#, python-format
+msgid "This document was changed by %(user)s after you opened it. Your changes have not been saved."
+msgstr "После открытия документа его изменил пользователь %(user)s. Ваши изменения не сохранены."
+
+#: exceptions.py:33
+msgid "This document was changed after you opened it. Your changes have not been saved."
+msgstr "Документ изменился после того, как вы его открыли. Ваши изменения не сохранены."
+
+#: exceptions.py:55
+#, python-format
+msgid "Saving is currently reserved by %(user)s. You can continue editing."
+msgstr "Сейчас право на сохранение принадлежит пользователю %(user)s. Вы можете продолжить редактирование."
+
+#: exceptions.py:73
+msgid "Your saving access has expired or was replaced. Your changes have not been saved."
+msgstr "Ваше право на сохранение истекло или передано другому редактору. Ваши изменения не сохранены."
+
+#: exporters.py:149
+msgid "Blank field"
+msgstr "Пустое поле"
+
+#: exporters.py:312 exporters.py:314 models/works.py:440
+msgid "Not commenced"
+msgstr "Не вступил в силу"
+
+#: exporters.py:326
+#, python-format
+msgid "%(friendly_type)s <b>%(repealed_verb)s</b> on %(date)s by <ref href=\"%(url)s\">%(title)s</ref>."
+msgstr "%(friendly_type)s: <b>%(repealed_verb)s</b> с %(date)s на основании <ref href=\"%(url)s\">%(title)s</ref>."
+
+#: exporters.py:333
+#, python-format
+msgid "%(friendly_type)s <b>%(repealed_verb)s</b> on %(date)s."
+msgstr "%(friendly_type)s: <b>%(repealed_verb)s</b> с %(date)s."
+
+#: exporters.py:346
+#, python-format
+msgid "This %(friendly_type)s has <b>not yet come into force</b>."
+msgstr "%(friendly_type)s: <b>вступление в силу ещё не состоялось</b>."
+
+#: exporters.py:353
+#, python-format
+msgid "This %(friendly_type)s has not yet come into force in full. See the commencements table for more information."
+msgstr "%(friendly_type)s: не все положения вступили в силу. Подробнее см. таблицу вступления в силу."
+
+#: exporters.py:357
+#, python-format
+msgid "This %(friendly_type)s will come into force on %(date)s."
+msgstr "%(friendly_type)s вступает в силу с %(date)s."
+
+#: exporters.py:363
+#, python-format
+msgid "This is not the latest available version of this %(friendly_type)s. <ref href=\"%(url)s\">View it online</ref>."
+msgstr "Это не последняя доступная редакция: %(friendly_type)s. <ref href=\"%(url)s\">Посмотреть онлайн</ref>."
+
+#: exporters.py:374
+#, python-format
+msgid "There are <b>outstanding amendments</b> that have not yet been applied:<br/>%(numbered_titles)s."
+msgstr "Есть <b>неприменённые изменения</b>:<br/>%(numbered_titles)s."
+
+#: migrations/0063_placesettings_document_notice.py:15 models/places.py:261
+msgid "Notice shown on every document in this place"
+msgstr "Уведомление, отображаемое в каждом документе этой юрисдикции"
+
+#: models/amendments.py:24
+msgid "amended work"
+msgstr "изменяемый акт"
+
+#: models/amendments.py:25
+msgid "Work being amended"
+msgstr "Акт, в который вносятся изменения"
+
+#: models/amendments.py:26
+msgid "amending work"
+msgstr "изменяющий акт"
+
+#: models/amendments.py:27
+msgid "Work making the amendment"
+msgstr "Акт, вносящий изменения"
+
+#: models/amendments.py:28 models/works.py:516 models/works.py:966 models/works.py:1043
+msgid "date"
+msgstr "дата"
+
+#: models/amendments.py:29
+msgid "Date on which the amendment comes into operation"
+msgstr "Дата вступления изменения в силу"
+
+#: models/amendments.py:30
+msgid "verb"
+msgstr "глагол"
+
+#: models/amendments.py:30
+msgid "Replace with e.g. 'revised' as needed"
+msgstr "При необходимости замените, например, на «пересмотрен»"
+
+#: models/amendments.py:32 models/amendments.py:134 models/documents.py:378 models/documents.py:761 models/documents.py:833 models/documents.py:896 models/tasks.py:184 models/tasks.py:683 models/works.py:570 models/works.py:906 models/works.py:982 models/works.py:1048
+msgid "created at"
+msgstr "создано"
+
+#: models/amendments.py:33 models/amendments.py:135 models/documents.py:380 models/documents.py:762 models/documents.py:834 models/documents.py:897 models/tasks.py:185 models/tasks.py:684 models/works.py:571 models/works.py:907 models/works.py:983 models/works.py:1049
+msgid "updated at"
+msgstr "обновлено"
+
+#: models/amendments.py:36 models/amendments.py:136 models/documents.py:383 models/documents.py:828 models/works.py:575 models/works.py:986 models/works.py:1052
+msgid "created by"
+msgstr "создал"
+
+#: models/amendments.py:38 models/documents.py:384 models/works.py:577 models/works.py:988 models/works.py:1054
+msgid "updated by"
+msgstr "обновил"
+
+#: models/amendments.py:42 models/amendments.py:110
+msgid "amendment"
+msgstr "изменение"
+
+#: models/amendments.py:43
+msgid "amendments"
+msgstr "изменения"
+
+#: models/amendments.py:74
+msgid "Document date changed with amendment date."
+msgstr "Дата документа изменена вместе с датой изменения."
+
+#: models/amendments.py:112 models/tasks.py:164
+msgid "state"
+msgstr "состояние"
+
+#: models/amendments.py:113
+msgid "amending provision"
+msgstr "изменяющее положение"
+
+#: models/amendments.py:114 models/documents.py:359 models/tasks.py:155 models/tasks.py:658 models/works.py:507
+msgid "title"
+msgstr "название"
+
+#: models/amendments.py:115
+msgid "page number"
+msgstr "номер страницы"
+
+#: models/amendments.py:116
+msgid "provision name"
+msgstr "название положения"
+
+#: models/amendments.py:118
+msgid "provision id"
+msgstr "идентификатор положения"
+
+#: models/amendments.py:119
+msgid "amendment instruction"
+msgstr "указание по внесению изменения"
+
+#: models/amendments.py:122
+msgid "applied by"
+msgstr "применил"
+
+#: models/amendments.py:123
+msgid "applied at"
+msgstr "дата применения"
+
+#: models/amendments.py:125
+msgid "amended provision id"
+msgstr "идентификатор изменённого положения"
+
+#: models/amendments.py:128
+msgid "amended text"
+msgstr "изменённый текст"
+
+#: models/amendments.py:129
+msgid "amended xml"
+msgstr "изменённый XML"
+
+#: models/amendments.py:131 models/amendments.py:132
+msgid "final amended text"
+msgstr "итоговый изменённый текст"
+
+#: models/citations.py:14 models/works.py:607
+msgid "Invalid FRBR URI"
+msgstr "Некорректный FRBR URI"
+
+#: models/citations.py:19
+msgid "place"
+msgstr "юрисдикция"
+
+#: models/citations.py:19
+msgid "Two letter country code, with optional locality code"
+msgstr "Двухбуквенный код страны с необязательным кодом территории"
+
+#: models/citations.py:20 models/works.py:503
+msgid "FRBR URI"
+msgstr "FRBR URI"
+
+#: models/citations.py:21
+msgid "aliases"
+msgstr "альтернативные названия"
+
+#: models/citations.py:21
+msgid "Aliases, one per line"
+msgstr "Альтернативные названия, по одному в строке"
+
+#: models/citations.py:26
+msgid "Citation alias"
+msgstr "Альтернативное обозначение для ссылок"
+
+#: models/citations.py:27
+msgid "Citation aliases"
+msgstr "Альтернативные обозначения для ссылок"
+
+#: models/documents.py:315
+#, python-format
+msgid "This is the version of this document from %(start)s and includes any amendments published up to %(end)s."
+msgstr "Редакция документа от %(start)s с изменениями, опубликованными по %(end)s включительно."
+
+#: models/documents.py:317
+#, python-format
+msgid "This is the version of this document from %(start)s."
+msgstr "Редакция документа от %(start)s."
+
+#: models/documents.py:320
+#, python-format
+msgid "This is the version of this document at %(start)s and includes any amendments published up to %(end)s."
+msgstr "Редакция документа по состоянию на %(start)s с изменениями, опубликованными по %(end)s включительно."
+
+#: models/documents.py:322
+#, python-format
+msgid "This is the version of this document at %(start)s."
+msgstr "Редакция документа по состоянию на %(start)s."
+
+#: models/documents.py:325
+#, python-format
+msgid "This is the version of this document as it was from %(start)s to %(end)s."
+msgstr "Редакция документа, действовавшая с %(start)s по %(end)s."
+
+#: models/documents.py:328
+#, python-format
+msgid "This is the version of this document as it was at %(start)s to %(end)s."
+msgstr "Редакция документа за период с %(start)s по %(end)s."
+
+#: models/documents.py:331
+#, python-format
+msgid "This is the version of this document as it was at %(start)s."
+msgstr "Редакция документа по состоянию на %(start)s."
+
+#: models/documents.py:341 models/documents.py:756 models/documents.py:827 models/documents.py:892 models/documents.py:922 models/tasks.py:161
+msgid "document"
+msgstr "документ"
+
+#: models/documents.py:342
+msgid "documents"
+msgstr "документы"
+
+#: models/documents.py:347 models/tasks.py:160 models/works.py:500 models/works.py:888 models/works.py:1045 models/works.py:1121 models/works.py:1136
+msgid "work"
+msgstr "правовой акт"
+
+#: models/documents.py:355
+msgid "frbr uri"
+msgstr "FRBR URI"
+
+#: models/documents.py:356 models/works.py:504
+msgid "Used globally to identify this work"
+msgstr "Глобальный идентификатор этого акта"
+
+#: models/documents.py:363 models/places.py:25 models/places.py:32 models/places.py:310 models/places.py:324
+msgid "language"
+msgstr "язык"
+
+#: models/documents.py:364
+msgid "Language this document is in."
+msgstr "Язык этого документа."
+
+#: models/documents.py:365
+msgid "draft"
+msgstr "черновик"
+
+#: models/documents.py:365
+msgid "Drafts aren't available through the public API"
+msgstr "Черновики недоступны через публичный API"
+
+#: models/documents.py:368
+msgid "document XML"
+msgstr "XML документа"
+
+#: models/documents.py:373
+msgid "expression date"
+msgstr "дата редакции"
+
+#: models/documents.py:374
+msgid "Date of publication or latest amendment"
+msgstr "Дата публикации или последнего изменения"
+
+#: models/documents.py:376
+msgid "deleted"
+msgstr "удалён"
+
+#: models/documents.py:376
+msgid "Has this document been deleted?"
+msgstr "Удалён ли этот документ?"
+
+#: models/documents.py:379
+msgid "Timestamp of when the expression was first created."
+msgstr "Время первоначального создания редакции."
+
+#: models/documents.py:381
+msgid "Timestamp of when the expression was last updated."
+msgstr "Время последнего обновления редакции."
+
+#: models/documents.py:757 models/tasks.py:678 models/works.py:890
+msgid "file"
+msgstr "файл"
+
+#: models/documents.py:758 models/tasks.py:680
+msgid "size"
+msgstr "размер"
+
+#: models/documents.py:759 models/tasks.py:681
+msgid "filename"
+msgstr "имя файла"
+
+#: models/documents.py:759
+msgid "Unique attachment filename"
+msgstr "Уникальное имя файла вложения"
+
+#: models/documents.py:760
+msgid "mime type"
+msgstr "MIME-тип"
+
+#: models/documents.py:766
+msgid "attachment"
+msgstr "вложение"
+
+#: models/documents.py:767
+msgid "attachments"
+msgstr "вложения"
+
+#: models/documents.py:807 models/places.py:205 models/saved_searches.py:11 models/works.py:55 models/works.py:1087 models/works.py:1135
+msgid "name"
+msgstr "название"
+
+#: models/documents.py:807
+msgid "Name of this colophon"
+msgstr "Название этих выходных сведений"
+
+#: models/documents.py:809
+msgid "Which country does this colophon apply to?"
+msgstr "К какой стране относятся эти выходные сведения?"
+
+#: models/documents.py:810 models/places.py:58 models/places.py:79 models/places.py:204 models/places.py:252 models/tasks.py:158 models/works.py:509
+msgid "country"
+msgstr "страна"
+
+#: models/documents.py:811
+msgid "body"
+msgstr "содержимое"
+
+#: models/documents.py:814
+msgid "colophon"
+msgstr "выходные сведения"
+
+#: models/documents.py:815
+msgid "colophons"
+msgstr "выходные сведения"
+
+#: models/documents.py:829
+msgid "in reply to"
+msgstr "в ответ на"
+
+#: models/documents.py:830
+msgid "text"
+msgstr "текст"
+
+#: models/documents.py:831
+msgid "anchor id"
+msgstr "идентификатор привязки"
+
+#: models/documents.py:832
+msgid "closed"
+msgstr "закрыто"
+
+#: models/documents.py:835 models/tasks.py:150
+msgid "task"
+msgstr "задача"
+
+#: models/documents.py:836
+msgid "selectors"
+msgstr "селекторы"
+
+#: models/documents.py:841
+msgid "annotation"
+msgstr "аннотация"
+
+#: models/documents.py:842
+msgid "annotations"
+msgstr "аннотации"
+
+#: models/documents.py:894 models/documents.py:925
+msgid "user"
+msgstr "пользователь"
+
+#: models/documents.py:895
+msgid "nonce"
+msgstr "одноразовый код"
+
+#: models/documents.py:907
+msgid "document activity"
+msgstr "действие с документом"
+
+#: models/documents.py:908
+msgid "document activities"
+msgstr "действия с документом"
+
+#: models/documents.py:927
+msgid "token"
+msgstr "токен"
+
+#: models/documents.py:929
+msgid "client id"
+msgstr "идентификатор клиента"
+
+#: models/documents.py:931
+msgid "activity nonce"
+msgstr "одноразовый код действия"
+
+#: models/documents.py:933
+msgid "document updated at"
+msgstr "время обновления документа"
+
+#: models/documents.py:934
+msgid "acquired at"
+msgstr "время получения"
+
+#: models/documents.py:935
+msgid "renewed at"
+msgstr "время продления"
+
+#: models/documents.py:936
+msgid "expires at"
+msgstr "время истечения"
+
+#: models/documents.py:944
+msgid "document edit lease"
+msgstr "право редактирования документа"
+
+#: models/documents.py:945
+msgid "document edit leases"
+msgstr "права редактирования документа"
+
+#: models/places.py:33
+msgid "languages"
+msgstr "языки"
+
+#: models/places.py:60
+msgid "Primary language for this country"
+msgstr "Основной язык этой страны"
+
+#: models/places.py:61
+msgid "primary language"
+msgstr "основной язык"
+
+#: models/places.py:63
+msgid "italics terms"
+msgstr "термины, выделяемые курсивом"
+
+#: models/places.py:80
+msgid "countries"
+msgstr "страны"
+
+#: models/places.py:173
+msgid "All places"
+msgstr "Все юрисдикции"
+
+#: models/places.py:205
+msgid "Local name of this locality"
+msgstr "Местное название территории"
+
+#: models/places.py:206 models/tasks.py:167
+msgid "code"
+msgstr "код"
+
+#: models/places.py:212 models/places.py:254 models/tasks.py:159 models/works.py:511
+msgid "locality"
+msgstr "территория"
+
+#: models/places.py:213
+msgid "localities"
+msgstr "территории"
+
+#: models/places.py:256
+msgid "spreadsheet URL"
+msgstr "URL таблицы"
+
+#: models/places.py:257
+msgid "as-at date"
+msgstr "дата актуальности"
+
+#: models/places.py:258
+msgid "styleguide URL"
+msgstr "URL руководства по оформлению"
+
+#: models/places.py:259
+msgid "consolidation note"
+msgstr "примечание к сводной редакции"
+
+#: models/places.py:260
+msgid "document notice"
+msgstr "уведомление в документе"
+
+#: models/places.py:263
+msgid "'No publication document' text"
+msgstr "Текст об отсутствии исходной публикации"
+
+#: models/places.py:264
+msgid "Note: The original publication document is not available and this content could not be verified."
+msgstr "Примечание: исходная публикация документа недоступна, поэтому проверить этот текст не удалось."
+
+#: models/places.py:265
+msgid "publication date is optional"
+msgstr "дата публикации необязательна"
+
+#: models/places.py:266
+msgid "Are publication dates optional in this place?"
+msgstr "Необязательны ли даты публикации в этой юрисдикции?"
+
+#: models/places.py:267
+msgid "a consolidation is being imported"
+msgstr "импортируется сводная редакция"
+
+#: models/places.py:268
+msgid "Is a consolidation being worked on in this place?"
+msgstr "Ведётся ли подготовка сводной редакции в этой юрисдикции?"
+
+#: models/places.py:269
+msgid "chapters are used"
+msgstr "используются главы"
+
+#: models/places.py:270
+msgid "Are Chapters used for Acts in this place?"
+msgstr "Используются ли обозначения глав для законов в этой юрисдикции?"
+
+#: models/places.py:273
+msgid "place settings"
+msgstr "настройки юрисдикции"
+
+#: models/places.py:274
+msgid "places' settings"
+msgstr "настройки юрисдикций"
+
+#: models/places.py:311
+msgid "terms"
+msgstr "термины"
+
+#: models/places.py:314 models/places.py:315
+msgid "accented terms"
+msgstr "термины с диакритическими знаками"
+
+#: models/places.py:322
+msgid "annotation title"
+msgstr "название аннотации"
+
+#: models/places.py:322
+msgid "to be shown in the document's drop-down menu"
+msgstr "отображается в раскрывающемся меню документа"
+
+#: models/places.py:323
+msgid "annotation content"
+msgstr "текст аннотации"
+
+#: models/places.py:323
+msgid "will always be wrapped in []s — don't include them again"
+msgstr "текст будет заключён в квадратные скобки автоматически — не добавляйте их"
+
+#: models/saved_searches.py:7
+msgid "Tasks"
+msgstr "Задачи"
+
+#: models/saved_searches.py:8
+msgid "Works"
+msgstr "Правовые акты"
+
+#: models/saved_searches.py:12
+msgid "scope"
+msgstr "область поиска"
+
+#: models/saved_searches.py:13
+msgid "querystring"
+msgstr "строка запроса"
+
+#: models/saved_searches.py:16
+msgid "saved search"
+msgstr "сохранённый поиск"
+
+#: models/saved_searches.py:17
+msgid "saved searches"
+msgstr "сохранённые поиски"
+
+#: models/tasks.py:72 models/tasks.py:81
+msgid "Open"
+msgstr "Открыта"
+
+#: models/tasks.py:73 models/tasks.py:83
+msgid "Pending review"
+msgstr "На проверке"
+
+#: models/tasks.py:74 models/tasks.py:80
+msgid "Blocked"
+msgstr "Заблокирована"
+
+#: models/tasks.py:75 models/tasks.py:85
+msgid "Cancelled"
+msgstr "Отменена"
+
+#: models/tasks.py:76 models/tasks.py:84
+msgid "Done"
+msgstr "Выполнена"
+
+#: models/tasks.py:82
+msgid "Assigned"
+msgstr "Назначена"
+
+#: models/tasks.py:100
+msgid "Convert document"
+msgstr "Преобразовать документ"
+
+#: models/tasks.py:101
+msgid "Import content"
+msgstr "Импортировать текст"
+
+#: models/tasks.py:102
+msgid "Apply amendment"
+msgstr "Применить изменение"
+
+#: models/tasks.py:103
+msgid "Extract amendment instructions"
+msgstr "Извлечь указания по внесению изменений"
+
+#: models/tasks.py:104
+msgid "Link gazette"
+msgstr "Связать официальный вестник"
+
+#: models/tasks.py:108
+msgid "Check / update primary work"
+msgstr "Проверить или обновить основной акт"
+
+#: models/tasks.py:109
+msgid "Check / update repeal"
+msgstr "Проверить или обновить сведения об утрате силы"
+
+#: models/tasks.py:110
+msgid "'Commences on' date missing"
+msgstr "Не указана дата вступления в силу"
+
+#: models/tasks.py:111
+msgid "Comment"
+msgstr "Комментарий"
+
+#: models/tasks.py:112
+msgid "Link amendment (active)"
+msgstr "Связать изменение (для изменяющего акта)"
+
+#: models/tasks.py:113
+msgid "Link amendment (passive)"
+msgstr "Связать изменение (для изменяемого акта)"
+
+#: models/tasks.py:114
+msgid "Link amendment (pending commencement)"
+msgstr "Связать изменение (после вступления в силу)"
+
+#: models/tasks.py:115
+msgid "Link commencement (active)"
+msgstr "Связать вступление в силу (для вводящего акта)"
+
+#: models/tasks.py:116
+msgid "Link commencement (passive)"
+msgstr "Связать вступление в силу (для вводимого акта)"
+
+#: models/tasks.py:117
+msgid "Link primary work"
+msgstr "Связать основной акт"
+
+#: models/tasks.py:118
+msgid "Link repeal"
+msgstr "Связать утрату силы"
+
+#: models/tasks.py:119
+msgid "Link repeal (not found)"
+msgstr "Связать утрату силы (акт не найден)"
+
+#: models/tasks.py:120
+msgid "Link repeal (pending commencement)"
+msgstr "Связать утрату силы (после вступления в силу)"
+
+#: models/tasks.py:121
+msgid "Link subleg"
+msgstr "Связать подзаконный акт"
+
+#: models/tasks.py:122
+msgid "Link taxonomy"
+msgstr "Связать классификацию"
+
+#: models/tasks.py:123
+msgid "Sign-off"
+msgstr "Итоговое согласование"
+
+#: models/tasks.py:127
+msgid "Convert the input file into a .docx file and remove automatic numbering."
+msgstr "Преобразуйте исходный файл в .docx и удалите автоматическую нумерацию."
+
+#: models/tasks.py:128
+msgid "Import the content for this work at the appropriate date — usually the publication or consolidation date."
+msgstr "Импортируйте текст этого акта на соответствующую дату — обычно дату публикации или подготовки сводной редакции."
+
+#: models/tasks.py:129
+msgid "Find and link the Gazette (original publication document) for this work."
+msgstr "Найдите и привяжите официальный вестник с исходной публикацией этого акта."
+
+#: models/tasks.py:130
+msgid "Extract the instructions for applying this amendment."
+msgstr "Извлеките указания по применению этого изменения."
+
+#: models/tasks.py:141
+msgid "Can submit an open task for review"
+msgstr "Может передавать открытые задачи на проверку"
+
+#: models/tasks.py:142
+msgid "Can cancel a task that is open or has been submitted for review"
+msgstr "Может отменять открытые или переданные на проверку задачи"
+
+#: models/tasks.py:143
+msgid "Can reopen a task that is closed or cancelled"
+msgstr "Может открывать заново закрытые или отменённые задачи"
+
+#: models/tasks.py:144
+msgid "Can unsubmit a task that has been submitted for review"
+msgstr "Может отзывать задачи с проверки"
+
+#: models/tasks.py:145
+msgid "Can close a task that has been submitted for review"
+msgstr "Может закрывать задачи, переданные на проверку"
+
+#: models/tasks.py:146
+msgid "Can close any task that has been submitted for review, regardless of who submitted it"
+msgstr "Может закрывать любые задачи на проверке независимо от того, кто их передал"
+
+#: models/tasks.py:147
+msgid "Can block a task from being done, and unblock it"
+msgstr "Может блокировать и разблокировать выполнение задач"
+
+#: models/tasks.py:148
+msgid "Can be assigned tasks in excess of limits"
+msgstr "Может получать задачи сверх установленных ограничений"
+
+#: models/tasks.py:151
+msgid "tasks"
+msgstr "задачи"
+
+#: models/tasks.py:156 models/tasks.py:660 models/works.py:59 models/works.py:1044
+msgid "description"
+msgstr "описание"
+
+#: models/tasks.py:162
+msgid "timeline date"
+msgstr "дата на временной шкале"
+
+#: models/tasks.py:162
+msgid "A date on the timeline of work-related tasks, e.g. the date at which an amendment should be applied."
+msgstr "Дата на временной шкале задач акта, например дата применения изменения."
+
+#: models/tasks.py:170
+msgid "input file"
+msgstr "исходный файл"
+
+#: models/tasks.py:171
+msgid "output file"
+msgstr "выходной файл"
+
+#: models/tasks.py:173
+msgid "assigned to"
+msgstr "исполнитель"
+
+#: models/tasks.py:174
+msgid "submitted by user"
+msgstr "передал на проверку"
+
+#: models/tasks.py:175
+msgid "reviewed by user"
+msgstr "проверил"
+
+#: models/tasks.py:176
+msgid "finished by user"
+msgstr "завершил"
+
+#: models/tasks.py:177
+msgid "closed at"
+msgstr "дата закрытия"
+
+#: models/tasks.py:177
+msgid "When the task was marked as done or cancelled."
+msgstr "Когда задача была отмечена как выполненная или отменённая."
+
+#: models/tasks.py:179
+msgid "changes requested"
+msgstr "запрошены изменения"
+
+#: models/tasks.py:179
+msgid "Have changes been requested on this task?"
+msgstr "Были ли запрошены изменения по этой задаче?"
+
+#: models/tasks.py:181
+msgid "created by user"
+msgstr "создал пользователь"
+
+#: models/tasks.py:182
+msgid "updated by user"
+msgstr "обновил пользователь"
+
+#: models/tasks.py:187
+msgid "labels"
+msgstr "метки"
+
+#: models/tasks.py:189
+msgid "extra data"
+msgstr "дополнительные данные"
+
+#: models/tasks.py:191
+msgid "blocked by"
+msgstr "блокирующие задачи"
+
+#: models/tasks.py:191
+msgid "Tasks blocking this task from being done."
+msgstr "Задачи, препятствующие выполнению этой задачи."
+
+#: models/tasks.py:659 models/works.py:57
+msgid "slug"
+msgstr "идентификатор"
+
+#: models/tasks.py:664
+msgid "task label"
+msgstr "метка задачи"
+
+#: models/tasks.py:665
+msgid "task labels"
+msgstr "метки задач"
+
+#: models/tasks.py:679
+msgid "URL"
+msgstr "URL"
+
+#: models/tasks.py:682
+msgid "mimetype"
+msgstr "MIME-тип"
+
+#: models/tasks.py:687
+msgid "task file"
+msgstr "файл задачи"
+
+#: models/tasks.py:688
+msgid "task files"
+msgstr "файлы задачи"
+
+#: models/works.py:37
+#, python-format
+msgid "Work for FRBR URI '%(uri)s' doesn't exist"
+msgstr "Акт с FRBR URI «%(uri)s» не существует"
+
+#: models/works.py:56
+msgid "Name of the taxonomy topic"
+msgstr "Название темы классификатора"
+
+#: models/works.py:58
+msgid "Unique short name (code) for the topic."
+msgstr "Уникальное краткое название (код) темы."
+
+#: models/works.py:60
+msgid "Description of the topic"
+msgstr "Описание темы"
+
+#: models/works.py:61
+msgid "public"
+msgstr "общедоступная"
+
+#: models/works.py:62
+msgid "project"
+msgstr "проект"
+
+#: models/works.py:64
+msgid "copy from principal work"
+msgstr "копировать с основного акта"
+
+#: models/works.py:65
+msgid "Copy this topic from principal works to works that amend, commence or repeal the principal work."
+msgstr "Копировать эту тему с основных актов на акты, изменяющие, вводящие в действие или прекращающие действие основного акта."
+
+#: models/works.py:70
+msgid "taxonomy topic"
+msgstr "тема классификатора"
+
+#: models/works.py:71 models/works.py:554
+msgid "taxonomy topics"
+msgstr "темы классификатора"
+
+#: models/works.py:439
+msgid "Commencement date unknown"
+msgstr "Дата вступления в силу неизвестна"
+
+#: models/works.py:445
+msgid "There are multiple commencements"
+msgstr "Есть несколько дат вступления в силу"
+
+#: models/works.py:484
+msgid "repealed"
+msgstr "утратил силу"
+
+#: models/works.py:485
+msgid "revoked"
+msgstr "отозван"
+
+#: models/works.py:486
+msgid "withdrawn"
+msgstr "отменён"
+
+#: models/works.py:487
+msgid "lapsed"
+msgstr "прекратил действие"
+
+#: models/works.py:488
+msgid "retired"
+msgstr "выведен из действия"
+
+#: models/works.py:489
+msgid "expired"
+msgstr "срок действия истёк"
+
+#: models/works.py:490
+msgid "replaced"
+msgstr "заменён"
+
+#: models/works.py:491
+msgid "disapplied"
+msgstr "не применяется"
+
+#: models/works.py:496
+msgid "Can review work details"
+msgstr "Может проверять сведения об акте"
+
+#: models/works.py:497
+msgid "Can import works in bulk"
+msgstr "Может выполнять массовый импорт актов"
+
+#: models/works.py:498
+msgid "Can export works in bulk"
+msgstr "Может выполнять массовый экспорт актов"
+
+#: models/works.py:501
+msgid "works"
+msgstr "правовые акты"
+
+#: models/works.py:513
+msgid "doctype"
+msgstr "тип документа"
+
+#: models/works.py:513
+msgid "FRBR doctype"
+msgstr "Тип документа FRBR"
+
+#: models/works.py:514 models/works.py:1095
+msgid "subtype"
+msgstr "подтип"
+
+#: models/works.py:514
+msgid "FRBR subtype"
+msgstr "Подтип FRBR"
+
+#: models/works.py:515
+msgid "actor"
+msgstr "орган"
+
+#: models/works.py:515
+msgid "FRBR actor"
+msgstr "Орган FRBR"
+
+#: models/works.py:516
+msgid "FRBR date"
+msgstr "Дата FRBR"
+
+#: models/works.py:517 models/works.py:1134
+msgid "number"
+msgstr "номер"
+
+#: models/works.py:517
+msgid "FRBR number"
+msgstr "Номер FRBR"
+
+#: models/works.py:520
+msgid "publication name"
+msgstr "название издания"
+
+#: models/works.py:521
+msgid "Original publication's name, e.g. Government Gazette"
+msgstr "Название исходного издания, например официального вестника"
+
+#: models/works.py:522
+msgid "publication number"
+msgstr "номер издания"
+
+#: models/works.py:523
+msgid "Publication's sequence number, eg. gazette number"
+msgstr "Порядковый номер издания, например номер официального вестника"
+
+#: models/works.py:524
+msgid "publication date"
+msgstr "дата публикации"
+
+#: models/works.py:524
+msgid "Date of publication"
+msgstr "Дата публикации"
+
+#: models/works.py:526
+msgid "assent date"
+msgstr "дата подписания"
+
+#: models/works.py:526
+msgid "Date signed by the president"
+msgstr "Дата подписания президентом"
+
+#: models/works.py:528
+msgid "commenced"
+msgstr "вступил в силу"
+
+#: models/works.py:529
+msgid "Has this work commenced? (Date may be unknown)"
+msgstr "Вступил ли этот акт в силу? Дата может быть неизвестна."
+
+#: models/works.py:533
+msgid "Work that repealed this work"
+msgstr "Акт, прекративший действие этого акта"
+
+#: models/works.py:534
+msgid "repealed by"
+msgstr "утратил силу на основании"
+
+#: models/works.py:535
+msgid "repealed date"
+msgstr "дата утраты силы"
+
+#: models/works.py:535
+msgid "Date of repeal of this work"
+msgstr "Дата утраты силы этого акта"
+
+#: models/works.py:536
+msgid "repealed verb"
+msgstr "глагол утраты силы"
+
+#: models/works.py:537
+msgid "Specify if it should be anything other than 'repealed' (the default)"
+msgstr "Укажите, если нужна формулировка, отличная от «утратил силу» (по умолчанию)"
+
+#: models/works.py:538
+msgid "repealed note"
+msgstr "примечание об утрате силы"
+
+#: models/works.py:539
+msgid "Optional note giving extra detail about the repeal"
+msgstr "Необязательное примечание с подробностями об утрате силы"
+
+#: models/works.py:543
+msgid "Parent (primary) work for subsidiary legislation"
+msgstr "Основной акт для подзаконного акта"
+
+#: models/works.py:544
+msgid "parent (primary) work"
+msgstr "основной акт"
+
+#: models/works.py:546
+msgid "principal"
+msgstr "основной"
+
+#: models/works.py:547
+msgid "Principal works are not simply repeals, amendments or commencements, and should have full text content."
+msgstr "Основные акты не сводятся к отмене, изменению или введению в действие других актов и должны иметь полный текст."
+
+#: models/works.py:549
+msgid "stub"
+msgstr "заглушка"
+
+#: models/works.py:549
+msgid "Stub works do not have content or points in time"
+msgstr "Акты-заглушки не содержат текста или редакций на определённую дату"
+
+#: models/works.py:552
+msgid "properties"
+msgstr "свойства"
+
+#: models/works.py:556
+msgid "as-at date override"
+msgstr "индивидуальная дата актуальности"
+
+#: models/works.py:557
+msgid "Date up to which this work was last checked for updates"
+msgstr "Дата последней проверки обновлений этого акта"
+
+#: models/works.py:558
+msgid "consolidation note override"
+msgstr "индивидуальное примечание к сводной редакции"
+
+#: models/works.py:559
+msgid "Consolidation note about this particular work, to override any consolidation note for the place"
+msgstr "Примечание к сводной редакции этого акта, заменяющее общее примечание юрисдикции"
+
+#: models/works.py:561
+msgid "disclaimer"
+msgstr "оговорка"
+
+#: models/works.py:562
+msgid "Disclaimer text about this work"
+msgstr "Текст оговорки об этом акте"
+
+#: models/works.py:564
+msgid "work in progress"
+msgstr "в работе"
+
+#: models/works.py:565
+msgid "Work in progress, to be approved"
+msgstr "Акт в работе, ожидает утверждения"
+
+#: models/works.py:572
+msgid "approved at"
+msgstr "дата утверждения"
+
+#: models/works.py:579
+msgid "approved by"
+msgstr "утвердил"
+
+#: models/works.py:597
+#, python-format
+msgid "No such locality for this country: %(code)s"
+msgstr "В этой стране нет территории с кодом %(code)s"
+
+#: models/works.py:612
+msgid "This field is required."
+msgstr "Обязательное поле."
+
+#: models/works.py:752
+msgid "This document was unpublished because its work was unapproved."
+msgstr "Документ снят с публикации, поскольку утверждение его акта отменено."
+
+#: models/works.py:891
+msgid "trusted URL"
+msgstr "доверенный URL"
+
+#: models/works.py:893
+msgid "expression FRBR URI"
+msgstr "FRBR URI редакции"
+
+#: models/works.py:894
+msgid "The expression FRBR URI of the gazette containing this publication document."
+msgstr "FRBR URI редакции официального вестника, содержащего эту публикацию."
+
+#: models/works.py:896
+msgid "file size"
+msgstr "размер файла"
+
+#: models/works.py:897
+msgid "file name"
+msgstr "имя файла"
+
+#: models/works.py:898
+msgid "file MIME type"
+msgstr "MIME-тип файла"
+
+#: models/works.py:900
+msgid "start page"
+msgstr "начальная страница"
+
+#: models/works.py:904
+msgid "The page in the publication document where this work starts."
+msgstr "Страница исходной публикации, с которой начинается этот акт."
+
+#: models/works.py:910
+msgid "publication document"
+msgstr "исходная публикация"
+
+#: models/works.py:911
+msgid "publication documents"
+msgstr "исходные публикации"
+
+#: models/works.py:961
+msgid "commenced work"
+msgstr "вводимый акт"
+
+#: models/works.py:962
+msgid "Principal work being commenced"
+msgstr "Основной акт, вводимый в действие"
+
+#: models/works.py:963
+msgid "commencing work"
+msgstr "вводящий акт"
+
+#: models/works.py:964
+msgid "Work that provides the commencement date for the principal work"
+msgstr "Акт, устанавливающий дату вступления основного акта в силу"
+
+#: models/works.py:967
+msgid "Date of the commencement, or null if it is unknown"
+msgstr "Дата вступления в силу или null, если она неизвестна"
+
+#: models/works.py:968
+msgid "main"
+msgstr "основная"
+
+#: models/works.py:969
+msgid "This commencement date is the date on which most of the provisions of the commenced work come into force"
+msgstr "Дата вступления в силу большинства положений вводимого акта"
+
+#: models/works.py:971
+msgid "all provisions"
+msgstr "все положения"
+
+#: models/works.py:972
+msgid "All provisions of this work commenced on this date"
+msgstr "Все положения этого акта вступили в силу в эту дату"
+
+#: models/works.py:973
+msgid "note"
+msgstr "примечание"
+
+#: models/works.py:974
+msgid "Usually a reference to a provision of the commenced work or a commencing work, if there is a commencement but the date is open to interpretation"
+msgstr "Обычно ссылка на положение вводимого или вводящего акта, если вступление в силу установлено, но дата допускает разные толкования"
+
+#: models/works.py:978
+msgid "commenced provisions"
+msgstr "вступившие в силу положения"
+
+#: models/works.py:979
+msgid "A list of the element ids of the provisions that come into force with this commencement"
+msgstr "Список идентификаторов элементов положений, вступающих в силу в эту дату"
+
+#: models/works.py:993
+msgid "commencement"
+msgstr "вступление в силу"
+
+#: models/works.py:994
+msgid "commencements"
+msgstr "вступления в силу"
+
+#: models/works.py:1043
+msgid "Arbitrary date, e.g. consolidation date"
+msgstr "Произвольная дата, например дата сводной редакции"
+
+#: models/works.py:1059
+msgid "arbitrary expression date"
+msgstr "произвольная дата редакции"
+
+#: models/works.py:1060
+msgid "arbitrary expression dates"
+msgstr "произвольные даты редакций"
+
+#: models/works.py:1087
+msgid "Name of the subtype"
+msgstr "Название подтипа"
+
+#: models/works.py:1088
+msgid "abbreviation"
+msgstr "сокращение"
+
+#: models/works.py:1089
+msgid "Short abbreviation to use in the FRBR URI. No punctuation."
+msgstr "Краткое сокращение для FRBR URI. Без знаков пунктуации."
+
+#: models/works.py:1096
+msgid "subtypes"
+msgstr "подтипы"
+
+#: models/works.py:1120
+msgid "alias"
+msgstr "альтернативное название"
+
+#: models/works.py:1120
+msgid "Alias e.g. Penal Code, etc"
+msgstr "Альтернативное название, например Уголовный кодекс"
+
+#: models/works.py:1126
+msgid "work alias"
+msgstr "альтернативное название акта"
+
+#: models/works.py:1127
+msgid "work aliases"
+msgstr "альтернативные названия акта"
+
+#: models/works.py:1134
+msgid "The Chapter number"
+msgstr "Номер главы"
+
+#: models/works.py:1135
+msgid "Specify if it should be anything other than 'chapter' (the default)"
+msgstr "Укажите, если нужна формулировка, отличная от «глава» (по умолчанию)"
+
+#: models/works.py:1137
+msgid "validity start date"
+msgstr "дата начала действия"
+
+#: models/works.py:1137
+msgid "Date from which this Chapter number applied to the work"
+msgstr "Дата начала применения этого номера главы к акту"
+
+#: models/works.py:1138
+msgid "validity end date"
+msgstr "дата окончания действия"
+
+#: models/works.py:1138
+msgid "Date until which this Chapter number applied to the work"
+msgstr "Дата окончания применения этого номера главы к акту"
+
+#: models/works.py:1139
+msgid "revision name"
+msgstr "название пересмотренного издания"
+
+#: models/works.py:1139
+msgid "Name of the publication in which this Chapter number was assigned to the work"
+msgstr "Название издания, в котором акту был присвоен этот номер главы"
+
+#: models/works.py:1143
+msgid "chapter number"
+msgstr "номер главы"
+
+#: models/works.py:1144
+msgid "chapter numbers"
+msgstr "номера глав"
+
+#: models/works.py:1157
+msgid "Chapter"
+msgstr "Глава"
+
+#: serializers.py:357
+msgid "This field is required when saving with an edit lease."
+msgstr "Это поле обязательно при сохранении с правом редактирования."
+
+#: templates/admin/tree_change_list.html:7
+msgid "Search"
+msgstr "Поиск"
+
+#: templates/admin/tree_change_list.html:8
+msgid "Collapse all"
+msgstr "Свернуть всё"
+
+#: templates/admin/tree_change_list.html:9
+msgid "Expand all"
+msgstr "Развернуть всё"
+
+#: templates/indigo_api/akn/_amendments.html:11
+#, python-format
+msgid "[Revised by <a href=\"%(resolver_uri)s\" class=\"amending-title\">%(amending_title)s (%(amending_numtitle)s)</a> on <span class=\"amendment-date\">%(date)s</span>]"
+msgstr "[Пересмотрено актом <a href=\"%(resolver_uri)s\" class=\"amending-title\">%(amending_title)s (%(amending_numtitle)s)</a> от <span class=\"amendment-date\">%(date)s</span>]"
+
+#: templates/indigo_api/akn/_amendments.html:13
+#, python-format
+msgid "[Amended by <a href=\"%(resolver_uri)s\" class=\"amending-title\">%(amending_title)s (%(amending_numtitle)s)</a> on <span class=\"amendment-date\">%(date)s</span>]"
+msgstr "[Изменено актом <a href=\"%(resolver_uri)s\" class=\"amending-title\">%(amending_title)s (%(amending_numtitle)s)</a> от <span class=\"amendment-date\">%(date)s</span>]"
+
+#: templates/indigo_api/akn/_amendments.html:17
+#, python-format
+msgid "[Revised by <a href=\"%(resolver_uri)s\" class=\"amending-title\">%(amending_title)s</a> on <span class=\"amendment-date\">%(date)s</span>]"
+msgstr "[Пересмотрено актом <a href=\"%(resolver_uri)s\" class=\"amending-title\">%(amending_title)s</a> от <span class=\"amendment-date\">%(date)s</span>]"
+
+#: templates/indigo_api/akn/_amendments.html:19
+#, python-format
+msgid "[Amended by <a href=\"%(resolver_uri)s\" class=\"amending-title\">%(amending_title)s</a> on <span class=\"amendment-date\">%(date)s</span>]"
+msgstr "[Изменено актом <a href=\"%(resolver_uri)s\" class=\"amending-title\">%(amending_title)s</a> от <span class=\"amendment-date\">%(date)s</span>]"
+
+#: templates/indigo_api/akn/_commencements_table.html:6
+msgid "Provisions"
+msgstr "Положения"
+
+#: templates/indigo_api/akn/_commencements_table.html:7
+msgid "Status"
+msgstr "Статус"
+
+#: templates/indigo_api/akn/_commencements_table.html:20
+msgid "Unknown provisions"
+msgstr "Неизвестные положения"
+
+#: templates/indigo_api/akn/_commencements_table.html:25
+#, python-format
+msgid "commenced on %(date)s"
+msgstr "вступил в силу с %(date)s"
+
+#: templates/indigo_api/akn/_commencements_table.html:27
+msgid "commenced on <i>(unknown date)</i>"
+msgstr "вступил в силу <i>(дата неизвестна)</i>"
+
+#: templates/indigo_api/akn/_commencements_table.html:34
+#, python-format
+msgid "by <a href=\"%(resolver_uri)s\">%(numbered_title)s</a>"
+msgstr "на основании <a href=\"%(resolver_uri)s\">%(numbered_title)s</a>"
+
+#: templates/indigo_api/akn/_commencements_table.html:36
+#, python-format
+msgid "by <a href=\"%(resolver_uri)s\">%(title)s</a>"
+msgstr "на основании <a href=\"%(resolver_uri)s\">%(title)s</a>"
+
+#: templates/indigo_api/akn/_commencements_table.html:42 templates/indigo_api/akn/export/pdf_frontmatter_akn.xml:45
+msgid "Note:"
+msgstr "Примечание:"
+
+#: templates/indigo_api/akn/_commencements_table.html:57
+msgid "not yet commenced"
+msgstr "ещё не вступил в силу"
+
+#: templates/indigo_api/akn/coverpage_act.html:46
+#, python-format
+msgid "Assented to on %(date)s"
+msgstr "Подписан %(date)s"
+
+#: templates/indigo_api/akn/export/pdf_frontmatter_akn.xml:37
+#, python-format
+msgid "Legislation as at %(date)s"
+msgstr "Законодательство по состоянию на %(date)s"
+
+#: templates/indigo_api/akn/export/pdf_frontmatter_akn.xml:54
+msgid "There may have been updates since this file was created."
+msgstr "После создания этого файла могли появиться обновления."
+
+#: templates/indigo_api/akn/export/pdf_frontmatter_akn.xml:58
+#, python-format
+msgid "PDF created on %(current_date)s at %(current_time)s."
+msgstr "PDF создан %(current_date)s в %(current_time)s."
+
+#: templates/indigo_api/akn/export/pdf_frontmatter_akn.xml:62
+#, python-format
+msgid "Collection last checked for updates: %(as_at_date)s"
+msgstr "Последняя проверка обновлений подборки: %(as_at_date)s"
+
+#: templates/indigo_api/akn/export/pdf_frontmatter_akn.xml:69
+msgid "About this collection"
+msgstr "Об этой подборке"
+
+#: templates/indigo_api/akn/export/pdf_frontmatter_akn.xml:71
+msgid "The legislation in this collection has been reproduced as it was originally printed in the Government Gazette, with improved formatting and with minor typographical errors corrected. All amendments have been applied directly to the text and annotated. A scan of the original gazette of each piece of legislation (including amendments) is available for reference."
+msgstr "Законодательство в этой подборке воспроизведено по исходным публикациям в официальном вестнике с улучшенным оформлением и исправлением мелких опечаток. Все изменения внесены непосредственно в текст и снабжены аннотациями. Для справки доступны сканы исходных публикаций каждого акта, включая изменения."
+
+#: templates/indigo_api/akn/export/pdf_frontmatter_akn.xml:85
+msgid "There is no copyright on the legislative content of this document."
+msgstr "Законодательное содержание этого документа не охраняется авторским правом."
+
+#: templates/indigo_api/akn/export/pdf_frontmatter_akn.xml:86
+msgid "This PDF copy is licensed under a Creative Commons Attribution 4.0 License (CC BY 4.0). Share widely and freely."
+msgstr "Эта PDF-копия распространяется по лицензии Creative Commons Attribution 4.0 (CC BY 4.0). Свободно делитесь ею."
+
+#: templates/indigo_api/akn/export/pdf_frontmatter_akn.xml:96
+msgid "Contents"
+msgstr "Содержание"
+
+#: templates/indigo_api/akn/export/pdf_static_content_akn.xml:22
+#, python-format
+msgid "By <a href=\"%(lawsafrica)s\">Laws.Africa</a> and contributors. Licensed under <a href=\"%(ccby)s\">CC-BY</a>. Share widely and freely."
+msgstr "Подготовлено <a href=\"%(lawsafrica)s\">Laws.Africa</a> и участниками. Лицензия <a href=\"%(ccby)s\">CC-BY</a>. Свободно делитесь материалом."
+
+#: templates/indigo_api/akn/export/standalone.html:17
+msgid "Table of Contents"
+msgstr "Оглавление"
+
+#: timeline.py:69
+#, python-format
+msgid "Note: %(note)s"
+msgstr "Примечание: %(note)s"
+
+#: timeline.py:85
+#, python-format
+msgid "Commenced on %(date)s by"
+msgstr "Вступил в силу с %(date)s на основании"
+
+#: timeline.py:89
+#, python-format
+msgid "Commenced on %(date)s"
+msgstr "Вступил в силу с %(date)s"
+
+#: timeline.py:93
+msgid "Commenced by"
+msgstr "Вступил в силу на основании"
+
+#: timeline.py:97
+msgid "Commenced"
+msgstr "Вступил в силу"
+
+#: timeline.py:113
+#, python-format
+msgid "%(verbed)s on %(date)s by"
+msgstr "%(verbed)s с %(date)s на основании"
+
+#: timeline.py:118
+#, python-format
+msgid "%(verbed)s by"
+msgstr "%(verbed)s на основании"
+
+#: timeline.py:123
+#, python-format
+msgid "%(verbed)s on %(date)s"
+msgstr "%(verbed)s с %(date)s"
+
+#: timeline.py:150
+#, python-format
+msgid "Published in %(name)s %(number)s on %(date)s"
+msgstr "Опубликован в %(name)s № %(number)s от %(date)s"
+
+#: timeline.py:156
+#, python-format
+msgid "Published in %(name)s on %(date)s"
+msgstr "Опубликован в %(name)s от %(date)s"
+
+#: timeline.py:161
+#, python-format
+msgid "Published on %(date)s"
+msgstr "Опубликован %(date)s"
+
+#: timeline.py:167
+#, python-format
+msgid "Published in %(name)s %(number)s"
+msgstr "Опубликован в %(name)s № %(number)s"
+
+#: timeline.py:174
+#, python-format
+msgid "Published in %(name)s"
+msgstr "Опубликован в %(name)s"
+
+#: timeline.py:179
+msgid "Published"
+msgstr "Опубликован"
+
+#: timeline.py:243
+msgid "Assented to"
+msgstr "Подписан"
+
+#: timeline.py:250
+msgid "Revised by"
+msgstr "Пересмотрен актом"
+
+#: timeline.py:250
+msgid "Amended by"
+msgstr "Изменён актом"
+
+#: timeline.py:262
+#, python-format
+msgid "Commencement note: %(note)s"
+msgstr "Примечание о вступлении в силу: %(note)s"
+
+#: timeline.py:274
+msgid "Consolidation"
+msgstr "Сводная редакция"
+
+#: views/documents.py:114
+msgid "DELETE not allowed for published documents, mark as a draft first."
+msgstr "Нельзя удалить опубликованный документ. Сначала переведите его в черновик."
+
+#: views/documents.py:218
+msgid "Cannot create a task for a reply annotation."
+msgstr "Нельзя создать задачу для ответной аннотации."
+
+#: views/documents.py:451
+msgid "Error during import"
+msgstr "Ошибка при импорте"

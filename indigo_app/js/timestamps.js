@@ -4,7 +4,8 @@ export function relativeTimestamps (root) {
   const elements = (root || document).querySelectorAll('.time-ago[data-timestamp]');
 
   elements.forEach((el) => {
-    const ts = DateTime.fromISO(el.getAttribute('data-timestamp'));
+    const ts = DateTime.fromISO(el.getAttribute('data-timestamp'))
+      .setLocale(document.documentElement.lang || 'en');
     el.innerText = ts.toRelative();
 
     if (!el.getAttribute('title')) {

@@ -1,0 +1,272 @@
+# Russian translations for Indigo.
+# Distributed under the same license as Indigo.
+msgid ""
+msgstr ""
+"Project-Id-Version: Indigo\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-05 23:47+0300\n"
+"PO-Revision-Date: 2026-12-05 23:00+0300\n"
+"Last-Translator: Indigo contributors\n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+
+#: default_badges.py:20
+msgid "Content API"
+msgstr "API содержимого"
+
+#: default_badges.py:22
+msgid "Can use the Content API"
+msgstr "Может использовать API содержимого"
+
+#: default_badges.py:28
+#| msgid "Contributors"
+msgid "Contributor"
+msgstr "Участник"
+
+#: default_badges.py:30
+msgid "Can view work details"
+msgstr "Может просматривать сведения об актах"
+
+#: default_badges.py:43
+msgid "Editor"
+msgstr "Редактор"
+
+#: default_badges.py:45
+msgid "Can create new works and edit the details of existing works, as well as working with tasks"
+msgstr "Может создавать акты, редактировать сведения о существующих актах и работать с задачами"
+
+#: default_badges.py:63
+msgid "Place Admin"
+msgstr "Администратор юрисдикции"
+
+#: default_badges.py:65
+#| msgid "Site settings"
+msgid "Can edit place settings"
+msgstr "Может изменять настройки юрисдикции"
+
+#: default_badges.py:73
+msgid "Researcher"
+msgstr "Исследователь"
+
+#: default_badges.py:75
+msgid "Can perform bulk imports from and exports to spreadsheets"
+msgstr "Может выполнять массовый импорт из таблиц и экспорт в таблицы"
+
+#: default_badges.py:84
+#| msgid "Overview"
+msgid "Reviewer"
+msgstr "Рецензент"
+
+#: default_badges.py:86
+msgid "Can review works and tasks and delete documents and works"
+msgstr "Может проверять акты и задачи, удалять документы и акты"
+
+#: default_badges.py:97
+msgid "Super Reviewer"
+msgstr "Старший рецензент"
+
+#: default_badges.py:99
+msgid "Can approve any tasks"
+msgstr "Может одобрять любые задачи"
+
+#: forms.py:19
+msgid "Your username cannot include spaces, punctuation or capital letters."
+msgstr "Имя пользователя не должно содержать пробелы, знаки пунктуации или заглавные буквы."
+
+#: forms.py:23
+msgid "First name"
+msgstr "Имя"
+
+#: forms.py:24
+msgid "Last name"
+msgstr "Фамилия"
+
+#: forms.py:25
+msgid "Username"
+msgstr "Имя пользователя"
+
+#: forms.py:26
+msgid "Country"
+msgstr "Страна"
+
+#: forms.py:27
+msgid "Profile photo"
+msgstr "Фото профиля"
+
+#: forms.py:28
+msgid "Language"
+msgstr "Язык"
+
+#: forms.py:37
+msgid "This username is already taken."
+msgstr "Это имя пользователя уже занято."
+
+#: models.py:39
+msgid "user"
+msgstr "пользователь"
+
+#: models.py:40
+msgid "profile photo"
+msgstr "фото профиля"
+
+#: models.py:41
+msgid "profile photo nonce"
+msgstr "одноразовый код фото профиля"
+
+#: templates/indigo_app/user_account/edit.html:4
+msgid "Edit Profile"
+msgstr "Редактировать профиль"
+
+#: templates/indigo_app/user_account/edit.html:32
+msgid "Email"
+msgstr "Электронная почта"
+
+#: templates/indigo_app/user_account/edit.html:35
+msgid "manage your email addresses"
+msgstr "управление адресами электронной почты"
+
+#: templates/indigo_app/user_account/edit.html:51
+msgid "Are you sure you want to remove your profile photo?"
+msgstr "Удалить фото профиля?"
+
+#: templates/indigo_app/user_account/edit.html:51
+#| msgid "Profile photo"
+msgid "Remove photo"
+msgstr "Удалить фото"
+
+#: templates/indigo_app/user_account/edit.html:57
+msgid "Upload a photo"
+msgstr "Загрузить фото"
+
+#: templates/indigo_app/user_account/edit.html:59
+msgid "A square photo at least 200 pixels wide is best."
+msgstr "Лучше всего подходит квадратное фото шириной не менее 200 пикселей."
+
+#: templates/indigo_app/user_account/edit.html:76
+msgid "Save"
+msgstr "Сохранить"
+
+#: templates/indigo_app/user_account/edit.html:77
+msgid "View my profile"
+msgstr "Мой профиль"
+
+#: templates/indigo_social/badge_detail.html:7 templates/indigo_social/badges.html:4 templates/indigo_social/badges.html:7 templates/indigo_social/badges.html:16
+msgid "Badges"
+msgstr "Значки"
+
+#: templates/indigo_social/badge_detail.html:25
+msgid "Awarded to"
+msgstr "Награждены"
+
+#: templates/indigo_social/badge_detail.html:31
+#, python-format
+msgid "%(ts)s ago"
+msgstr "%(ts)s назад"
+
+#: templates/indigo_social/badge_detail.html:36
+msgid "No-one has been awarded this badge."
+msgstr "Этот значок пока никому не присвоен."
+
+#: templates/indigo_social/badge_detail.html:42
+msgid "Permissions granted by this badge"
+msgstr "Права, предоставляемые этим значком"
+
+#: templates/indigo_social/badge_detail.html:57
+#, python-format
+msgid "Users awarded this badge are added to the <a href=\"%(url)s\">%(name)s group</a>."
+msgstr "Пользователи с этим значком добавляются в <a href=\"%(url)s\">группу %(name)s</a>."
+
+#: templates/indigo_social/badges.html:18
+msgid "Badges indicate expertise and are earned by completing tasks."
+msgstr "Значки подтверждают опыт и выдаются за выполнение задач."
+
+#: templates/indigo_social/contributors.html:4 templates/indigo_social/contributors.html:6 templates/indigo_social/contributors.html:12 templates/indigo_social/user_layout.html:7
+msgid "Contributors"
+msgstr "Участники"
+
+#: templates/indigo_social/user_activity.html:6 templates/indigo_social/user_layout.html:48
+msgid "Activity"
+msgstr "Активность"
+
+#: templates/indigo_social/user_layout.html:38
+msgid "Edit profile"
+msgstr "Редактировать профиль"
+
+#: templates/indigo_social/user_layout.html:45
+msgid "Overview"
+msgstr "Обзор"
+
+#: templates/indigo_social/user_layout.html:51
+msgid "Tasks"
+msgstr "Задачи"
+
+#: templates/indigo_social/user_profile.html:8
+msgid "Achievements"
+msgstr "Достижения"
+
+#: templates/indigo_social/user_profile.html:16
+msgid "No badges earned yet"
+msgstr "Пока нет значков"
+
+#: templates/indigo_social/user_profile.html:26
+msgid "Award a new badge to this user:"
+msgstr "Присвоить пользователю новый значок:"
+
+#: templates/indigo_social/user_profile.html:33 templates/indigo_social/user_profile.html:48
+msgid "Are you sure?"
+msgstr "Вы уверены?"
+
+#: templates/indigo_social/user_profile.html:33
+msgid "Award badge"
+msgstr "Присвоить значок"
+
+#: templates/indigo_social/user_profile.html:48
+msgid "Remove badge"
+msgstr "Удалить значок"
+
+#: templates/indigo_social/user_profile.html:55
+msgid "Recent activity"
+msgstr "Недавняя активность"
+
+#: templates/indigo_social/user_profile.html:60
+msgid "More activity"
+msgstr "Другие действия"
+
+#: templates/main.html:14
+msgid "Profile"
+msgstr "Профиль"
+
+#: templates/main.html:15
+msgid "Account"
+msgstr "Учётная запись"
+
+#: templates/main.html:19
+msgid "Site settings"
+msgstr "Настройки сайта"
+
+#: templates/main.html:23
+msgid "Log out"
+msgstr "Выйти"
+
+#: templates/main.html:27
+msgid "Log in"
+msgstr "Войти"
+
+#: views.py:135
+#, python-format
+msgid "%(badge)s badge awarded to %(user)s"
+msgstr "Пользователю %(user)s присвоен значок %(badge)s"
+
+#: views.py:137
+#, python-format
+msgid "%(badge)s badge couldn't be awarded to %(user)s"
+msgstr "Не удалось присвоить пользователю %(user)s значок %(badge)s"
+
+#: views.py:154
+#, python-format
+msgid "%(badge)s badge removed from %(user)s"
+msgstr "У пользователя %(user)s удалён значок %(badge)s"

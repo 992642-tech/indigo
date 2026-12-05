@@ -47,11 +47,11 @@ Indigo.grammars = {
 Indigo.Enrichments = enrichments;
 
 class IndigoApp {
-  setup () {
+  async setup () {
     this.components = [];
     this.componentLibrary = {};
     this.Vue = getVue();
-    this.setupI18n();
+    await this.setupI18n();
     this.setupCSRF();
     setupXml();
 
@@ -112,15 +112,18 @@ class IndigoApp {
     };
   }
 
-  setupI18n () {
+  async setupI18n () {
     const opts = Indigo.i18n;
     opts.backend = {};
     opts.backend.loadPath = function (languages, namespaces) {
       return opts.loadPaths[namespaces[0] + '-' + languages[0]];
     };
-    i18next.use(HttpApi).init(opts);
+    await i18next.use(HttpApi).init(opts);
     // setup a global translation function
     window.$t = i18next.t.bind(i18next);
+    this.Vue.prototype.$t = window.$t;
+    // Moment is loaded by the legacy pipeline before DOMContentLoaded.
+    if (window.moment) window.moment.locale(opts.lng);
   }
 
   setupHtmx () {

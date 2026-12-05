@@ -21,6 +21,8 @@ Refer to https://indigo.readthedocs.io/en/latest/running/index.html
 
 ## Adding translation strings
 
+For Russian catalogs, checks and browser verification, see [Translation maintenance](docs/05-development/translations.md).
+
 Each indigo package has its own translations in the `locale` directory, and Javascript translations are in
 `static/i18n`. Translations for strings are added on [CrowdIn](https://crowdin.com/project/lawsafrica-indigo).
 

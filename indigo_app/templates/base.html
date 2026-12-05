@@ -1,7 +1,8 @@
-{% load pipeline sass_tags static account django_htmx %}
+{% load pipeline sass_tags static account django_htmx i18n %}
 
 <!DOCTYPE html>
-<html>
+{% get_current_language as LANGUAGE_CODE %}
+<html lang="{{ LANGUAGE_CODE }}">
   <head>
     <title>{% block title %}{% endblock %} – {{ INDIGO_ORGANISATION }}</title>
     <meta name="csrf-token" content="{{ csrf_token }}">

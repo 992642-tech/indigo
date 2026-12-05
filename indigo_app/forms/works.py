@@ -115,7 +115,7 @@ class WorkForm(forms.ModelForm):
                 pass
 
         self.fields['frbr_doctype'].choices = [
-            (y, x)
+            (y, _(x))
             for (x, y) in settings.INDIGO['DOCTYPES'] + settings.INDIGO['EXTRA_DOCTYPES'].get(self.country.code, [])
         ]
         self.fields['frbr_subtype'].choices = [
@@ -274,7 +274,7 @@ class WorkForm(forms.ModelForm):
             self.formsets.append(self.consolidations_formset)
 
         self.fields['frbr_doctype'].choices = [
-            (y, x)
+            (y, _(x))
             for (x, y) in settings.INDIGO['DOCTYPES'] + settings.INDIGO['EXTRA_DOCTYPES'].get(self.country.code, [])
         ]
         self.fields['frbr_subtype'].choices = [
@@ -980,7 +980,7 @@ class WorkFilterForm(forms.Form, FormAsUrlMixin):
             country_doctypes = list(chain(*settings.INDIGO['EXTRA_DOCTYPES'].values()))
         else:
             country_doctypes = settings.INDIGO['EXTRA_DOCTYPES'].get(self.country.code, [])
-        doctypes = [(d[1].lower(), d[0]) for d in settings.INDIGO['DOCTYPES'] + country_doctypes]
+        doctypes = [(d[1].lower(), _(d[0])) for d in settings.INDIGO['DOCTYPES'] + country_doctypes]
 
         subtypes = list(Subtype.objects.all().values_list('abbreviation', 'name'))
         self.fields['subtype'].choices = doctypes + subtypes
