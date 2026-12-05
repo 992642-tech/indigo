@@ -32,4 +32,4 @@ Verified locally on 2026-12-06:
 - A subsequent 38-test work/form run covers the final translated document-type choices without changing their API codes. Cyrillic PDF text extraction and document/UI language separation pass.
 - Project-wide flake8 reports 420 existing findings. No findings occur on changed lines; the changed/new Python components otherwise pass targeted flake8. Existing work-form findings match the baseline exactly.
 
-Dependencies live in `.venv` and `node_modules`; neither is versioned. Test-only Java/FOP/Poppler tools were isolated outside the worktree. No remote writes or deployment have been performed.
+Dependencies live in `.venv` and `node_modules`; neither is versioned. Test-only Java/FOP/Poppler tools were isolated outside the worktree.
